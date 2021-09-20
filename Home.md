@@ -1,5 +1,14 @@
+<table><tr><td width=20%><img src="https://imgur.com/X4MFyXm.png"></td><td><h1>CYOA Campaign Guides</h1><P>A Fan Made Reformatting for AH:LCG</td></tr></table>
+<H2>...from page 37.</h2>
+You happen across a book that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.
 
-# How to Print
+__________________
+The investigators must decide:
+* How does one acquire such a tome?
+* 
+
+
+<H2>How to Print</h2>
 This is a short guide of how to make the guides and what they are…
 
 ## Printing
