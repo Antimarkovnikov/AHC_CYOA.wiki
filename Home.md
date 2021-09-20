@@ -10,4 +10,6 @@ The investigators must decide:<br>
 &emsp;Go to page 40.
 <li>Browse the shelves of the library to see what they have available,<br>
 &emsp;Go to page 42.
+<li>Screw all that. Just take me right to what I want,<br>
+&emsp;Go to page 44.
 </ul>
