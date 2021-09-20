@@ -1,11 +1,13 @@
 <table><tr><td width=20%><img src="https://imgur.com/X4MFyXm.png"></td><td><h1>CYOA Campaign Guides</h1><P>A Fan Made Reformatting for AH:LCG</td></tr></table>
 <H2>...from page 37.</h2>
-You happen across a book that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.
+You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.
 
-__________________
+`__________________`
 The investigators must decide:
-* How does one acquire such a tome?
-* 
+* Inquire with the owner as to if the book is for sale,
+Go to page 40.
+* Browse the shelves of the library to see what they have available,
+Go to page 42.
 
 
 <H2>How to Print</h2>
