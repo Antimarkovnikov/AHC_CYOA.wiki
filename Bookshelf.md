@@ -11,4 +11,9 @@ Click on a title to pull out and inspect the book.<br>
 <img height=800 src="https://i.imgur.com/pQfSsR1.png"></a>
 <img height=800 src="https://i.imgur.com/5vLSeBT.png"></a>
 <img height=800 src="https://i.imgur.com/Pexba1a.png"></a>
-
+<br>
+<br>
+<hr width="25%">
+The investigators must decide:<br>
+<ul><li>Return to the front of the shop,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">Return to the start on page 39.</a>
