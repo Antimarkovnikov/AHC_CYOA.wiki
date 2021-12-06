@@ -11,7 +11,7 @@ The investigators must decide:<br>
 <ul><li>Inquire with the owner as to if the book is for sale,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">Go to How to Print on page 40.</a>
 <li>Browse the shelves of the library to see what they have available,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/The-Bookshelf">Go to The Bookshelf on page 42.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to The Bookshelf on page 42.</a>
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
-&emsp;Go to The Changelog on page 44.
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Chagnelog">Go to The Changelog on page 44.</a>
 </ul>
