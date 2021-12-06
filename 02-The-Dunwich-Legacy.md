@@ -2,8 +2,6 @@
 &emsp;&emsp;&emsp;A sequel to The Dunwich Horror by H.P. Lovecraft. A story of dark and decaying Dunwich and the unspeakable things that were summoned there. (149 pages long.)<p>
 <img height="400" src="https://i.imgur.com/DrZhPvs.png">&emsp;<img height="400" src="https://i.imgur.com/3ANXLmG.jpg"><img height="400" src="https://i.imgur.com/ISzHXxy.jpg"><br>
 
-<br>
-<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
