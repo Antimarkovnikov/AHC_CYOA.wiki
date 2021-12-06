@@ -1,4 +1,4 @@
-...The Bookshelf.<br>
+...From page 39 (Bookshelf).<br>
 &emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left>
 Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://i.imgur.com/gmrKMid.png"></a>
