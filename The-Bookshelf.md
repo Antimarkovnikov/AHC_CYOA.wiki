@@ -1,13 +1,13 @@
 ...The Bookshelf.<br>
-&emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...
-<p alight=left><img height=800 src="https://i.imgur.com/gmrKMid.png">
-<img alt="01 Night of the Zealot" height=800 src="https://i.imgur.com/cff9Y9x.png">
-<img height=800 src="https://i.imgur.com/AwTmVmq.png">
-<img height=800 src="https://i.imgur.com/X8HYve1.png">
-<img height=800 src="https://i.imgur.com/av1HBex.png">
-<img height=800 src="https://i.imgur.com/d1Khj60.png">
-<img height=800 src="https://i.imgur.com/zYzeNJ1.png">
-<img height=800 src="https://i.imgur.com/pQfSsR1.png">
-<img height=800 src="https://i.imgur.com/5vLSeBT.png">
-<img height=800 src="https://i.imgur.com/Pexba1a.png">
+&emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left>
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://i.imgur.com/gmrKMid.png"></a>
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://i.imgur.com/cff9Y9x.png"></a>
+<img height=800 src="https://i.imgur.com/AwTmVmq.png"></a>
+<img height=800 src="https://i.imgur.com/X8HYve1.png"></a>
+<img height=800 src="https://i.imgur.com/av1HBex.png"></a>
+<img height=800 src="https://i.imgur.com/d1Khj60.png"></a>
+<img height=800 src="https://i.imgur.com/zYzeNJ1.png"></a>
+<img height=800 src="https://i.imgur.com/pQfSsR1.png"></a>
+<img height=800 src="https://i.imgur.com/5vLSeBT.png"></a>
+<img height=800 src="https://i.imgur.com/Pexba1a.png"></a>
 
