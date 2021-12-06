@@ -20,12 +20,12 @@ Or...<br>
 <br>
 Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading the PDFs<br>
 (Covers located in Lulu Covers Folder)<br>
-<b>Product Type:** Print Book<br>
-<b>Book size:** Digest size (5.5in x 8.5in)<br>
-<b>Interior Color:** Standard color (Premium doesn’t add enough to to be worth the cost)<br>
-<b>Paper Type:** 80# White paper<br>
-<b>Binding Type:** Hardcover<br>
-<b>Cover Finish:** Glossy (to match the Novellas)<br>
+<b>Product Type:</b> Print Book<br>
+<b>Book size:</b> Digest size (5.5in x 8.5in)<br>
+<b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
+<b>Paper Type:</b> 80# White paper<br>
+<b>Binding Type:</b> Hardcover<br>
+<b>Cover Finish:</b> Glossy (to match the Novellas)<br>
 </td><td>
 Total Cost without shipping or tax<br>
 <table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
@@ -34,26 +34,30 @@ Total Cost without shipping or tax<br>
 <tr><td>03 The Path to Carcosa</td><td>$20.16</td><td>$16.94</td></tr>
 <tr><td>04 The Forgotten Age</td><td>$27.83</td><td>$20.78</td></tr>
 <tr><td>05 The Circle Undone*</td><td>$25.13</td><td>$19.26</td></tr>
+<tr><td>06A The Dream-Quest</td><td>$21.37</td><td>$17.26</td></tr>
+<tr><td>06B The Web of Dreams</td><td>$21.22</td><td>$17.17</td></tr>
 <tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td></tr>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
 <tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table>
 *Return to the Circle Undone will be slightly more expensive due to its added length.</td></tr>
 <tr><td colspan=2>
 <H2>Return to Bookmarks</h2>
-There are three varieties
-Read is organized in sequential order so you can read it.
-Print is organized so you can print it on both sides. Make sure to have it flip on the short side to print so that everything aligns properly.  Then cut and laminate.  These are for people that don’t want to reprint the books when the Return to is released.
-Print  (for Return to books) is the same as the print version. But it doesn’t include the campaign guide sections that were included in the Return to guides.
+There are three varieties<br>
+<b>Read</b> is organized in sequential order so you can read it.<br>
+<b>Print</b> is organized so you can print it on both sides. Make sure to have it flip on the short side to print so that everything aligns properly.  Then cut and laminate.  These are for people that don’t want to reprint the books when the Return to is released.<br>
+<b>Print  (for Return to books)</b> is the same as the print version. But it doesn’t include the campaign guide sections that were included in the Return to guides.<p>
 
-Return to Guides Changes
-If there were changes were made to the campaign guide 
-The Forgotten Age
-	Added the extra intro to scenario 3 and the additional resolution.
-	Added option to spend XP to buy supplies at the end of scenario 3
-	Added optional resolution to scenario 4 to not replay the scenario for a penalty
-	Added the additional check supplies in scenario 7
-The Circle Undone
-	Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios
-	Added The Coven Intros and Resolutions
- 
+<b>Return to Guides Changes</b><br>
+If there were changes were made to the campaign guide <br>
+<i>The Forgotten Age</i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added the extra intro to scenario 3 and the additional resolution.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added option to spend XP to buy supplies at the end of scenario 3<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added optional resolution to scenario 4 to not replay the scenario for a penalty.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added the additional check supplies in scenario 7<br>
+<i>The Circle Undone</i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Added The Coven Intros and Resolutions.<br>
 </td></tr></table>
+<hr width="25%">
+<li>Now that you understand how to print the books... Browse the shelves of the library to see what they have available,<br>
+&emsp;Go to page 42.
