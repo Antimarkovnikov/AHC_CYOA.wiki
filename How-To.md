@@ -1,4 +1,4 @@
-...from page 38. (How to Buy the Books)
+...from page 39. (How to Buy the Books)
 
 The owner looks at you quizzically when you ask him, "how do I buy one of these books?"
 "Buy?", he asks confused. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.
