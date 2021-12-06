@@ -1,7 +1,7 @@
-<h2>01 Night of the Zealot</h2>
-A short tome recalling the discovery of a ghoul cult under Arkham.<br>
+...from page 42 (Night of the Zealot).
+A short tome recalling the discovery of a ghoul cult under Arkham. (47 pages long.)<br>
 <img height="400" src="https://i.imgur.com/nDYLONr.png"><br>
-47 Pages.
+
 <br>
 <br>
 <hr width="25%">
