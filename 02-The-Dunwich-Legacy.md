@@ -1,18 +1,15 @@
 ...from page 42 (The Dunwhich Legacy).<br>
 &emsp;&emsp;&emsp;A sequel to The Dunwich Horror by H.P. Lovecraft. A story of dark and decaying Dunwich and the unspeakable things that were summoned there. (149 pages long.)<p>
-<img height="400" src="https://i.imgur.com/nDYLONr.png">&emsp;<img height="400" src="https://i.imgur.com/DKHTdsP.jpg"><img height="400" src="https://i.imgur.com/FeWV43M.jpg"><br>
+<img height="400" src="https://i.imgur.com/DrZhPvs.png">&emsp;<img height="400" src="https://i.imgur.com/3ANXLmG.jpg"><img height="400" src="https://i.imgur.com/ISzHXxy.jpg"><br>
 
 <br>
 <br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Night%20of%20the%20Zealot%20Cover.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/01%20Night%20of%20the%20Zealot%20Cover%20LULU.pdf">right click this link and select Save as.</a>
-<li>To download an alternate cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Night%20of%20the%20Zealot%20Cover_alt.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/01%20Night%20of%20the%20Zealot%20Cover%20LULU_alt.pdf">right click this link and select Save as.</a>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/02%20The%20Dunwich%20Legacy%20Cover.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/02%20The%20Dunwich%20Legacy%20Cover%20LULU.pdf">right click this link and select Save as.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Night%20of%20the%20Zealot.pdf">Right click this link and select Save as.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/02%20The%20Dunwich%20Legacy.pdf">Right click this link and select Save as.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
