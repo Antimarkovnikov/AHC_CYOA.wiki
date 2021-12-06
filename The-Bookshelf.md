@@ -1,7 +1,7 @@
 ...The Bookshelf.<br>
 &emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...
 <p alight=left><img height=800 src="https://i.imgur.com/gmrKMid.png">
-<img height=800 src="https://i.imgur.com/cff9Y9x.png">
+<img alt="01 Night of the Zealot" height=800 src="https://i.imgur.com/cff9Y9x.png">
 <img height=800 src="https://i.imgur.com/AwTmVmq.png">
 <img height=800 src="https://i.imgur.com/X8HYve1.png">
 <img height=800 src="https://i.imgur.com/av1HBex.png">
