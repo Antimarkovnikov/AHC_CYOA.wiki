@@ -13,5 +13,5 @@ The investigators must decide:<br>
 <li>Browse the shelves of the library to see what they have available,<br>
 &emsp;Go to The CYOA Guides on page 42.
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
-&emsp;Go to The Changelog on page 42.
+&emsp;Go to The Changelog on page 44.
 </ul>
