@@ -9,9 +9,9 @@
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Inquire with the owner as to if the book is for sale,<br>
-&emsp;Go to How to Print on page 40.
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">Go to How to Print on page 40.</a>
 <li>Browse the shelves of the library to see what they have available,<br>
-&emsp;Go to The CYOA Guides on page 42.
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/The-Bookshelf">Go to The Bookshelf on page 42.</a>
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
 &emsp;Go to The Changelog on page 44.
 </ul>
