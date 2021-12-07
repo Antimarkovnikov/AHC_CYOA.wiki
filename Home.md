@@ -12,4 +12,6 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Chagnelog">Go to the Changelog on page 44.</a>
+<li>Ignore the books and see if there are any little trinkets at the front desk you could buy,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 46.</a>
 </ul>
