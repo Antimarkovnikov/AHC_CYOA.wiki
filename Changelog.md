@@ -1,5 +1,5 @@
 <h2>01 Night of the Zealot</h2>
-<h2>02 The Dunwich Legacy/h2>
+<h2>02 The Dunwich Legacy</h2>
 <h2>03 The Path to Carcosa</h2>
 <h2>04 The Forgotten Age</h2>
 <h2>05 The Circle Undone</h2>
