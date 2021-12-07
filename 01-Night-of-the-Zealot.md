@@ -1,6 +1,6 @@
 ...from page 42 (Night of the Zealot).<p>
 &emsp;&emsp;&emsp;A short tome recalling the discovery of a cult of ghouls under Arkham. (47 pages long.)<p>
-<img height="400" src="https://i.imgur.com/fcaRH9X.png">
+<img height="400" src="https://i.imgur.com/gmrKMid.png">
 <img height="400" src="https://i.imgur.com/nDYLONr.png">&emsp;
 <img height="400" src="https://i.imgur.com/DKHTdsP.jpg">
 <img height="400" src="https://i.imgur.com/FeWV43M.jpg"><br>
