@@ -27,7 +27,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Binding Type:</b> Hardcover<br>
 <b>Cover Finish:</b> Glossy (to match the Novellas)<br>
 </td><td>
-Total Cost without shipping or tax<br>
+<center>Total Cost in USD without shipping or tax<br>
 <table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
 <tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td></tr>
@@ -38,7 +38,7 @@ Total Cost without shipping or tax<br>
 <tr><td>06B The Web of Dreams</td><td>$21.22</td><td>$17.17</td></tr>
 <tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td></tr>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
-<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table>
+<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table></center>
 *Return to the Circle Undone will be slightly more expensive due to its added length.</td></tr>
 </table>
 <hr width="25%">
