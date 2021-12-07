@@ -3,7 +3,7 @@
 Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://i.imgur.com/gmrKMid.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://i.imgur.com/cff9Y9x.png"></a>&nbsp;
-a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Path-to-Carcosa"><img height=800 src="https://i.imgur.com/fcaRH9X.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Path-to-Carcosa"><img height=800 src="https://i.imgur.com/fcaRH9X.png"></a>&nbsp;
 <img height=800 src="https://i.imgur.com/X8HYve1.png"></a>&nbsp;
 <img height=800 src="https://i.imgur.com/av1HBex.png"></a>&nbsp;
 <img height=800 src="https://i.imgur.com/d1Khj60.png"></a>&nbsp;
