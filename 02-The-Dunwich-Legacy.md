@@ -1,4 +1,4 @@
-...from page 42 (The Dunwhich Legacy).<p>
+...from page 43 (The Dunwich Legacy).<p>
 &emsp;&emsp;&emsp;A sequel to The Dunwich Horror by H.P. Lovecraft. A story of dark and decaying Dunwich and the unspeakable things that were summoned there. (149 pages long.)<p>
 <img height="400" src="https://i.imgur.com/cff9Y9x.png"><img height="400" src="https://i.imgur.com/DrZhPvs.png">&emsp;
 <img height="400" src="https://i.imgur.com/3ANXLmG.jpg"><img height="400" src="https://i.imgur.com/ISzHXxy.jpg"><br>
