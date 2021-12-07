@@ -7,11 +7,11 @@
 Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
 If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
 <details> 
-  <summary>Changes made in the Return to the Forgotten Age guide.</summary>
-   Added the extra intro to scenario 3 and the additional resolution.<br>
-   Added option to spend XP to buy supplies at the end of scenario 3.<br>
-   Added optional resolution to scenario 4 to not replay the scenario for a penalty.<br>
-   Added the additional check supplies in scenario 7.<br>
+<summary>Changes made in the Return to the Forgotten Age guide.</summary>
+<ul><li>Added the extra intro to scenario 3 and the additional resolution.<br>
+<li>Added option to spend XP to buy supplies at the end of scenario 3.<br>
+<li>Added optional resolution to scenario 4 to not replay the scenario for a penalty.<br>
+<li>Added the additional check supplies in scenario 7.</ul><br>
 </details>
 
 <hr width="25%">
