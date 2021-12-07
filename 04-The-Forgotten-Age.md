@@ -1,5 +1,5 @@
 ...from page 42 (The Forgotten Age).<p>
-&emsp;&emsp;&emsp;A treacherous trek into the jungles of South America. (305 pages long with the Return To version being 311 Pages.)<p>
+&emsp;&emsp;&emsp;A treacherous trek back in time to the jungles of South America. (305 pages long with the Return To version being 311 Pages.)<p>
 <img height="400" src="https://i.imgur.com/X8HYve1.png"><img height="400" src="https://i.imgur.com/7F1gPok.png">&emsp;
 <img height="400" src="https://i.imgur.com/JTbk6Tr.jpg"><img height="400" src="https://i.imgur.com/t4SC6HJ.jpg"><br>
 <br>
