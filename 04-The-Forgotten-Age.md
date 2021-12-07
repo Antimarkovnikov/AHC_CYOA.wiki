@@ -21,7 +21,9 @@ The investigators must decide:<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age%20Cover.pdf">right click this link and select Save as.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/04%20The%20Forgotten%20Age%20Cover%20LULU.pdf">right click this link and select Save as.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age.pdf">Right click this link and select Save as.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age.pdf">Right click this link and select Save as.</a>
+<li>To download the Return To bookmark for the original version,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RTBookmarks">Go to page 48.</a></ul>
 
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
