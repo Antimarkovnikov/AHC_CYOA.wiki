@@ -1,6 +1,7 @@
 ...from page 42 (The Path to Carcosa).<p>
 &emsp;&emsp;&emsp;A look into madness and a story written by Robert W. Chambers that might drive someone insane. (211 pages long.)<p>
-<img height="400" src="https://i.imgur.com/VRZmjna.png">&emsp;<img height="400" src="https://i.imgur.com/0R8HXoy.jpg"><img height="400" src="https://i.imgur.com/6t7RYOP.jpg"><br>
+<img height="400" src="https://i.imgur.com/fcaRH9X.png"><img height="400" src="https://i.imgur.com/VRZmjna.png">&emsp;
+<img height="400" src="https://i.imgur.com/0R8HXoy.jpg"><img height="400" src="https://i.imgur.com/6t7RYOP.jpg"><br>
 
 <hr width="25%">
 The investigators must decide:<br>
