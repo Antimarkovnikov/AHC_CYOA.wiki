@@ -40,24 +40,7 @@ Total Cost without shipping or tax<br>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
 <tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table>
 *Return to the Circle Undone will be slightly more expensive due to its added length.</td></tr>
-<tr><td colspan=2>
-<H2>Return to Bookmarks</h2>
-There are three varieties<br>
-<b>Read</b> is organized in sequential order so you can read it.<br>
-<b>Print</b> is organized so you can print it on both sides. Make sure to have it flip on the short side to print so that everything aligns properly.  Then cut and laminate.  These are for people that don’t want to reprint the books when the Return to is released.<br>
-<b>Print  (for Return to books)</b> is the same as the print version. But it doesn’t include the campaign guide sections that were included in the Return to guides.<p>
-
-<H2>Return to Guides Changes</H2><br>
-If there were changes were made to the campaign guide <br>
-<b>The Forgotten Age</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added the extra intro to scenario 3 and the additional resolution.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added option to spend XP to buy supplies at the end of scenario 3<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added optional resolution to scenario 4 to not replay the scenario for a penalty.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added the additional check supplies in scenario 7<br>
-<b>The Circle Undone</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Added The Coven Intros and Resolutions.<br>
-</td></tr></table>
+</table>
 <hr width="25%">
 <ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
