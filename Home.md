@@ -14,4 +14,6 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Chagnelog">Go to the Changelog on page 44.</a>
 <li>Ignore the books and see if there are any little trinkets at the front desk you could buy,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 46.</a>
+<li>You look at yourself and feel ridiculous. You just just want to get to the files without all this extra "Fun" clutter,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA">Go to the main file directory.</a>
 </ul>
