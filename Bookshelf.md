@@ -1,7 +1,7 @@
 ...From page 39 (Bookshelf).<br>
 &emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left>
 Click on a title to pull out and inspect the book.<br>
-<table border=5 width="100%"><tr border=5><td width="75%" border=5>
+<table border=5><tr border=5><td border=5>
 <P align="center"><b>Available Books</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://i.imgur.com/o0NbQ1a.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://i.imgur.com/cff9Y9x.png"></a>&nbsp;
@@ -15,6 +15,9 @@ Click on a title to pull out and inspect the book.<br>
 <a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 </td><td>
 <P align="center"><b>Coming Soon</b></p><P align="right">
+&emsp;
+&emsp;
+&emsp;
 <a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 <a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 </td></tr></table>
