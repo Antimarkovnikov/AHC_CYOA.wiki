@@ -16,4 +16,4 @@ Click on a title to pull out and inspect the book.<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Return to the front of the shop,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">Return to the start on page 39.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">Return to page 39.</a>
