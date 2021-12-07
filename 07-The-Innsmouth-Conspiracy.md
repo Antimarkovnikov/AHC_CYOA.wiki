@@ -15,10 +15,9 @@ The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20Cover.pdf">right click this link and select Save as.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/07%20The%20Innsmouth%20Conspiracy%20Cover%20LULU.pdf">right click this link and select Save as.</a>
-<li>To download the interior of the Chronological Order book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Chronolognical.pdf">Right click this link and select Save as.</a>
-<li>To download the interior of the Play Order book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Play%20Order.pdf">Right click this link and select Save as.</a>
+<li>To download the interior of the book,<br>
+&emsp;If you are printing the Chronological Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Chronolognical.pdf">right click this link and select Save as.</a>
+&emsp;If you are printing the Play Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Play%20Order.pdf">right click this link and select Save as.</a>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#07-the-innsmouth-conspiracy">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
