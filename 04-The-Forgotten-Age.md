@@ -5,7 +5,7 @@
 <br>
 <b>Return To Guides</b><br>
 Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
-If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text..<br>
+If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
 
 <hr width="25%">
 The investigators must decide:<br>
