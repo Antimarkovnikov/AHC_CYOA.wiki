@@ -1,4 +1,4 @@
-...from page 43 (The Innsmouth).<p>
+...from page 43 (The Innsmouth Conspiracy).<p>
 &emsp;&emsp;&emsp;A prequel to The Shadow Over Innsmouth by H.P. Lovecraft. It appears report from the investigation into activities of The Order of Dagon but the pages are quite out of order. (Chronological Order is 253 pages long. Play Order is 249 pages long.)<p>
 <img height="400" src="https://i.imgur.com/pQfSsR1.png"><img height="400" src="https://i.imgur.com/ONW6rfe.png">&emsp;
 <img height="400" src="https://i.imgur.com/X8vCCzV.jpg"><img height="400" src="https://i.imgur.com/kQmtF8n.jpg"><br>
@@ -6,7 +6,7 @@
 <b>Chronological Order vs. Play Order</b><br>
 No spoilers. I would recommend the Chronological Order.
 <details> 
-<summary>Slight spoilers for the layout of the campaign</summary>
+<summary>Slight spoilers for the layout of the campaign.</summary>
 The campaign relies extensively on flashbacks and jumps around in time.  Starting in the middle of the story and unlocking memories that you play as scenarios.  The Chronological Order puts all the events in the order they happened.  So, when you have a memory flashback you turn back earlier in the book and then return to where you were after you complete the scenario.  Play Order is laid out in the same way that the official campaign guide is with scenario one following scenario two.  This is a simpler and easier way to follow the campaign with the Chronological layout being more thematic.
 </details>
 
