@@ -7,20 +7,20 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://i.imgur.com/cff9Y9x.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Path-to-Carcosa"><img height=800 src="https://i.imgur.com/fcaRH9X.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/04-The-Forgotten-Age"><img height=800 src="https://i.imgur.com/X8HYve1.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/av1HBex.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/d1Khj60.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/zYzeNJ1.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/pQfSsR1.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/5vLSeBT.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/05-The-Circle-Undone"><img height=800 src="https://i.imgur.com/av1HBex.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/06A-The-Dream-Quest"><img height=800 src="https://i.imgur.com/d1Khj60.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/06B-The-Web-of-Dreams"><img height=800 src="https://i.imgur.com/zYzeNJ1.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/07-The-Innsmouth-Conspiracy"><img height=800 src="https://i.imgur.com/pQfSsR1.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://i.imgur.com/5vLSeBT.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 </td><td>
 <P align="center"><b>Coming Soon</b></p><P align="right">
 &emsp;
 &emsp;
 &emsp;
-<a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
-<a href=""><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-%3F%3F%3F%3F"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 </td></tr></table>
 <br>
 <br>
