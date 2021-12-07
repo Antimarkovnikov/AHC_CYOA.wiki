@@ -1,0 +1,13 @@
+...from page 42 (The Path to Carcosa).<p>
+&emsp;&emsp;&emsp;A look into madness and a story written by Robert W. Chambers that might drive someone insane. (211 pages long.)<p>
+<img height="400" src="https://i.imgur.com/VRZmjna.png">&emsp;<img height="400" src="https://i.imgur.com/0R8HXoy.jpg"><img height="400" src="https://i.imgur.com/6t7RYOP.jpg"><br>
+
+<hr width="25%">
+The investigators must decide:<br>
+<ul><li>To download the cover for the book,<br>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/03%20The%20Path%20to%20Carcosa%20Cover.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/03%20The%20Path%20to%20Carcosa%20Cover%20LULU.pdf">right click this link and select Save as.</a>
+<li>To download the interior of the book,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/03%20The%20Path%20to%20Carcosa.pdf">Right click this link and select Save as.</a>
+<li>To place the book back on the shelf and look for another one,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
