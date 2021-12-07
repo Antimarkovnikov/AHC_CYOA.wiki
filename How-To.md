@@ -59,5 +59,5 @@ If there were changes were made to the campaign guide <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Added The Coven Intros and Resolutions.<br>
 </td></tr></table>
 <hr width="25%">
-<ul><li>Now that you understand how to print the books... Browse the shelves of the library to see what they have available,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">Return to page 42.</a>
+<ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
