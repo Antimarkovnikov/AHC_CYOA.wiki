@@ -1,35 +1,25 @@
-...from page 43 (The Circle Undone).<p>
-&emsp;&emsp;&emsp;An investigation into four murders at the Silver Twilight Lodge. (271 pages long with the Return to 299 Pages.)<p>
-<img height="400" src="https://i.imgur.com/pQfSsR1.png"><img height="400" src="https://i.imgur.com/1OumiYl.png">&emsp;
-<img height="400" src="https://i.imgur.com/kbKjKUb.jpg"><img height="400" src="https://i.imgur.com/30NEH91.jpg"><br>
+...from page 43 (The Innsmouth).<p>
+&emsp;&emsp;&emsp;A prequel to The Shadow Over Innsmouth by H.P. Lovecraft. It appears report from the investigation into activities of The Order of Dagon but the pages are quite out of order. (Chronological Order is 253 pages long. Play Order is 249 pages long.)<p>
+<img height="400" src="https://i.imgur.com/pQfSsR1.png"><img height="400" src="https://i.imgur.com/ONW6rfe.png">&emsp;
+<img height="400" src="https://i.imgur.com/X8vCCzV.jpg"><img height="400" src="https://i.imgur.com/kQmtF8n.jpg"><br>
 <br>
-<b>Return To Guides</b><br>
-Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
-If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
+<b>Chronological Order vs. Play Order</b><br>
+No spoilers. I would recommend the Chronological Order.
 <details> 
-<summary><b>Changes made in the Return to the Circle Undone guide.</b></summary>
-<ul><li>Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios.<br>
-<li>Added The Coven Intros and Resolutions.</ul><br>
+<summary>Slight spoilers for the layout of the campaign</summary>
+The campaign relies extensively on flashbacks and jumps around in time.  Starting in the middle of the story and unlocking memories that you play as scenarios.  The Chronological Order puts all the events in the order they happened.  So, when you have a memory flashback you turn back earlier in the book and then return to where you were after you complete the scenario.  Play Order is laid out in the same way that the official campaign guide is with scenario one following scenario two.  This is a simpler and easier way to follow the campaign with the Chronological layout being more thematic.
 </details>
 
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>If the investigators are printing the Return to version,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover%20-%20Return%20to.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20-%20Return%20To%20LULU.pdf">right click this link and select Save as.</a>
-<li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20-%20Return%20to.pdf">Right click this link and select Save as.</a></ul>
-
-<li>If the investigators are printing the original version,
-<ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20LULU.pdf">right click this link and select Save as.</a>
-<li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone.pdf">Right click this link and select Save as.</a>
-<li>To download the Return To bookmark for the original version,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to page 46.</a></ul>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20Cover.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/07%20The%20Innsmouth%20Conspiracy%20Cover%20LULU.pdf">right click this link and select Save as.</a>
+<li>To download the interior of the Chronological Order book,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Chronolognical.pdf">Right click this link and select Save as.</a>
+<li>To download the interior of the Play Order book,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Play%20Order.pdf">Right click this link and select Save as.</a>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#05-the-circle-undone">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#07-the-innsmouth-conspiracy">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
