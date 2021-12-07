@@ -5,7 +5,8 @@
 <h2>05 The Circle Undone</h2>
 An investigation into four murders at the Silver Twilight Lodge.<br>
 271 Pages. Return to 299 Pages.
-<h2>06 The Dream-Eaters</h2>
+<h2>06A The Dream-Eaters</h2>
+<h2>06B The Dream-Eaters</h2>
 Curiously there are two books here.  One about a group that delves into the realms of slumber.  And one about their friends who attempted to rescue them.<br>
 06A The Dream-Quest 199 Pages.
 06B The Web of Dreams 197 Pages.
