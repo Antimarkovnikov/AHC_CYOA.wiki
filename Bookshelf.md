@@ -18,7 +18,7 @@ Click on a title to pull out and inspect the book.<br>
 &emsp;
 &emsp;
 &emsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth"><img height=800 src="https://i.imgur.com/naAPiYi.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-%3F%3F%3F%3F"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
 </td></tr></table>
