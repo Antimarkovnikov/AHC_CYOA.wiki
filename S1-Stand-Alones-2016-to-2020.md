@@ -1,17 +1,14 @@
 ...from page 43 (The Circle Undone).<p>
-&emsp;&emsp;&emsp;An investigation into four murders at the Silver Twilight Lodge. (271 pages long with the Return to 299 Pages.)<p>
-<img height="400" src="https://i.imgur.com/5vLSeBT.png"><img height="400" src="https://i.imgur.com/1OumiYl.png">&emsp;
-<img height="400" src="https://i.imgur.com/kbKjKUb.jpg"><img height="400" src="https://i.imgur.com/30NEH91.jpg"><br>
+&emsp;&emsp;&emsp;A collection of the first six stand-alone adventures released for the game. (189 pages long.)<p>
+<img height="400" src="https://i.imgur.com/5vLSeBT.png"><img height="400" src="https://i.imgur.com/sMkWVqy.png">&emsp;
+<img height="400" src="https://i.imgur.com/vyw7GKV.jpg"><img height="400" src="https://i.imgur.com/tHhz3BN.jpg"><br>
 <br>
-<b>Return To Guides</b><br>
-Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
-If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
-<details> 
-<summary><b>Changes made in the Return to the Circle Undone guide.</b></summary>
-<ul><li>Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios.<br>
-<li>Added The Coven Intros and Resolutions.</ul><br>
-</details>
-
+**Curse of the Rougarou** - Investigate a string of killings in New Orleans.<br>
+**The Carnevale of Horrors** - A mysterious "invitation" bids you come to the Carnevale of Venice.<br>
+**The Labyrinths of Lunacy** - Kidnapped investigators must escape a madman's dungeon<br>
+**Guardians of the Abyss** - A sleeping sickness has overrun Cairo.  People fall asleep and are not waking up.<br>
+**Murder at the Excelsior Hotel** - I have answers. Room 225. Tonight. Come Alone. They're watching!<br>
+**The Blob that Ate Everything** - A meteor lands outside of Blackwater, MA and that was fine... Until it HATCHED.<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
