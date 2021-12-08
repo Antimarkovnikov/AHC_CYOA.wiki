@@ -1,16 +1,11 @@
-...from page 43 (The Circle Undone).<p>
-&emsp;&emsp;&emsp;An investigation into four murders at the Silver Twilight Lodge. (271 pages long with the Return to 299 Pages.)<p>
-<img height="400" src="https://i.imgur.com/Pexba1a.png"><img height="400" src="https://i.imgur.com/1OumiYl.png">&emsp;
-<img height="400" src="https://i.imgur.com/kbKjKUb.jpg"><img height="400" src="https://i.imgur.com/30NEH91.jpg"><br>
+...from page 43 (Dark Matter).<p>
+&emsp;&emsp;&emsp;A fan-made sequel to The Path to Carcosa set in the distant future. (139 pages long.)<p>
+<img height="400" src="https://i.imgur.com/Pexba1a.png"><img height="400" src="https://i.imgur.com/zzzVwTN.png">&emsp;
+<img height="400" src="https://i.imgur.com/9JXk1Am.jpg"><img height="400" src="https://i.imgur.com/b0wV4jT.jpg"><br>
 <br>
-<b>Return To Guides</b><br>
-Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
-If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
-<details> 
-<summary><b>Changes made in the Return to the Circle Undone guide.</b></summary>
-<ul><li>Added Tarot Deck explanation and Tarot Deck usage in the initial scenarios.<br>
-<li>Added The Coven Intros and Resolutions.</ul><br>
-</details>
+<b>Fan Made Content</b><br>
+Dark Matter is a fan made campaign that can be printed or played on TTS.<br>
+https://mysteriouschanting.wordpress.com/2020/10/17/dark-matter-campaign/<br>
 
 <hr width="25%">
 The investigators must decide:<br>
