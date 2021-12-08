@@ -10,11 +10,11 @@ https://mysteriouschanting.wordpress.com/2020/10/17/dark-matter-campaign/<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/03%20The%20Path%20to%20Carcosa%20Cover.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/03%20The%20Path%20to%20Carcosa%20Cover%20LULU.pdf">right click this link and select Save as.</a>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C1%20Dark%20Matter%20Cover.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C1%20Dark%20Matter%20Cover%20LULU.pdf">right click this link and select Save as.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/03%20The%20Path%20to%20Carcosa.pdf">Right click this link and select Save as.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C1%20Dark%20Matter.pdf">Right click this link and select Save as.</a>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#03-the-path-to-carcosa">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#c1-dark-matter">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
