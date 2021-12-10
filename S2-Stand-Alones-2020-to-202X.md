@@ -1,7 +1,10 @@
-...from page 43 (The Circle Undone).<p>
-&emsp;&emsp;&emsp;An investigation into four murders at the Silver Twilight Lodge. (271 pages long with the Return to 299 Pages.)<p>
-<img height="400" src="https://i.imgur.com/av1HBex.png"><img height="400" src="https://i.imgur.com/1OumiYl.png">&emsp;
-<img height="400" src="https://i.imgur.com/kbKjKUb.jpg"><img height="400" src="https://i.imgur.com/30NEH91.jpg"><br>
+...from page 43 (Stand-Alones 02).<p>
+&emsp;&emsp;&emsp;As you motion to grab the second volume of the Stand-Alones book off the shelf, the owner mutters loudly, not looking up from his book, "It's not quite finished."<br>
+&emsp;&emsp;&emsp;"What do you mean it's not quite finished?," you ask. "I can see it here on the shelf. There are clearly pages in it. What about it remains undone?"<br>
+&emsp;&emsp;&emsp;The owner lets out a loud "Harumph". "If you must know parts of it are completed and if you REALLY want it I can print them out for you on the office printer here.  But full book form is still taking shape."  You look back at the book confused, only to see it suddenly grow about about 20-30 extra pages.<br>
+&emsp;&emsp;&emsp;"Ah, that would be the new scenario becoming available," the owner offhandedly states.  You decided you'd best leave this book alone for now.<p>
+<img height="400" src="https://i.imgur.com/5vLSeBT.png"><img height="400" src="https://i.imgur.com/2BYEawk.png">&emsp;
+<img height="400" src="https://i.imgur.com/GSRjAKR.jpg"><img height="400" src="https://i.imgur.com/iRYuxng.jpg"><br>
 <br>
 <b>Return To Guides</b><br>
 Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
