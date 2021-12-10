@@ -1,6 +1,6 @@
 ...from page 43 (The Circle Undone).<p>
 &emsp;&emsp;&emsp;This book collects the designer challenges as well as the print and play challenge scenarios for the parallel investigators. (This collection is currently incomplete but will be finished soon!)<p>
-<img height="400" src="https://i.imgur.com/7PUaXoH.png"><img height="400" src="https://i.imgur.com/2BYEawk.png">&emsp;
+<img height="400" src="https://i.imgur.com/7PUaXoH.png"><img height="400" src="https://i.imgur.com/7Bux26U.png">&emsp;
 <img height="400" src="https://i.imgur.com/E0me04d.jpg"><img height="400" src="https://i.imgur.com/sEBJB5y.jpg"><br>
 <br>
 **Then it Multiplied** - Designer Challenge version of Undimensioned and Unseen from The Dunwich Legacy.<br>
