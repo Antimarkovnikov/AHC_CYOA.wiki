@@ -7,7 +7,7 @@
 No spoilers. I would recommend the Chronological Order.
 <details> 
 <summary>Slight spoilers for the layout of the campaign.</summary>
-The campaign relies extensively on flashbacks and jumps around in time.  Starting in the middle of the story and unlocking memories that you play as scenarios.  The Chronological Order puts all the events in the order they happened.  So, when you have a memory flashback you turn back earlier in the book and then return to where you were after you complete the scenario.  Play Order is laid out in the same way that the official campaign guide is with scenario two following scenario one.  This is a simpler and easier way to follow the campaign with the Chronological layout being more thematic.
+&emsp;&emsp;&emsp;The campaign relies extensively on flashbacks and jumps around in time.  Starting in the middle of the story and unlocking memories that you play as scenarios.  The Chronological Order puts all the events in the order they happened.  So, when you have a memory flashback you turn back earlier in the book and then return to where you were after you complete the scenario.  Play Order is laid out in the same way that the official campaign guide is with scenario two following scenario one.  This is a simpler and easier way to follow the campaign with the Chronological layout being more thematic.
 </details>
 
 <hr width="25%">
