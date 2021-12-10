@@ -1,7 +1,7 @@
 ...from page 43 (The Circle Undone).<p>
 &emsp;&emsp;&emsp;An investigation into four murders at the Silver Twilight Lodge. (271 pages long with the Return to 299 Pages.)<p>
 <img height="400" src="https://i.imgur.com/av1HBex.png"><img height="400" src="https://i.imgur.com/1OumiYl.png">&emsp;
-<img height="400" src="https://i.imgur.com/kbKjKUb.jpg"><img height="400" src="https://i.imgur.com/30NEH91.jpg"><br>
+<img height="400" src="https://i.imgur.com/E0me04d.jpg"><img height="400" src="https://i.imgur.com/sEBJB5y.jpg"><br>
 <br>
 <b>Return To Guides</b><br>
 Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
