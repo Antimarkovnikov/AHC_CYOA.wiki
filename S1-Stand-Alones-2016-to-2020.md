@@ -1,4 +1,4 @@
-...from page 43 (The Circle Undone).<p>
+...from page 43 (Stand-Alones 01).<p>
 &emsp;&emsp;&emsp;A collection of the first six stand-alone adventures released for the game. (189 pages long.)<p>
 <img height="400" src="https://i.imgur.com/5vLSeBT.png"><img height="400" src="https://i.imgur.com/sMkWVqy.png">&emsp;
 <img height="400" src="https://i.imgur.com/vyw7GKV.jpg"><img height="400" src="https://i.imgur.com/tHhz3BN.jpg"><br>
