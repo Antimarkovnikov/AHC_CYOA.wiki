@@ -1,4 +1,33 @@
+<p align="center">
+  <a href="https://linearmouse.org/#gh-light-mode-only">
+    <img src="/docs/favicon.svg" width="96" height="96" />
+  </a>
+  <a href="https://linearmouse.org/#gh-dark-mode-only">
+    <img src="/docs/favicon-dark.svg" width="96" height="96" />
+  </a>
+</p>
+
+This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
+ Legend
+To Be Fixed	Error found.  Still need to fix it.
+Critical Error	You might want to reprint the book.
+High Priority	Game breaking error but it can be easily fixed.
+Medium Priority	Relatively easy to figure out error solutions can be figured out without needing fixing. (But you should probably fix it anyway.)
+Low Priority	Formatting and spelling errors with no real impact on the game.
+
 <h2>01 Night of the Zealot</h2>
+2020 08 01 Started Changelog<br>
+2020 08 01 Wording Choice - pg 61 - Replace “When the game is complete:” with “When all the above is resolved:”<br>
+2020 08 08 Typo - p22 - If added to the first and third bullet points accidentally<br>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+<b>2020 10 19 Numbering - Pg11,13,15 - Continue to page 20. (Instead of 18)</b><br>
+<b>2020 10 19 Numbering - Pg17 - Continue to page 18. (Instead of 20)</b><br>
+2020 10 19 Updated Artwork<br>
+2020 11 15 Changed the Standalone Mode layout<br>
+2021 01 05 Changed Matthew Newman to MJ Newman - pg46<br>
+2021 02 03 Cover - Added alternative cover with the box art from the core set<br>
+2021 09 03 Changed Matthew Newman to MJ Newman - pg46 - Story Group <br>
+
 <h2>02 The Dunwich Legacy</h2>
 <h2>03 The Path to Carcosa</h2>
 <h2>04 The Forgotten Age</h2>
