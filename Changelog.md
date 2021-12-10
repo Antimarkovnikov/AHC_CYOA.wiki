@@ -20,6 +20,7 @@ This book is not completed.
 <h2>S1 Stand-Alones 2016-2020</h2>
 A collection of the first six stand-alone adventures released for the game.<br>
 189 Pages.
+<h2>S2 Stand-Alones 2020-202X</h2>
 <h2>C1 Dark Matter</h2>
 A fan-made sequel to The Path to Carcosa set in the distant future.<br>
 139 Pages.
