@@ -24,3 +24,5 @@ A collection of the first six stand-alone adventures released for the game.<br>
 <h2>C1 Dark Matter</h2>
 A fan-made sequel to The Path to Carcosa set in the distant future.<br>
 139 Pages.
+<h2>P1 Challenge Scenarios 2016-2021</h2>
+<h2>C2 Alice in Wonderland</h2>
