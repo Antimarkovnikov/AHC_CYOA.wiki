@@ -12,6 +12,6 @@ The investigators must decide:<br>
 <li>To download the interior of the book,<br>
 &emsp;<a href="">Right click this link and select Save as.</a>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#08-edge-of-the-earth">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
