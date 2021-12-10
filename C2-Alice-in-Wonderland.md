@@ -1,6 +1,6 @@
 ...from page 43 (Alice in Wonderland).<p>
 &emsp;&emsp;&emsp;As you touch the book you hear a silverly smooth voice whispering in your ear, "Ah. Ah. Ah. Not quite yet. The story is not complete." You rapidly turn towards the voice only to see a set of teeth set in a smile vanishing into thin air.  You take your hand off of the book and wonder if you should take a trip to Arkham Asylum.<p>
-&emsp;&emsp;&emsp;A Fan-Made sequel to Alice in Wonderland by Lewis Caroll. (Of indeterminate length.)<p>
+&emsp;&emsp;&emsp;A fan made sequel to Alice in Wonderland by Lewis Caroll. (Of indeterminate length.)<p>
 <img height="400" src="https://i.imgur.com/h3JHVcr.png"><img height="400" src="https://i.imgur.com/7JnD9Ux.png">&emsp;
 <img height="400" src=""><img height="400" src=""><br>
 <br>
