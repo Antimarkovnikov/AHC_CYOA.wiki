@@ -120,15 +120,51 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 2021 07 12 Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br>
 <i>2021 11 24 Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br>
 
-<h2>05 The Circle Undone</h2>
-An investigation into four murders at the Silver Twilight Lodge.
-271 Pages. Return to 299 Pages.
-<h2>06A The Dream-Eaters A: The Dream-Quest</h2>
-<h2>06B The Dream-Eaters B: The Web of Dreams</h2>
-Curiously there are two books here.  One about a group that delves into the realms of slumber.  And one about their friends who attempted to rescue them.<br>
-06A The Dream-Quest 199 Pages.
-06B The Web of Dreams 197 Pages.
-<h2>07 The Innsmouth Conspiracy</h2>
+<h1>05 The Circle Undone</h1>
+<h2>Original Version</h2>
+2020 08 01 Started Changelog<br>
+2020 08 08 Spelling - pg10 - Disappearance in the title was misspelled.<br>
+2020 09 17 Formatting Error - Pg245 - For an average experience should be its own line<br>
+<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+<b>2020 10 06 Numbering - Pg151 - After you have asked three questions, Go to page 166. (Instead of 164.)<br>
+2020 11 14 Numbering - pg195 - Should lead to page 198 instead of 200<br>
+2020 11 14 Error - pg219 - “If you have accepted your fate” Twice<br>
+2020 11 15 Error - pg 197,199 - Each investigator begins play in Southside.</b><br>
+2020 11 15 Formatting - pg 196,198 - Formatting of the Tarot Card name<br>
+2020 11 29 Updated Artwork<br>
+2020 12 18 Formatting - pg 50-69 - Corrected the scenario icon in the watermark<br>
+<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg252</i><br>
+2021 02 05 Updated cover image alignment<br>
+2021 02 05 Normalized continue to vs go to vs proceed to<br>
+2021 02 05 Artwork - pg265 - added new art<br>
+2021 03 06 Artwork - pg168-170 - added new art and expanded old art<br>
+2021 03 06 Typo - pg174 - second from last bullet point wasn’t separated from the one before<br>
+2021 03 16 Typo - pg 35 - If Resolution 4 (R3)... wrong abbreviation<br>
+2021 03 16 Typo - pg 142 - …from page 101… should be 135<br>
+<b>2021 03 16 Numbering - pg 185 - Go to page 192… should be 194</b><br>
+2021 03 16 Numbering - pg 200 - ..from page 195… should be 197<br>
+2021 03 27 Cover size updated to match the additional pages added.<br>
+2021 08 04 Updated Artwork - pg 125-131, 208, 224<br>
+<b>2021 11 14 Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br>
+
+<h2>Return to Version</h2>
+2021 06 22 Book Officially Released<br>
+<b>2021 07 06 Typo - pg 28 - the Tarot Deck and refers to the list below</b><br>
+2021 07 06 Typo - pg 206 -Now is the time to reap the reward for your loyalty<br>
+2021 07 12 Renamed files to Return to from Modified Return to.<br>
+2021 08 04 Updated Artwork - pg 133-139, 230, 248<br>
+2021 10 10 Updated Artwork - pg 185<br>
+<b>2021 11 14 Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br>
+
+<h1>06 The Dream-Eaters</h1>
+<h2>06A The Dream-Quest</h2>
+<b>2021 11 30 Book Officially Released</b><br>
+
+<h2>06B The Web of Dreams</h2>
+<b>2021 11 30 Book Officially Released</b><br>
+
+<h1>07 The Innsmouth Conspiracy</h1>
 A prequel to The Shadow Over Innsmouth by H.P. Lovecraft.  A report from the investigation into activities of The Order of Dagon.<br>
 Chronological 253 Pages.
 Play Order 249 Pages.
