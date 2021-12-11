@@ -215,7 +215,7 @@ Awaiting the release of Parallel Wendy<Br>
 2021 08 11 Book Officially Released<br>
 2021 08 18 Art - pg78,79 - Fixed small issue with the art<br>
 2021 09 23 Omission - pg80 - which chaos tokens to add<br>
-<p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p><br>
+<p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p>
 2021 09 23 Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br>
 2021 09 27 Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br>
 
