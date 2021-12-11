@@ -1,11 +1,12 @@
 This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
 
 <h2>Legend</h2>
-<a href="">Critical Error&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You might want to reprint the book.</a><br>
-<b>High Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Game breaking error but it can be easily fixed.</b><br>
-<i>Medium Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Relatively easy to figure out error solutions can be figured out without needing fixing.</i><br>
-Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and spelling errors with no real impact on the game.<br>
-To Be Fixed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error found.  Still need to fix it. Regular text with no Date.
+<table>
+<tr><td><a href="">Critical Error</a></td><td><a href="">You might want to reprint the book.</a></td></tr>
+<tr><td><b>High Priority</td><td><b>Game breaking error but it can be easily fixed.</td></tr>
+<tr><td><i>Medium Priority</td><td><i>Relatively easy to figure out error solutions can be figured out without needing fixing.</i></td></tr>
+<tr><td>Low Priority</td><td>Formatting and spelling errors with no real impact on the game.</td></tr>
+<tr><td>To Be Fixed</td><td>Error found.  Still need to fix it. Regular text with no Date.</td></tr></table>
 
 <h1>01 Night of the Zealot</h1>
 <table>
