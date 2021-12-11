@@ -1,7 +1,7 @@
 ...from page 43 (The Circle Undone).<p>
 &emsp;&emsp;&emsp;Curiously where there should be one book there are two books instead. You brush away some cobwebs and take a closer look. This one seems to be the records of an experiment with sleep gone awry. The other seems to be connected to it but you'll have to go back and pick it up to find out more about it. (06A The Web of Dreams is 197 pages long.)<p>
-<img height="400" src="https://i.imgur.com/zYzeNJ1.png"><img height="400" src="https://i.imgur.com/tvsg3Gc.png">&emsp;
-<img height="400" src="https://i.imgur.com/DA87Tk6.jpg"><img height="400" src="https://i.imgur.com/e3Qjmkb.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/06B%20Web%20of%20Dreams.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/06B%20Web%20of%20Dreams.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/06BA.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/06BB.jpg"><br>
 
 <hr width="25%">
 The investigators must decide:<br>
