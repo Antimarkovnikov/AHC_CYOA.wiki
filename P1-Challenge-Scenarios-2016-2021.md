@@ -1,7 +1,7 @@
 ...from page 43 (The Circle Undone).<p>
 &emsp;&emsp;&emsp;This book collects the designer challenges as well as the print and play challenge scenarios for the parallel investigators. (This collection is currently incomplete but will be finished soon!)<p>
-<img height="400" src="https://i.imgur.com/7PUaXoH.png"><img height="400" src="https://i.imgur.com/7Bux26U.png">&emsp;
-<img height="400" src="https://i.imgur.com/E0me04d.jpg"><img height="400" src="https://i.imgur.com/sEBJB5y.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/P1%20Challenge%20Scenarios.png">&emsp;
+<img height="400" src="https://https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P1B.jpg"><br>
 <br>
 **Then it Multiplied** - Designer Challenge version of Undimensioned and Unseen from The Dunwich Legacy.<br>
 **Death Itself** - Designer Challenge version of The Pallid Mask from The Path to Carcosa.<br>
