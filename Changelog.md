@@ -6,7 +6,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 > Critical Error&nbsp;&nbsp;&nbsp;&nbsp;You might want to reprint the book.
 
 **High Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Game breaking error but it can be easily fixed.**<br>
-*Medium Priority&nbsp;&nbsp;Relatively easy to figure out error solutions can be figured out without needing fixing. (But you should probably fix it anyway.)*<br>
+*Medium Priority&nbsp;&nbsp;Relatively easy to figure out error solutions can be figured out without needing fixing.*<br>
 Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and spelling errors with no real impact on the game.<br>
 
 <h1>01 Night of the Zealot</h1>
