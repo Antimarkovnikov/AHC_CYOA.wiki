@@ -22,7 +22,7 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 2021 02 03 Cover - Added alternative cover with the box art from the core set<br>
 2021 09 03 Changed Matthew Newman to MJ Newman - pg46 - Story Group <br>
 
-<h2>02 The Dunwich Legacy</h2>
+<h1>02 The Dunwich Legacy</h1>
 2020 08 01 Started Changelog<br>
 2020 08 08 Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br>
 2020 08 09 Spelling - pg10 - Extracurricular Activities was misspelled<br>
@@ -32,7 +32,7 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 2020 11 29 Errata - pg73 - Added change to Blood on the Altar no resolution.<br>
 <i>2020 01 05 Changed Matthew Newman to MJ Newman - pg142</i>
 
-<h2>03 The Path to Carcosa</h2>
+<h1>03 The Path to Carcosa</h1>
 2020 08 01 Started Changelog<br>
 <b>2020 08 01 Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;Daniel Was Possessed - Go to page 86.<br>
@@ -64,9 +64,33 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 <i>2021 08 22 Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i>
 2021 12 06 Cover Formatting - Cover - Properly centered the Cycle Icon<br>
 
-<h2>04 The Forgotten Age</h2>
+<h1>04 The Forgotten Age</h1>
+<h2>Original Version</h2>
+2020 08 01 Started Changelog<br>
+2020 08 01 Wording Choice - pg 229 - If no resolution was reached (each investigator resigned or was defeated) <br>
+<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+2020 11 09 Updated Artwork<br>
+2020 11 13 Typo - pg 182 - minicard instead of minipcard<br>
+2020 11 15 Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br>
+2020 11 15 Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br>
+2020 11 29 Eratta - pg 105 - added a word - 2 fewer cards in his or her opening hand.<br>
+<b>2020 11 29 Typo - pg 243 - Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br>
+2020 12 18 Text - pg 297,299 - Added text to Scenario IX<br>
+<b>2020 12 18 Typo - pg 61 - Added hidden All Investigators are Killed.</b><br>
+2021 01 04 Cover - Removed quotation marks to match other books<br>
+<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg290</i><br>
+2021 02 03 Cover - Resized Lulu cover to correct size.<br>
+2021 02 05 Typo - pg 100 - Boundary instead of Boundry<br>
+2021 02 05 Updated Cover Artwork<br>
+<b>2021 02 09 Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br>
+2021 04 26 Formatting - pg 275 - What is written in the campaign log should be italicized<br>
+2021 06 20 Typo - pg 203 - For each provisions that was <b>not</b> crossed off.<br>
+
+<h2>Return to Version</h2>
+
 <h2>05 The Circle Undone</h2>
-An investigation into four murders at the Silver Twilight Lodge.<br>
+An investigation into four murders at the Silver Twilight Lodge.
 271 Pages. Return to 299 Pages.
 <h2>06A The Dream-Eaters A: The Dream-Quest</h2>
 <h2>06B The Dream-Eaters B: The Web of Dreams</h2>
