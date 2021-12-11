@@ -88,6 +88,37 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 2021 06 20 Typo - pg 203 - For each provisions that was <b>not</b> crossed off.<br>
 
 <h2>Return to Version</h2>
+2020 08 01 Started Changelog<br>
+2020 08 01 Wording Choice - pg 231 - If no resolution was reached (each investigator resigned or was defeated)<br>
+2020 08 08 Wording Choice - pg97 - We changed to I.<br>
+2020 08 09 Numbering - pg5 - Prologue starts on page 12 not page 8.<br>
+<I>2020 08 11 Numbering - pg153 - If six paths are known to you . Go to page 162. (Instead of 160)<br>
+2020 08 11 Numbering - pg181 - Continue to setup on page 182. (Instead of 180)<br>
+2020 08 11 Numbering - pg229 - See “Pursuit” / ”Depth Level” on page 230. (Instead of 228)</I><br>
+<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+2020 11 09 Updated Artwork<br>
+2020 11 13 Typo - pg 184 - minicard instead of minipcard<br>
+2020 11 15 Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br>
+2020 11 15 Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br>
+2020 11 29 Eratta - pg 105 - added a word - 2 fewer cards in his or her <b>opening</b> hand.<br>
+<b>2020 11 29 Typo - pg 245 -Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br>
+2020 11 29 Eratta - pg 97 - added Harbinger Rules<br>
+2020 12 18 Text - pg 297,299 - added text to Scenario IX<br>
+<b>2020 12 18 Typo - pg 61 - Added hidden All Investigators are Killed.</b><br>
+2021 01 04 Typo - Pg1 - Roseville, MN not MA ACTUALLY FIXED IT THIS TIME GUYS!<br>
+2021 01 04 Cover - Removed quotation marks to match other books<br>
+<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg292</i><br>
+2021 02 03 Cover - Resized Lulu cover to correct size.<br>
+2021 02 05 Typo - pg 100 - Boundary instead of Boundry<br>
+2021 02 05 Updated Cover Artwork<br>
+<b>2021 02 09 Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br>
+2021 03 16 Numbering - pg 5 - City of Archives should be page 174 instead of 172<br>
+2021 04 26 Formatting - pg 277 - What is written in the campaign log should be italicized<br>
+2021 06 20 Typo - pg 205 - For each provisions that was not crossed off,<br>
+<b>2021 07 12 Numbering - pg 151 - If six paths are known to you, Go to page 162.<br>
+2021 07 12 Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br>
+<i>2021 11 24 Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br>
 
 <h2>05 The Circle Undone</h2>
 An investigation into four murders at the Silver Twilight Lodge.
