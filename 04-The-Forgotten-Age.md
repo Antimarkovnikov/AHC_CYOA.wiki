@@ -1,7 +1,7 @@
 ...from page 43 (The Forgotten Age).<p>
 &emsp;&emsp;&emsp;A treacherous trek back in time to the jungles of South America. (305 pages long with the Return To version being 311 Pages.)<p>
-<img height="400" src="https://i.imgur.com/X8HYve1.png"><img height="400" src="https://i.imgur.com/7F1gPok.png">&emsp;
-<img height="400" src="https://i.imgur.com/JTbk6Tr.jpg"><img height="400" src="https://i.imgur.com/t4SC6HJ.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/04%20Forgotten%20Age.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/04%20Forgotten%20Age.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/04A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/04B.jpg"><br>
 <br>
 <b>Return To Guides</b><br>
 Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
