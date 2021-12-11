@@ -1,7 +1,7 @@
 ...from page 43 (Dark Matter).<p>
 &emsp;&emsp;&emsp;A fan-made sequel to The Path to Carcosa set in the distant future. (139 pages long.)<p>
-<img height="400" src="https://i.imgur.com/Pexba1a.png"><img height="400" src="https://i.imgur.com/zzzVwTN.png">&emsp;
-<img height="400" src="https://i.imgur.com/9JXk1Am.jpg"><img height="400" src="https://i.imgur.com/b0wV4jT.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C1%20Dark%20Matter.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C1B.jpg"><br>
 <br>
 <b>Fan Made Content</b><br>
 Dark Matter is a fan made campaign that can be printed or played on TTS.  <a href="https://mysteriouschanting.wordpress.com/2020/10/17/dark-matter-campaign/">It is available here if you follow this link.</a><br>
