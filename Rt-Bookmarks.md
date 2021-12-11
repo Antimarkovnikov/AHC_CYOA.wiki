@@ -1,5 +1,5 @@
-...Return to Bookmarks.<br>
-&emsp;&emsp;&emsp;You peruse the trinkets that are available at the front desk.  The owner keeps a wary eye on you but doesn't interfere as you pick up and examine the bookmarks more closely.  They seem to contain most of what came in the Return to Expansions but in a handy format you can use to keep track of what page you're on. Neat.<br>
+...Return to Bookmarks.<p>
+&emsp;&emsp;&emsp;You peruse the trinkets that are available at the front desk.  The owner keeps a wary eye on you but doesn't interfere as you pick up and examine the bookmarks more closely.  They seem to contain most of what came in the Return to Expansions but in a handy format you can use to keep track of what page you're on. Neat.<p>
 &emsp;&emsp;&emsp;These files are to be printed front and back flipped along the short edge.<br>
 <h1>01 Night of the Zealot</h1>
 Useful if you have the regular version of the Night of the Zealot CYOA book<br>
@@ -27,9 +27,9 @@ Useful if you have the Return to version of The Circle Undone CYOA book<br>
 <img src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Rt%20Bookmarks/05%20Return%20to.jpg" height=400><p>
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>If the investigators are printing the Original Book versions,
+<ul><li>If the investigators are printing the Original Book versions,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print.pdf">Right click this link and select Save as.</a><br>
-<li>If the investigators are printing the Return to Books version,
+<li>If the investigators are printing the Return to Books version,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Return%20to%20books).pdf">Right click this link and select Save as.</a><br>
 <li>To see what has changed since last you looked at these bookmarks,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#return-to-bookmarks">Go to the Changelog on page 44.</a>
