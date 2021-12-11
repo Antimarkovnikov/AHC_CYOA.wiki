@@ -1,7 +1,7 @@
 ...from page 43 (Night of the Zealot).<p>
 &emsp;&emsp;&emsp;A short tome recalling the discovery of a cult of ghouls under Arkham. (47 pages long.)<p>
-<img height="400" src="https://i.imgur.com/o0NbQ1a.png"><img height="400" src="https://i.imgur.com/nDYLONr.png">&emsp;
-<img height="400" src="https://i.imgur.com/DKHTdsP.jpg"><img height="400" src="https://i.imgur.com/FeWV43M.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/01%20Night%20of%20the%20Zealot.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/01%20Zealot.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/01A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/01B.jpg"><br>
 
 <hr width="25%">
 The investigators must decide:<br>
