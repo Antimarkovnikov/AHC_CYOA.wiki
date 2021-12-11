@@ -1,7 +1,7 @@
 ...from page 43 (The Innsmouth Conspiracy).<p>
 &emsp;&emsp;&emsp;A prequel to The Shadow Over Innsmouth by H.P. Lovecraft. It appears report from the investigation into activities of The Order of Dagon but the pages are quite out of order. (Chronological Order is 253 pages long. Play Order is 249 pages long.)<p>
-<img height="400" src="https://i.imgur.com/pQfSsR1.png"><img height="400" src="https://i.imgur.com/ONW6rfe.png">&emsp;
-<img height="400" src="https://i.imgur.com/X8vCCzV.jpg"><img height="400" src="https://i.imgur.com/kQmtF8n.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/07%20Innsmouth.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/07%20Innsmouth.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/07A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/07B.jpg"><br>
 <br>
 <b>Chronological Order vs. Play Order</b><br>
 No spoilers. I would recommend the Chronological Order.
