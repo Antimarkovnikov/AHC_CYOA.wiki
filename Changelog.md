@@ -1,6 +1,8 @@
-<h2><a href="#gh-light-mode-only"><img src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Icons/B%2001.png" width="24" height="24" /></a>
-<a href="#gh-dark-mode-only"><img src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Icons/W%2001.png" width="24" height="24" /></a>
+<h2
+[GitHub-Mark-Light](https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Icons/W%2001.png#gh-dark-mode-only)![GitHub-Mark-Dark](https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Icons/B%2001.png#gh-light-mode-only)
 &nbsp;01 Night of the Zealot</h2>
+
+[GitHub-Mark-Light](https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png#gh-dark-mode-only)![GitHub-Mark-Dark](https://user-images.githubusercontent.com/3369400/139448065-39a229ba-4b06-434b-bc67-616e2ed80c8f.png#gh-light-mode-only)
 
 This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
  Legend
