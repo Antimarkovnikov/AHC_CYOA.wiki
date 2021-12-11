@@ -1,7 +1,7 @@
 ...from page 43 (Stand-Alones 01).<p>
 &emsp;&emsp;&emsp;A collection of the first six stand-alone adventures released for the game. (189 pages long.)<p>
-<img height="400" src="https://i.imgur.com/5vLSeBT.png"><img height="400" src="https://i.imgur.com/sMkWVqy.png">&emsp;
-<img height="400" src="https://i.imgur.com/vyw7GKV.jpg"><img height="400" src="https://i.imgur.com/tHhz3BN.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/S1%202016-2020.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1B.jpg"><br>
 <br>
 **Curse of the Rougarou** - Investigate a string of killings in New Orleans.<br>
 **The Carnevale of Horrors** - A mysterious "invitation" bids you come to the Carnevale of Venice.<br>
