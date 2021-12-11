@@ -25,7 +25,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Paper Type:</b> 80# White paper<br>
 <b>Binding Type:</b> Hardcover<br>
 <b>Cover Finish:</b> Glossy (to match the Novellas)<p>
-<H2>Total Cost in USD without shipping or tax</H2><br>
+<H2>Total Cost in USD without shipping or tax</H2>
 <table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
 <tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td></tr>
