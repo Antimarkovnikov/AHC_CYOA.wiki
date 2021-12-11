@@ -1,8 +1,7 @@
 ...from page 43 (Alice in Wonderland).<p>
 &emsp;&emsp;&emsp;As you touch the book you hear a silverly smooth voice whispering in your ear, "Ah. Ah. Ah. Not quite yet. The story is not complete." You rapidly turn towards the voice only to see a set of teeth set in a smile vanishing into thin air.  You take your hand off of the book and wonder if you should take a trip to Arkham Asylum.<p>
 &emsp;&emsp;&emsp;A fan made sequel to Alice in Wonderland by Lewis Caroll. (Of indeterminate length.)<p>
-<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2%20Alice%20in%20Wonderland.png">
-<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C2%20Alice%20in%20Wonderland.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2%20Alice%20in%20Wonderland.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C2%20Alice%20in%20Wonderland.png">&emsp;
 <img height="400" src=""><img height="400" src=""><br>
 <br>
 <b>Fan Made Content</b><br>
