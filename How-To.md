@@ -4,8 +4,7 @@
 &emsp;&emsp;&emsp;"Buy?", he asks. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.
 
 <center><H2>How to Print</h2>
-This is a short guide of how to make the CYOA guides and what they are…
-<table><tr><td width=60%>
+This is a short guide of how to make the CYOA guides and what they are...
 <H2>Printing</H2>
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
 B&N Press is my preferred method of printing however they're US only.
@@ -25,9 +24,8 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
 <b>Paper Type:</b> 80# White paper<br>
 <b>Binding Type:</b> Hardcover<br>
-<b>Cover Finish:</b> Glossy (to match the Novellas)<br>
-</td><td>
-<center>Total Cost in USD without shipping or tax<br>
+<b>Cover Finish:</b> Glossy (to match the Novellas)<p>
+<H2>Total Cost in USD without shipping or tax</H2><br>
 <table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
 <tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td></tr>
@@ -39,8 +37,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td></tr>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
 <tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table></center>
-*Return to the Circle Undone will be slightly more expensive due to its added length.</td></tr>
-</table>
+*Return to the Circle Undone will be slightly more expensive due to its added length.<p>
 <hr width="25%">
 <ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
