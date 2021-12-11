@@ -1,13 +1,14 @@
 This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
-<h2>Legend</h2>
 
-<a href="">To Be Fixed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error found.  Still need to fix it.</a>
+<h2>Legend</h2>
+<a href="">To Be Fixed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error found.  Still need to fix it.</a><p>
 
 > Critical Error&nbsp;&nbsp;&nbsp;&nbsp;You might want to reprint the book.
 
 **High Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Game breaking error but it can be easily fixed.**<br>
 *Medium Priority&nbsp;&nbsp;Relatively easy to figure out error solutions can be figured out without needing fixing. (But you should probably fix it anyway.)*<br>
 Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and spelling errors with no real impact on the game.<br>
+
 <h1>01 Night of the Zealot</h1>
 2020 08 01 Started Changelog<br>
 2020 08 01 Wording Choice - pg 61 - Replace “When the game is complete:” with “When all the above is resolved:”<br>
@@ -22,7 +23,47 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 2021 09 03 Changed Matthew Newman to MJ Newman - pg46 - Story Group <br>
 
 <h2>02 The Dunwich Legacy</h2>
+2020 08 01 Started Changelog<br>
+2020 08 08 Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br>
+2020 08 09 Spelling - pg10 - Extracurricular Activities was misspelled<br>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+2020 10 19 Updated Artwork<br>
+2020 11 15 Re-exported PDF<br>
+2020 11 29 Errata - pg73 - Added change to Blood on the Altar no resolution.<br>
+<i>2020 01 05 Changed Matthew Newman to MJ Newman - pg142</i>
+
 <h2>03 The Path to Carcosa</h2>
+2020 08 01 Started Changelog<br>
+<b>2020 08 01 Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;Daniel Was Possessed - Go to page 86.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;Daniel Did Not Survive - Go to page 84.</b><br>
+2020 08 01 Incorrect Text - pg 155 - If Isimaru Haruko (Just Skin and Bones)...<br>
+2020 08 08 Text Missing - pg10 - End of second paragraph “was not alone in his delusions.”<br>
+2020 09 17 Numbering - Pg77,79 - Interlude II instead of Interlude I<br>
+<b>2020 09 28 Incorrect resolution results - Pg167 - 	Then, add 2 cultists and 2 tablet tokens to the chaos bag.<br>
+2020 09 28 Incorrect resolution results - Pg169 - 	Then, add 2 cultists and 2 elder thing tokens to the chaos bag.<br></b>
+2020 09 30 Typo - Pg179 - If Resolution 5 (R5) was reached… instead of Resolution 35<br>
+<b>2020 10 05 Cover - Updated cover art to higher resolution image<br></b>
+2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
+2020 10 20 Spelling - pg178 - Top of the page… Carcosa instead of Carcosa<br>
+2020 10 20 Updated Artwork<br>
+<b>2020 10 20 Added FAQ changes - pg53 - Add two elder thing tokens instead of two tablets tokens<br></b>
+2020 10 20 Added FAQ changes - pg81 - Reworded Interlude II<br>
+2020 11 15 Text and Layout - pg46 - (see below for suggested location placement.)<br>
+2020 11 15 Grammar - pg81 - If neither of the above [were] true when the Scenario ended…<br>
+2020 11 15 Updated Artwork<br>
+2020 11 15 Added Suggested Location placement - pg47 - for Scenario 3<br>
+2020 11 15 Added encounter icon for all of the Last King Dinner Guests<br>
+2021 01 17 Formatting - pg 7 -Removed an extra space from the bottom of the page<br>
+<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg206<br></i>
+2021 01 24 Incorrect Text - pg10 - Removed extra text from the first paragraph “not alone in his delusions.”<br>
+2021 02 05 Numbering - pg36 - should have been 35 instead of 335<br>
+2021 02 05 Updated Cover Artwork<br>
+<b>2021 03 21 Typo - pg 7 - Standard Chaos bag was missing a -1<br></b>
+2021 07 28 Typo - pg42 - Echoes of the Past<br>
+<i>2021 08 22 Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i>
+2021 12 06 Cover Formatting - Cover - Properly centered the Cycle Icon<br>
+
 <h2>04 The Forgotten Age</h2>
 <h2>05 The Circle Undone</h2>
 An investigation into four murders at the Silver Twilight Lodge.<br>
