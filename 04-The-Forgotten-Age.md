@@ -4,8 +4,8 @@
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/04A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/04B.jpg"><br>
 <br>
 <b>Return To Guides</b><br>
-Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
-If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
+&emsp;&emsp;&emsp;Return To guides add the campaign guide changes made in the Return To expansion for the chosen cycle. For the most part these will be obvious and will be easy to avoid if you're playing the campaign for the first time or you don't own the Return To expansion.<br>
+&emsp;&emsp;&emsp;If you wish to not use the Return To guide you can always use the insert that comes with the expansion as a bookmark.  Or if you printed your guide before the Return To Expansion was available, you can always print a Return To bookmark containing the missing campaign text.<br>
 <details> 
 <summary><b>Changes made in the Return to the Forgotten Age guide.</b></summary>
 <ul><li>Added the extra intro to scenario 3 and the additional resolution.<br>
