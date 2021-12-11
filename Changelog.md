@@ -1,12 +1,14 @@
 This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
- Legend
-To Be Fixed	Error found.  Still need to fix it.
-Critical Error	You might want to reprint the book.
-High Priority	Game breaking error but it can be easily fixed.
-Medium Priority	Relatively easy to figure out error solutions can be figured out without needing fixing. (But you should probably fix it anyway.)
-Low Priority	Formatting and spelling errors with no real impact on the game.
+<h2>Legend</h2>
 
-<h2>01 Night of the Zealot</h2>
+<a href="">To Be Fixed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error found.  Still need to fix it.</a>
+
+> Critical Error&nbsp;&nbsp;&nbsp;&nbsp;You might want to reprint the book.
+
+**High Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Game breaking error but it can be easily fixed.**<br>
+*Medium Priority&nbsp;&nbsp;Relatively easy to figure out error solutions can be figured out without needing fixing. (But you should probably fix it anyway.)*<br>
+Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and spelling errors with no real impact on the game.<br>
+<h1>01 Night of the Zealot</h1>
 2020 08 01 Started Changelog<br>
 2020 08 01 Wording Choice - pg 61 - Replace “When the game is complete:” with “When all the above is resolved:”<br>
 2020 08 08 Typo - p22 - If added to the first and third bullet points accidentally<br>
