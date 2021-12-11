@@ -1,7 +1,7 @@
 ...from page 43 (The Dream-Eaters: The Dream-Quest).<p>
 &emsp;&emsp;&emsp;Curiously where there should be one book there are two books instead. The description on this one states that it is about a group of investigators that delve into the realms of slumber.  The other seems to be connected to it but you'll have to go back and pick it up to find out more about it. (06A The Dream-Quest is 199 pages long.)<p>
-<img height="400" src="https://i.imgur.com/d1Khj60.png"><img height="400" src="https://i.imgur.com/XzJGxeU.png">&emsp;
-<img height="400" src="https://i.imgur.com/jckUL2w.jpg"><img height="400" src="https://i.imgur.com/Rb3v8pI.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/06A%20Dream%20Quest.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/06A%20Dream-Quest.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/06AA.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/06AB.jpg"><br>
 <br>
 <hr width="25%">
 The investigators must decide:<br>
