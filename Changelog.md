@@ -35,8 +35,8 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 <h1>03 The Path to Carcosa</h1>
 2020 08 01 Started Changelog<br>
 <b>2020 08 01 Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;Daniel Was Possessed - Go to page 86.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;Daniel Did Not Survive - Go to page 84.</b><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;Daniel Was Possessed - Go to page 86.<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;Daniel Did Not Survive - Go to page 84.</b><br>
 2020 08 01 Incorrect Text - pg 155 - If Isimaru Haruko (Just Skin and Bones)...<br>
 2020 08 08 Text Missing - pg10 - End of second paragraph “was not alone in his delusions.”<br>
 2020 09 17 Numbering - Pg77,79 - Interlude II instead of Interlude I<br>
@@ -165,18 +165,55 @@ Low Priority&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatting and
 <b>2021 11 30 Book Officially Released</b><br>
 
 <h1>07 The Innsmouth Conspiracy</h1>
-A prequel to The Shadow Over Innsmouth by H.P. Lovecraft.  A report from the investigation into activities of The Order of Dagon.<br>
-Chronological 253 Pages.
-Play Order 249 Pages.
-<h2>08 Edge of the Earth</h2>
-A sequel to At the Mountains of Madness by H.P. Lovecraft.<br>
-This book is not completed.
-<h2>S1 Stand-Alones 2016-2020</h2>
-A collection of the first six stand-alone adventures released for the game.<br>
-189 Pages.
+<h2>Chronological Order</h2>
+<b>2021 07 05 Book Officially Released</b><br>
+2021 07 28 Typo - pg08 -  indicated(s) how many are set aside an(d)<br>
+2021 07 28 Typo - pg09 - faceup to design(ate) this<br>
+<i>2021 07 28 Numbering - pg17 - return to page 116</i><br>
+2021 07 28 Numbering - pg25 - see page 27<br>
+2021 07 28 Numbering - pg112 - See page 16<br>
+2021 07 28 Numbering - pg113 - See page 17<br>
+2021 07 28 Updated Artwork - pg60 - Added Boat Art<br>
+2021 08 19 Numbering - pg48,56 - ...from page 184. Return to page 184.<br>
+2021 08 19 Numbering - pg72 - ...from page 116. Return to page 116.<br>
+2021 08 19 Numbering - pg188,190,192 - from page 185.<br>
+
+>2021 08 19 CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2
+
+2021 11 24 Formatting - pg171 - Reordered the Locations placement to make better sense<br>
+
+<h2>Play Order</h2>
+<b>2021 07 05 Book Officially Released</b><br><br>
+2021 07 28 Typo - pg08 -  indicated(s) how many are set aside an(d)<br><br>
+2021 07 28 Typo - pg09 - faceup to design(ate) this<br><br>
+2021 07 28 Updated Artwork - pg102 - Added Boat Art<br>
+<b>2021 08 19 Numbering - pg83 - No Resolution should go to 92. R1 should go to 94.<br>
+2021 08 19 Numbering - pg94 - Proceed to Scenario IV - Devil Reef on page 96.<br>
+2021 08 19 Numbering - pg107 - Flashback IX on page 108, X on page 110, XI on page 112<br>
+2021 08 19 Numbering - pg216 - Continue to the Epilogue on page 240.</b><br>
+
+>2021 08 19 CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2
+
+2021 11 24 Formatting - pg135 - Reordered the Locations placement to make better sense<br>
+
+<h1>08 Edge of the Earth</h1>
+Not Released<br>
+<h1>S1 Stand-Alones 2016-2020</h1>
+<b>2021 02 03 Book Officially Released</b><br>
+2021 08 04 Numbering - pg 104,106 - should be from page 103 instead of 99<br>
+
 <h2>S2 Stand-Alones 2020-202X</h2>
+Not Released<br>
 <h2>C1 Dark Matter</h2>
-A fan-made sequel to The Path to Carcosa set in the distant future.<br>
-139 Pages.
+2021 08 11 Final Version of Campaign Released<br>
+2021 08 11 Book Officially Released<br>
+2021 08 18 Art - pg78,79 - Fixed small issue with the art<br>
+2021 09 23 Omission - pg80 - which chaos tokens to add<br>
+<p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p><br>
+2021 09 23 Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br>
+2021 09 27 Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br>
+
 <h2>P1 Challenge Scenarios 2016-2021</h2>
 <h2>C2 Alice in Wonderland</h2>
