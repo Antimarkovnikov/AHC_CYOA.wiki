@@ -204,9 +204,13 @@ Not Released<br>
 <b>2021 02 03 Book Officially Released</b><br>
 2021 08 04 Numbering - pg 104,106 - should be from page 103 instead of 99<br>
 
-<h2>S2 Stand-Alones 2020-202X</h2>
+<h1>S2 Stand-Alones 2020-202X</h1>
 Not Released<br>
-<h2>C1 Dark Matter</h2>
+
+<h1>P1 Challenge Scenarios 2016-2021</h1>
+Awaiting the release of Parallel Wendy<Br>
+
+<h1>C1 Dark Matter</h1>
 2021 08 11 Final Version of Campaign Released<br>
 2021 08 11 Book Officially Released<br>
 2021 08 18 Art - pg78,79 - Fixed small issue with the art<br>
@@ -215,5 +219,5 @@ Not Released<br>
 2021 09 23 Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br>
 2021 09 27 Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br>
 
-<h2>P1 Challenge Scenarios 2016-2021</h2>
-<h2>C2 Alice in Wonderland</h2>
+<h1>C2 Alice in Wonderland</h1>
+2020 10 30 Final version of Campaign Released<br>
