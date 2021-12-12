@@ -171,7 +171,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <h2>06B The Web of Dreams</h2>
 <table>
 <tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
-<tr><td></td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr></table>
+<tr><td>2021 12 12</td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr></table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
 <h2>Chronological Order</h2>
