@@ -10,7 +10,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 
 <h1>01 Night of the Zealot</h1>
 <table>
-<tr><td>2020 08 01</td><td>Started Changelog</td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog</td></tr>
 <tr><td>2020 08 01</td><td>Wording Choice - pg 61 - Replace “When the game is complete:” with “When all the above is resolved:”<br></td></tr>
 <tr><td>2020 08 08</td><td>Typo - p22 - If added to the first and third bullet points accidentally<br></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
@@ -24,7 +24,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 
 <h1>02 The Dunwich Legacy</h1>
 <table>
-<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td>2020 08 08</td><td>Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br></td></tr>
 <tr><td>2020 08 09</td><td>Spelling - pg10 - Extracurricular Activities was misspelled<br></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
@@ -35,7 +35,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 
 <h1>03 The Path to Carcosa</h1>
 <table>
-<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td><b>2020 08 01</td><td><b>Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
 Daniel Was Possessed - Go to page 86.<br>
 Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
@@ -69,7 +69,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <h1>04 The Forgotten Age</h1>
 <h2>Original Version</h2>
 <table>
-<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td>2020 08 01</td><td>Wording Choice - pg 229 - If no resolution was reached (each investigator resigned or was defeated) <br></td></tr>
 <tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
@@ -92,7 +92,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h2>Return to Version</h2>
 <table>
-<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td>2020 08 01</td><td>Wording Choice - pg 231 - If no resolution was reached (each investigator resigned or was defeated)<br></td></tr>
 <tr><td>2020 08 08</td><td>Wording Choice - pg97 - We changed to I.<br></td></tr>
 <tr><td>2020 08 09</td><td>Numbering - pg5 - Prologue starts on page 12 not page 8.<br></td></tr>
