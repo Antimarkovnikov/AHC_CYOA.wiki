@@ -6,7 +6,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td><b>High Priority</td><td><b>Game breaking error but it can be easily fixed.</td></tr>
 <tr><td><i>Medium Priority</td><td><i>Relatively easy to figure out error solutions can be figured out without needing fixing.</i></td></tr>
 <tr><td>Low Priority</td><td>Formatting and spelling errors with no real impact on the game.</td></tr>
-<tr><td>To Be Fixed</td><td>Error found.  Still need to fix it. Regular text with no Date.</td></tr></table>
+<tr><td>To Be Fixed</td><td>Error found.  Still need to fix it. Regular text with no date.</td></tr></table>
 
 <h1>01 Night of the Zealot</h1>
 <table>
@@ -19,106 +19,110 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td>2020 10 19</td><td>Updated Artwork<br></td></tr>
 <tr><td>2020 11 15</td><td>Changed the Standalone Mode layout<br></td></tr>
 <tr><td>2021 01 05</td><td>Changed Matthew Newman to MJ Newman - pg46<br></td></tr>
-<tr><td>2021 02 03</td><td>Cover - Added alternative cover with the box art from the core set<br></td></tr>
-<tr><td>2021 09 03</td><td>Changed Matthew Newman to MJ Newman - pg46 - Story Group <br></td></tr></table>
+<tr><td>2021 02 03</td><td>Cover - Added alternative cover with the box art from the core set</td></tr>
+<tr><td>2021 09 03</td><td>Changed Matthew Newman to MJ Newman - pg46 - Story Group</td></tr></table>
 
 <h1>02 The Dunwich Legacy</h1>
-2020 08 01 Started Changelog<br>
-2020 08 08 Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br>
-2020 08 09 Spelling - pg10 - Extracurricular Activities was misspelled<br>
-2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
-2020 10 19 Updated Artwork<br>
-2020 11 15 Re-exported PDF<br>
-2020 11 29 Errata - pg73 - Added change to Blood on the Altar no resolution.<br>
-<i>2020 01 05 Changed Matthew Newman to MJ Newman - pg142</i>
+<table>
+<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td>2020 08 08</td><td>Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br></td></tr>
+<tr><td>2020 08 09</td><td>Spelling - pg10 - Extracurricular Activities was misspelled<br></td></tr>
+<tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
+<tr><td>2020 10 19</td><td>Updated Artwork<br></td></tr>
+<tr><td>2020 11 15</td><td>Re-exported PDF<br></td></tr>
+<tr><td>2020 11 29</td><td>Errata - pg73 - Added change to Blood on the Altar no resolution.<br></td></tr>
+<tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr></table>
 
 <h1>03 The Path to Carcosa</h1>
-2020 08 01 Started Changelog<br>
-<b>2020 08 01 Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;Daniel Was Possessed - Go to page 86.<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;Daniel Did Not Survive - Go to page 84.</b><br>
-2020 08 01 Incorrect Text - pg 155 - If Isimaru Haruko (Just Skin and Bones)...<br>
-2020 08 08 Text Missing - pg10 - End of second paragraph “was not alone in his delusions.”<br>
-2020 09 17 Numbering - Pg77,79 - Interlude II instead of Interlude I<br>
-<b>2020 09 28 Incorrect resolution results - Pg167 - 	Then, add 2 cultists and 2 tablet tokens to the chaos bag.<br>
-2020 09 28 Incorrect resolution results - Pg169 - 	Then, add 2 cultists and 2 elder thing tokens to the chaos bag.<br></b>
-2020 09 30 Typo - Pg179 - If Resolution 5 (R5) was reached… instead of Resolution 35<br>
-<b>2020 10 05 Cover - Updated cover art to higher resolution image<br></b>
-2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
-2020 10 20 Spelling - pg178 - Top of the page… Carcosa instead of Carcosa<br>
-2020 10 20 Updated Artwork<br>
-<b>2020 10 20 Added FAQ changes - pg53 - Add two elder thing tokens instead of two tablets tokens<br></b>
-2020 10 20 Added FAQ changes - pg81 - Reworded Interlude II<br>
-2020 11 15 Text and Layout - pg46 - (see below for suggested location placement.)<br>
-2020 11 15 Grammar - pg81 - If neither of the above [were] true when the Scenario ended…<br>
-2020 11 15 Updated Artwork<br>
-2020 11 15 Added Suggested Location placement - pg47 - for Scenario 3<br>
-2020 11 15 Added encounter icon for all of the Last King Dinner Guests<br>
-2021 01 17 Formatting - pg 7 -Removed an extra space from the bottom of the page<br>
-<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg206<br></i>
-2021 01 24 Incorrect Text - pg10 - Removed extra text from the first paragraph “not alone in his delusions.”<br>
-2021 02 05 Numbering - pg36 - should have been 35 instead of 335<br>
-2021 02 05 Updated Cover Artwork<br>
-<b>2021 03 21 Typo - pg 7 - Standard Chaos bag was missing a -1<br></b>
-2021 07 28 Typo - pg42 - Echoes of the Past<br>
-<i>2021 08 22 Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i>
-2021 12 06 Cover Formatting - Cover - Properly centered the Cycle Icon<br>
+<table>
+<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td><b>2020 08 01</td><td><b>Incorrect Numbering - pg 81 - Resolutions moved the correct references<br>
+Daniel Was Possessed - Go to page 86.<br>
+Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
+<tr><td>2020 08 01</td><td>Incorrect Text - pg 155 - If Isimaru Haruko (Just Skin and Bones)...<br></td></tr>
+<tr><td>2020 08 08</td><td>Text Missing - pg10 - End of second paragraph “was not alone in his delusions.”<br></td></tr>
+<tr><td>2020 09 17</td><td>Numbering - Pg77,79 - Interlude II instead of Interlude I<br></td></tr>
+<tr><td><b>2020 09 28</td><td><b>Incorrect resolution results - Pg167 - Then, add 2 cultists and 2 tablet tokens to the chaos bag.<br></td></tr>
+<tr><td>2020 09 28</td><td>Incorrect resolution results - Pg169 - Then, add 2 cultists and 2 elder thing tokens to the chaos bag.<br></b></td></tr>
+<tr><td>2020 09 30</td><td>Typo - Pg179 - If Resolution 5 (R5) was reached… instead of Resolution 35<br></td></tr>
+<tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image<br></b></td></tr>
+<tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
+<tr><td>2020 10 20</td><td>Spelling - pg178 - Top of the page… Carcosa instead of Carcosa<br></td></tr>
+<tr><td>2020 10 20</td><td>Updated Artwork<br></td></tr>
+<tr><td><b>2020 10 20</td><td><b>Added FAQ changes - pg53 - Add two elder thing tokens instead of two tablets tokens<br></b></td></tr>
+<tr><td>2020 10 20</td><td>Added FAQ changes - pg81 - Reworded Interlude II<br></td></tr>
+<tr><td>2020 11 15</td><td>Text and Layout - pg46 - (see below for suggested location placement.)<br></td></tr>
+<tr><td>2020 11 15</td><td>Grammar - pg81 - If neither of the above [were] true when the Scenario ended…<br></td></tr>
+<tr><td>2020 11 15</td><td>Updated Artwork<br></td></tr>
+<tr><td>2020 11 15</td><td>Added Suggested Location placement - pg47 - for Scenario 3<br></td></tr>
+<tr><td>2020 11 15</td><td>Added encounter icon for all of the Last King Dinner Guests<br></td></tr>
+<tr><td>2021 01 17</td><td>Formatting - pg 7 -Removed an extra space from the bottom of the page<br></td></tr>
+<tr><td><i>2021 01 17</td><td><i>Changed Matthew Newman to MJ Newman - pg206<br></i></td></tr>
+<tr><td>2021 01 24</td><td>Incorrect Text - pg10 - Removed extra text from the first paragraph “not alone in his delusions.”<br></td></tr>
+<tr><td>2021 02 05</td><td>Numbering - pg36 - should have been 35 instead of 335<br></td></tr>
+<tr><td>2021 02 05</td><td>Updated Cover Artwork<br></td></tr>
+<tr><td><b>2021 03 21</td><td><b>Typo - pg 7 - Standard Chaos bag was missing a -1<br></b></td></tr>
+<tr><td>2021 07 28</td><td>Typo - pg42 - Echoes of the Past<br></td></tr>
+<tr><td><i>2021 08 22</td><td><i>Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i></td></tr>
+<tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr></table>
 
 <h1>04 The Forgotten Age</h1>
 <h2>Original Version</h2>
-2020 08 01 Started Changelog<br>
-2020 08 01 Wording Choice - pg 229 - If no resolution was reached (each investigator resigned or was defeated) <br>
-<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
-2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
-2020 11 09 Updated Artwork<br>
-2020 11 13 Typo - pg 182 - minicard instead of minipcard<br>
-2020 11 15 Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br>
-2020 11 15 Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br>
-2020 11 29 Eratta - pg 105 - added a word - 2 fewer cards in his or her opening hand.<br>
-<b>2020 11 29 Typo - pg 243 - Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br>
-2020 12 18 Text - pg 297,299 - Added text to Scenario IX<br>
-<b>2020 12 18 Typo - pg 61 - Added hidden All Investigators are Killed.</b><br>
-2021 01 04 Cover - Removed quotation marks to match other books<br>
-<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg290</i><br>
-2021 02 03 Cover - Resized Lulu cover to correct size.<br>
-2021 02 05 Typo - pg 100 - Boundary instead of Boundry<br>
-2021 02 05 Updated Cover Artwork<br>
-<b>2021 02 09 Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br>
-2021 04 26 Formatting - pg 275 - What is written in the campaign log should be italicized<br>
-2021 06 20 Typo - pg 203 - For each provisions that was <b>not</b> crossed off.<br>
+<table>
+<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td>2020 08 01</td><td>Wording Choice - pg 229 - If no resolution was reached (each investigator resigned or was defeated) <br></td></tr>
+<tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
+<tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
+<tr><td>2020 11 09</td><td>Updated Artwork<br></td></tr>
+<tr><td>2020 11 13</td><td>Typo - pg 182 - minicard instead of minipcard<br></td></tr>
+<tr><td>2020 11 15</td><td>Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br></td></tr>
+<tr><td>2020 11 15</td><td>Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br></td></tr>
+<tr><td>2020 11 29</td><td>Eratta - pg 105 - added a word - 2 fewer cards in his or her opening hand.<br></td></tr>
+<tr><td><b>2020 11 29</td><td><b>Typo - pg 243 - Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br></td></tr>
+<tr><td>2020 12 18</td><td>Text - pg 297,299 - Added text to Scenario IX<br></td></tr>
+<tr><td><b>2020 12 18</td><td><b>Typo - pg 61 - Added hidden All Investigators are Killed.</b><br></td></tr>
+<tr><td>2021 01 04</td><td>Cover - Removed quotation marks to match other books<br></td></tr>
+<tr><td><i>2021 01 17</td><td><i>Changed Matthew Newman to MJ Newman - pg290</i><br></td></tr>
+<tr><td>2021 02 03</td><td>Cover - Resized Lulu cover to correct size.<br></td></tr>
+<tr><td>2021 02 05</td><td>Typo - pg 100 - Boundary instead of Boundry<br></td></tr>
+<tr><td>2021 02 05</td><td>Updated Cover Artwork<br></td></tr>
+<tr><td><b>2021 02 09</td><td><b>Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br></td></tr>
+<tr><td>2021 04 26</td><td>Formatting - pg 275 - What is written in the campaign log should be italicized<br></td></tr>
+<tr><td>2021 06 20</td><td>Typo - pg 203 - For each provisions that was <b>not</b> crossed off.<br></td></tr></table>
 
 <h2>Return to Version</h2>
-2020 08 01 Started Changelog<br>
-2020 08 01 Wording Choice - pg 231 - If no resolution was reached (each investigator resigned or was defeated)<br>
-2020 08 08 Wording Choice - pg97 - We changed to I.<br>
-2020 08 09 Numbering - pg5 - Prologue starts on page 12 not page 8.<br>
-<I>2020 08 11 Numbering - pg153 - If six paths are known to you . Go to page 162. (Instead of 160)<br>
-2020 08 11 Numbering - pg181 - Continue to setup on page 182. (Instead of 180)<br>
-2020 08 11 Numbering - pg229 - See “Pursuit” / ”Depth Level” on page 230. (Instead of 228)</I><br>
-<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
-2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
-2020 11 09 Updated Artwork<br>
-2020 11 13 Typo - pg 184 - minicard instead of minipcard<br>
-2020 11 15 Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br>
-2020 11 15 Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br>
-2020 11 29 Eratta - pg 105 - added a word - 2 fewer cards in his or her <b>opening</b> hand.<br>
-<b>2020 11 29 Typo - pg 245 -Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br>
-2020 11 29 Eratta - pg 97 - added Harbinger Rules<br>
-2020 12 18 Text - pg 297,299 - added text to Scenario IX<br>
-<b>2020 12 18 Typo - pg 61 - Added hidden All Investigators are Killed.</b><br>
-2021 01 04 Typo - Pg1 - Roseville, MN not MA ACTUALLY FIXED IT THIS TIME GUYS!<br>
-2021 01 04 Cover - Removed quotation marks to match other books<br>
-<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg292</i><br>
-2021 02 03 Cover - Resized Lulu cover to correct size.<br>
-2021 02 05 Typo - pg 100 - Boundary instead of Boundry<br>
-2021 02 05 Updated Cover Artwork<br>
-<b>2021 02 09 Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br>
-2021 03 16 Numbering - pg 5 - City of Archives should be page 174 instead of 172<br>
-2021 04 26 Formatting - pg 277 - What is written in the campaign log should be italicized<br>
-2021 06 20 Typo - pg 205 - For each provisions that was not crossed off,<br>
-<b>2021 07 12 Numbering - pg 151 - If six paths are known to you, Go to page 162.<br>
-2021 07 12 Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br>
-<i>2021 11 24 Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br>
+<table>
+<tr><td>2020 08 01</td><td>Started Changelog<br></td></tr>
+<tr><td>2020 08 01</td><td>Wording Choice - pg 231 - If no resolution was reached (each investigator resigned or was defeated)<br></td></tr>
+<tr><td>2020 08 08</td><td>Wording Choice - pg97 - We changed to I.<br></td></tr>
+<tr><td>2020 08 09</td><td>Numbering - pg5 - Prologue starts on page 12 not page 8.<br></td></tr>
+<tr><td><I>2020 08 11</td><td><I>Numbering - pg153 - If six paths are known to you . Go to page 162. (Instead of 160)<br></td></tr>
+<tr><td>2020 08 11</td><td>Numbering - pg181 - Continue to setup on page 182. (Instead of 180)<br></td></tr>
+<tr><td>2020 08 11</td><td>Numbering - pg229 - See “Pursuit” / ”Depth Level” on page 230. (Instead of 228)</I><br></td></tr>
+<tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
+<tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
+<tr><td>2020 11 09</td><td>Updated Artwork<br></td></tr>
+<tr><td>2020 11 13</td><td>Typo - pg 184 - minicard instead of minipcard<br></td></tr>
+<tr><td>2020 11 15</td><td>Typo - pg 210 - at the start of the depths of Yoth: "youx" -> "you"<br></td></tr>
+<tr><td>2020 11 15</td><td>Typo - pg 226 - setup: "Put Another Dimension into play..." This line is from Dunwich Legacy: Lost in Time and Space setup.<br></td></tr>
+<tr><td>2020 11 29</td><td>Eratta - pg 105 - added a word - 2 fewer cards in his or her <b>opening</b> hand.<br></td></tr>
+<tr><td><b>2020 11 29</td><td><b>Typo - pg 245 -Easy: –3.     Standard: –4.     Hard: –5.     Expert: –6</b><br></td></tr>
+<tr><td>2020 11 29</td><td>Eratta - pg 97 - added Harbinger Rules<br></td></tr>
+<tr><td>2020 12 18</td><td>Text - pg 297,299 - added text to Scenario IX<br></td></tr>
+<tr><td><b>2020 12 18</td><td><b>Typo - pg 61 - Added hidden All Investigators are Killed.</b><br></td></tr>
+<tr><td>2021 01 04</td><td>Typo - Pg1 - Roseville, MN not MA ACTUALLY FIXED IT THIS TIME GUYS!<br></td></tr>
+<tr><td>2021 01 04</td><td>Cover - Removed quotation marks to match other books<br></td></tr>
+<tr><td><i>2021 01 17</td><td><i>Changed Matthew Newman to MJ Newman - pg292</i><br></td></tr>
+<tr><td>2021 02 03</td><td>Cover - Resized Lulu cover to correct size.<br></td></tr>
+<tr><td>2021 02 05</td><td>Typo - pg 100 - Boundary instead of Boundry<br></td></tr>
+<tr><td>2021 02 05</td><td>Updated Cover Artwork<br></td></tr>
+<tr><td><b>2021 02 09</td><td><b>Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br></td></tr>
+<tr><td>2021 03 16</td><td>Numbering - pg 5 - City of Archives should be page 174 instead of 172<br></td></tr>
+<tr><td>2021 04 26</td><td>Formatting - pg 277 - What is written in the campaign log should be italicized<br></td></tr>
+<tr><td>2021 06 20</td><td>Typo - pg 205 - For each provisions that was not crossed off,<br></td></tr>
+<tr><td><b>2021 07 12</td><td><b>Numbering - pg 151 - If six paths are known to you, Go to page 162.<br></td></tr>
+<tr><td>2021 07 12</td><td>Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br></td></tr>
+<tr><td><i>2021 11 24</td><td><i>Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br></td></tr></table>
 
 <h1>05 The Circle Undone</h1>
 <h2>Original Version</h2>
