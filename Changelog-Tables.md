@@ -127,7 +127,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <h1>05 The Circle Undone</h1>
 <h2>Original Version</h2>
 <table>
-<tr><td width=110>2020 08 01 Started Changelog<br></td></tr>
+<tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td>2020 08 08</td><td>Spelling - pg10 - Disappearance in the title was misspelled.<br></td></tr>
 <tr><td>2020 09 17</td><td>Formatting Error - Pg245 - For an average experience should be its own line<br></td></tr>
 <tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
@@ -147,7 +147,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 03 06</td><td>Typo - pg174 - second from last bullet point wasn’t separated from the one before<br></td></tr>
 <tr><td>2021 03 16</td><td>Typo - pg 35 - If Resolution 4 (R3)... wrong abbreviation<br></td></tr>
 <tr><td>2021 03 16</td><td>Typo - pg 142 - …from page 101… should be 135<br></td></tr>
-<tr><td><b>2021 03</td><td>16 Numbering - pg 185 - Go to page 192… should be 194</b><br></td></tr>
+<tr><td><b>2021 03 16</td><td>Numbering - pg 185 - Go to page 192… should be 194</b><br></td></tr>
 <tr><td>2021 03 16</td><td>Numbering - pg 200 - ..from page 195… should be 197<br></td></tr>
 <tr><td>2021 03 27</td><td>Cover size updated to match the additional pages added.<br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 125-131, 208, 224<br></td></tr>
