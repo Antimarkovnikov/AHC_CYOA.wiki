@@ -175,66 +175,71 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h1>07 The Innsmouth Conspiracy</h1>
 <h2>Chronological Order</h2>
-<b>2021 07 05 Book Officially Released</b><br>
-2021 07 28 Typo - pg08 -  indicated(s) how many are set aside an(d)<br>
-2021 07 28 Typo - pg09 - faceup to design(ate) this<br>
-<i>2021 07 28 Numbering - pg17 - return to page 116</i><br>
-2021 07 28 Numbering - pg25 - see page 27<br>
-2021 07 28 Numbering - pg112 - See page 16<br>
-2021 07 28 Numbering - pg113 - See page 17<br>
-2021 07 28 Updated Artwork - pg60 - Added Boat Art<br>
-2021 08 19 Numbering - pg48,56 - ...from page 184. Return to page 184.<br>
-2021 08 19 Numbering - pg72 - ...from page 116. Return to page 116.<br>
-2021 08 19 Numbering - pg188,190,192 - from page 185.<br>
-
->2021 08 19 CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2
-
-2021 11 24 Formatting - pg171 - Reordered the Locations placement to make better sense<br>
+<table>
+<tr><td width=110><b>2021 07 05</td><td>Book Officially Released</b><br></td></tr>
+<tr><td>2021 07 28</td><td>Typo - pg08 -  indicated(s) how many are set aside an(d)<br></td></tr>
+<tr><td>2021 07 28</td><td>Typo - pg09 - faceup to design(ate) this<br></td></tr>
+<tr><td><i>2021 07 28</td><td><i>Numbering - pg17 - return to page 116</i><br></td></tr>
+<tr><td>2021 07 28</td><td>Numbering - pg25 - see page 27<br></td></tr>
+<tr><td>2021 07 28</td><td>Numbering - pg112 - See page 16<br></td></tr>
+<tr><td>2021 07 28</td><td>Numbering - pg113 - See page 17<br></td></tr>
+<tr><td>2021 07 28</td><td>Updated Artwork - pg60 - Added Boat Art<br></td></tr>
+<tr><td>2021 08 19</td><td>Numbering - pg48,56 - ...from page 184. Return to page 184.<br></td></tr>
+<tr><td>2021 08 19</td><td>Numbering - pg72 - ...from page 116. Return to page 116.<br></td></tr>
+<tr><td>2021 08 19</td><td>Numbering - pg188,190,192 - from page 185.<br>
+<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
+If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2</a></td></tr>
+<tr><td>2021 11 24</td><td>Formatting - pg171 - Reordered the Locations placement to make better sense<br></td></tr></table>
 
 <h2>Play Order</h2>
-<b>2021 07 05 Book Officially Released</b><br><br>
-2021 07 28 Typo - pg08 -  indicated(s) how many are set aside an(d)<br><br>
-2021 07 28 Typo - pg09 - faceup to design(ate) this<br><br>
-2021 07 28 Updated Artwork - pg102 - Added Boat Art<br>
-<b>2021 08 19 Numbering - pg83 - No Resolution should go to 92. R1 should go to 94.<br>
-2021 08 19 Numbering - pg94 - Proceed to Scenario IV - Devil Reef on page 96.<br>
-2021 08 19 Numbering - pg107 - Flashback IX on page 108, X on page 110, XI on page 112<br>
-2021 08 19 Numbering - pg216 - Continue to the Epilogue on page 240.</b><br>
-
->2021 08 19 CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2
-
-2021 11 24 Formatting - pg135 - Reordered the Locations placement to make better sense<br>
+<table>
+<tr><td width=110><b>2021 07 05</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td>2021 07 28</td><td>Typo - pg08 -  indicated(s) how many are set aside an(d)<br></td></tr>
+<tr><td>2021 07 28</td><td>Typo - pg09 - faceup to design(ate) this<br></td></tr>
+<tr><td>2021 07 28</td><td>Updated Artwork - pg102 - Added Boat Art<br></td></tr>
+<tr><td><b>2021 08 19</td><td><b>Numbering - pg83 - No Resolution should go to 92. R1 should go to 94.<br></td></tr>
+<tr><td><b>2021 08 19</td><td><b>Numbering - pg94 - Proceed to Scenario IV - Devil Reef on page 96.<br></td></tr>
+<tr><td><b>2021 08 19</td><td><b>Numbering - pg107 - Flashback IX on page 108, X on page 110, XI on page 112<br></td></tr>
+<tr><td><b>2021 08 19</td><td><b>Numbering - pg216 - Continue to the Epilogue on page 240.</b><br></td></tr>
+<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file<br>
+If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2</a></td></tr>
+<tr><td>2021 11 24</td><td>Formatting - pg135 - Reordered the Locations placement to make better sense<br></td></tr></table>
 
 <h1>08 Edge of the Earth</h1>
-Not Released<br>
+<table>
+<tr><td width=110></td><td>Not Released<br></td></tr></table>
 <h1>S1 Stand-Alones 2016-2020</h1>
-<b>2021 02 03 Book Officially Released</b><br>
-2021 08 04 Numbering - pg 104,106 - should be from page 103 instead of 99<br>
+<table>
+<tr><td width=110><b>2021 02 03</td><td>Book Officially Released</b><br></td></tr>
+<tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr></table>
 
 <h1>S2 Stand-Alones 2020-202X</h1>
-Not Released<br>
+<table>
+<tr><td width=110></td><td>Not Released<br></td></tr></table>
 
 <h1>P1 Challenge Scenarios 2016-2021</h1>
-Awaiting the release of Parallel Wendy<Br>
+<table>
+<tr><td width=110></td><td>Awaiting the release of Parallel Wendy<br></td></tr></table>
 
 <h1>C1 Dark Matter</h1>
-2021 08 11 Final Version of Campaign Released<br>
-2021 08 11 Book Officially Released<br>
-2021 08 18 Art - pg78,79 - Fixed small issue with the art<br>
-2021 09 23 Omission - pg80 - which chaos tokens to add<br>
-<p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p>
-2021 09 23 Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br>
-2021 09 27 Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br>
+<table>
+<tr><td width=110>2021 08 11</td><td>Final Version of Campaign Released<br></td></tr>
+<tr><td>2021 08 11</td><td>Book Officially Released<br></td></tr>
+<tr><td>2021 08 18</td><td>Art - pg78,79 - Fixed small issue with the art<br></td></tr>
+<tr><td>2021 09 23</td><td>Omission - pg80 - which chaos tokens to add<br>
+<p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p></td></tr>
+<tr><td>2021 09 23</td><td>Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br></td></tr>
+<tr><td>2021 09 27</td><td>Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br></td></tr></table>
 
 <h1>C2 Alice in Wonderland</h1>
-2020 10 30 Final version of Campaign Released<br>
+<table>
+<tr><td width=110>2020 10 30</td><td>Final version of Campaign Released<br></td></tr></table>
 
 <h1>Return to Bookmarks</h1>
-<b>2021 02 08 Released Modified Return to Bookmarks</b><br>
-2021 02 09 Adjusted items near margins of the paper, and moved image on NoZ bookmark<br>
-<b>2021 07 18 Added Return to the Circle Undone</b><br>
-2021 10 23 Typo - Circle Undone Bookmarks - Apparently I can’t spell Cirlce<br>
-2021 10 23 Added Return to bookmark for The Forgotten Age that matches the updated book<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;The Bookmark for the previous book has been moved to it’s own folder.<br>
+<table>
+<tr><td width=110><b>2021 02 08</td><td>Released Modified Return to Bookmarks</b><br></td></tr>
+<tr><td>2021 02 09</td><td>Adjusted items near margins of the paper, and moved image on NoZ bookmark<br></td></tr>
+<tr><td><b>2021 07 18</td><td><b>Added Return to the Circle Undone</b><br></td></tr>
+<tr><td>2021 10 23</td><td>Typo - Circle Undone Bookmarks - Apparently I can’t spell Cirlce<br></td></tr>
+<tr><td>2021 10 23</td><td>Added Return to bookmark for The Forgotten Age that matches the updated book<br>
+The Bookmark for the previous book has been moved to it’s own folder.<br></td></tr></table>
