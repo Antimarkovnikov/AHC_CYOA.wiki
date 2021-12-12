@@ -126,47 +126,52 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h1>05 The Circle Undone</h1>
 <h2>Original Version</h2>
-2020 08 01 Started Changelog<br>
-2020 08 08 Spelling - pg10 - Disappearance in the title was misspelled.<br>
-2020 09 17 Formatting Error - Pg245 - For an average experience should be its own line<br>
-<b>2020 10 05 Cover - Updated cover art to higher resolution image</b><br>
-2020 10 05 Typo - Pg1 - Roseville, MN not MA<br>
-<b>2020 10 06 Numbering - Pg151 - After you have asked three questions, Go to page 166. (Instead of 164.)<br>
-2020 11 14 Numbering - pg195 - Should lead to page 198 instead of 200<br>
-2020 11 14 Error - pg219 - “If you have accepted your fate” Twice<br>
-2020 11 15 Error - pg 197,199 - Each investigator begins play in Southside.</b><br>
-2020 11 15 Formatting - pg 196,198 - Formatting of the Tarot Card name<br>
-2020 11 29 Updated Artwork<br>
-2020 12 18 Formatting - pg 50-69 - Corrected the scenario icon in the watermark<br>
-<i>2021 01 17 Changed Matthew Newman to MJ Newman - pg252</i><br>
-2021 02 05 Updated cover image alignment<br>
-2021 02 05 Normalized continue to vs go to vs proceed to<br>
-2021 02 05 Artwork - pg265 - added new art<br>
-2021 03 06 Artwork - pg168-170 - added new art and expanded old art<br>
-2021 03 06 Typo - pg174 - second from last bullet point wasn’t separated from the one before<br>
-2021 03 16 Typo - pg 35 - If Resolution 4 (R3)... wrong abbreviation<br>
-2021 03 16 Typo - pg 142 - …from page 101… should be 135<br>
-<b>2021 03 16 Numbering - pg 185 - Go to page 192… should be 194</b><br>
-2021 03 16 Numbering - pg 200 - ..from page 195… should be 197<br>
-2021 03 27 Cover size updated to match the additional pages added.<br>
-2021 08 04 Updated Artwork - pg 125-131, 208, 224<br>
-<b>2021 11 14 Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br>
+<table>
+<tr><td width=110>2020 08 01 Started Changelog<br></td></tr>
+<tr><td>2020 08 08</td><td>Spelling - pg10 - Disappearance in the title was misspelled.<br></td></tr>
+<tr><td>2020 09 17</td><td>Formatting Error - Pg245 - For an average experience should be its own line<br></td></tr>
+<tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
+<tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
+<tr><td><b>2020 10 06</td><td><b>Numbering - Pg151 - After you have asked three questions, Go to page 166. (Instead of 164.)<br></td></tr>
+<tr><td>2020 11 14</td><td>Numbering - pg195 - Should lead to page 198 instead of 200<br></td></tr>
+<tr><td>2020 11 14</td><td>Error - pg219 - “If you have accepted your fate” Twice<br></td></tr>
+<tr><td>2020 11 15</td><td>Error - pg 197,199 - Each investigator begins play in Southside.</b><br></td></tr>
+<tr><td>2020 11 15</td><td>Formatting - pg 196,198 - Formatting of the Tarot Card name<br></td></tr>
+<tr><td>2020 11 29</td><td>Updated Artwork<br></td></tr>
+<tr><td>2020 12 18</td><td>Formatting - pg 50-69 - Corrected the scenario icon in the watermark<br></td></tr>
+<tr><td><i>2021 01 17</td><td><i>Changed Matthew Newman to MJ Newman - pg252</i><br></td></tr>
+<tr><td>2021 02 05</td><td>Updated cover image alignment<br></td></tr>
+<tr><td>2021 02 05</td><td>Normalized continue to vs go to vs proceed to<br></td></tr>
+<tr><td>2021 02 05</td><td>Artwork - pg265 - added new art<br></td></tr>
+<tr><td>2021 03 06</td><td>Artwork - pg168-170 - added new art and expanded old art<br></td></tr>
+<tr><td>2021 03 06</td><td>Typo - pg174 - second from last bullet point wasn’t separated from the one before<br></td></tr>
+<tr><td>2021 03 16</td><td>Typo - pg 35 - If Resolution 4 (R3)... wrong abbreviation<br></td></tr>
+<tr><td>2021 03 16</td><td>Typo - pg 142 - …from page 101… should be 135<br></td></tr>
+<tr><td><b>2021 03</td><td>16 Numbering - pg 185 - Go to page 192… should be 194</b><br></td></tr>
+<tr><td>2021 03 16</td><td>Numbering - pg 200 - ..from page 195… should be 197<br></td></tr>
+<tr><td>2021 03 27</td><td>Cover size updated to match the additional pages added.<br></td></tr>
+<tr><td>2021 08 04</td><td>Updated Artwork - pg 125-131, 208, 224<br></td></tr>
+<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b></td></tr></table>
 
 <h2>Return to Version</h2>
-2021 06 22 Book Officially Released<br>
-<b>2021 07 06 Typo - pg 28 - the Tarot Deck and refers to the list below</b><br>
-2021 07 06 Typo - pg 206 -Now is the time to reap the reward for your loyalty<br>
-2021 07 12 Renamed files to Return to from Modified Return to.<br>
-2021 08 04 Updated Artwork - pg 133-139, 230, 248<br>
-2021 10 10 Updated Artwork - pg 185<br>
-<b>2021 11 14 Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br>
+<table>
+<tr><td width=110>2021 06 22</td><td>Book Officially Released<br></td></tr>
+<tr><td><b>2021 07 06</td><td><b>Typo - pg 28 - the Tarot Deck and refers to the list below</b><br></td></tr>
+<tr><td>2021 07 06</td><td>Typo - pg 206 -Now is the time to reap the reward for your loyalty<br></td></tr>
+<tr><td>2021 07 12</td><td>Renamed files to Return to from Modified Return to.<br></td></tr>
+<tr><td>2021 08 04</td><td>Updated Artwork - pg 133-139, 230, 248<br></td></tr>
+<tr><td>2021 10 10</td><td>Updated Artwork - pg 185<br></td></tr>
+<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br></td></tr></table
 
 <h1>06 The Dream-Eaters</h1>
 <h2>06A The Dream-Quest</h2>
-<b>2021 11 30 Book Officially Released</b><br>
+<table>
+<tr><td width=110><b>2021 11 30</td><td>Book Officially Released</b><br></td></tr></table>
 
 <h2>06B The Web of Dreams</h2>
-<b>2021 11 30 Book Officially Released</b><br>
+<table>
+<tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td></td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr></table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
 <h2>Chronological Order</h2>
