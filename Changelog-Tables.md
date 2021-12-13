@@ -43,7 +43,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2020 08 08</td><td>Text Missing - pg10 - End of second paragraph “was not alone in his delusions.”<br></td></tr>
 <tr><td>2020 09 17</td><td>Numbering - Pg77,79 - Interlude II instead of Interlude I<br></td></tr>
 <tr><td><b>2020 09 28</td><td><b>Incorrect resolution results - Pg167 - Then, add 2 cultists and 2 tablet tokens to the chaos bag.<br></td></tr>
-<tr><td>2020 09 28</td><td>Incorrect resolution results - Pg169 - Then, add 2 cultists and 2 elder thing tokens to the chaos bag.<br></b></td></tr>
+<tr><td><b>2020 09 28</td><td><b>Incorrect resolution results - Pg169 - Then, add 2 cultists and 2 elder thing tokens to the chaos bag.<br></b></td></tr>
 <tr><td>2020 09 30</td><td>Typo - Pg179 - If Resolution 5 (R5) was reached… instead of Resolution 35<br></td></tr>
 <tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image<br></b></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
@@ -96,9 +96,9 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2020 08 01</td><td>Wording Choice - pg 231 - If no resolution was reached (each investigator resigned or was defeated)<br></td></tr>
 <tr><td>2020 08 08</td><td>Wording Choice - pg97 - We changed to I.<br></td></tr>
 <tr><td>2020 08 09</td><td>Numbering - pg5 - Prologue starts on page 12 not page 8.<br></td></tr>
-<tr><td><I>2020 08 11</td><td><I>Numbering - pg153 - If six paths are known to you . Go to page 162. (Instead of 160)<br></td></tr>
-<tr><td>2020 08 11</td><td>Numbering - pg181 - Continue to setup on page 182. (Instead of 180)<br></td></tr>
-<tr><td>2020 08 11</td><td>Numbering - pg229 - See “Pursuit” / ”Depth Level” on page 230. (Instead of 228)</I><br></td></tr>
+<tr><td><i>2020 08 11</td><td><i>Numbering - pg153 - If six paths are known to you . Go to page 162. (Instead of 160)<br></td></tr>
+<tr><td><i>2020 08 11</td><td><i>Numbering - pg181 - Continue to setup on page 182. (Instead of 180)<br></td></tr>
+<tr><td><i>2020 08 11</td><td><i>Numbering - pg229 - See “Pursuit” / ”Depth Level” on page 230. (Instead of 228)</I><br></td></tr>
 <tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
 <tr><td>2020 11 09</td><td>Updated Artwork<br></td></tr>
@@ -121,7 +121,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 04 26</td><td>Formatting - pg 277 - What is written in the campaign log should be italicized<br></td></tr>
 <tr><td>2021 06 20</td><td>Typo - pg 205 - For each provisions that was not crossed off,<br></td></tr>
 <tr><td><b>2021 07 12</td><td><b>Numbering - pg 151 - If six paths are known to you, Go to page 162.<br></td></tr>
-<tr><td>2021 07 12</td><td>Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br></td></tr>
+<tr><td><b>2021 07 12</td><td><b>Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br></td></tr>
 <tr><td><i>2021 11 24</td><td><i>Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br></td></tr></table>
 
 <h1>05 The Circle Undone</h1>
@@ -133,9 +133,9 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2020 10 05</td><td><b>Cover - Updated cover art to higher resolution image</b><br></td></tr>
 <tr><td>2020 10 05</td><td>Typo - Pg1 - Roseville, MN not MA<br></td></tr>
 <tr><td><b>2020 10 06</td><td><b>Numbering - Pg151 - After you have asked three questions, Go to page 166. (Instead of 164.)<br></td></tr>
-<tr><td>2020 11 14</td><td>Numbering - pg195 - Should lead to page 198 instead of 200<br></td></tr>
-<tr><td>2020 11 14</td><td>Error - pg219 - “If you have accepted your fate” Twice<br></td></tr>
-<tr><td>2020 11 15</td><td>Error - pg 197,199 - Each investigator begins play in Southside.</b><br></td></tr>
+<tr><td><b>2020 11 14</td><td><b>Numbering - pg195 - Should lead to page 198 instead of 200<br></td></tr>
+<tr><td><b>2020 11 14</td><td><b>Error - pg219 - “If you have accepted your fate” Twice<br></td></tr>
+<tr><td><b>2020 11 15</td><td><b>Error - pg 197,199 - Each investigator begins play in Southside.</b><br></td></tr>
 <tr><td>2020 11 15</td><td>Formatting - pg 196,198 - Formatting of the Tarot Card name<br></td></tr>
 <tr><td>2020 11 29</td><td>Updated Artwork<br></td></tr>
 <tr><td>2020 12 18</td><td>Formatting - pg 50-69 - Corrected the scenario icon in the watermark<br></td></tr>
@@ -147,7 +147,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 03 06</td><td>Typo - pg174 - second from last bullet point wasn’t separated from the one before<br></td></tr>
 <tr><td>2021 03 16</td><td>Typo - pg 35 - If Resolution 4 (R3)... wrong abbreviation<br></td></tr>
 <tr><td>2021 03 16</td><td>Typo - pg 142 - …from page 101… should be 135<br></td></tr>
-<tr><td><b>2021 03 16</td><td>Numbering - pg 185 - Go to page 192… should be 194</b><br></td></tr>
+<tr><td><b>2021 03 16</td><td><b>Numbering - pg 185 - Go to page 192… should be 194</b><br></td></tr>
 <tr><td>2021 03 16</td><td>Numbering - pg 200 - ..from page 195… should be 197<br></td></tr>
 <tr><td>2021 03 27</td><td>Cover size updated to match the additional pages added.<br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 125-131, 208, 224<br></td></tr>
@@ -166,7 +166,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <h1>06 The Dream-Eaters</h1>
 <h2>06A The Dream-Quest</h2>
 <table>
-<tr><td width=110><b>2021 11 30</td><td>Book Officially Released</b><br></td></tr></table>
+<tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr></table>
 
 <h2>06B The Web of Dreams</h2>
 <table>
@@ -210,7 +210,7 @@ If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that yo
 <tr><td width=110></td><td>Not Released<br></td></tr></table>
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
-<tr><td width=110><b>2021 02 03</td><td>Book Officially Released</b><br></td></tr>
+<tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr></table>
 
 <h1>S2 Stand-Alones 2020-202X</h1>
@@ -237,7 +237,7 @@ If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that yo
 
 <h1>Return to Bookmarks</h1>
 <table>
-<tr><td width=110><b>2021 02 08</td><td>Released Modified Return to Bookmarks</b><br></td></tr>
+<tr><td width=110><b>2021 02 08</td><td><b>Released Modified Return to Bookmarks</b><br></td></tr>
 <tr><td>2021 02 09</td><td>Adjusted items near margins of the paper, and moved image on NoZ bookmark<br></td></tr>
 <tr><td><b>2021 07 18</td><td><b>Added Return to the Circle Undone</b><br></td></tr>
 <tr><td>2021 10 23</td><td>Typo - Circle Undone Bookmarks - Apparently I can’t spell Cirlce<br></td></tr>
