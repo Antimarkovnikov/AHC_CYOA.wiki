@@ -122,7 +122,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 06 20</td><td>Typo - pg 205 - For each provisions that was not crossed off,<br></td></tr>
 <tr><td><b>2021 07 12</td><td><b>Numbering - pg 151 - If six paths are known to you, Go to page 162.<br></td></tr>
 <tr><td><b>2021 07 12</td><td><b>Added ALL ADDITIONAL campaign guide content into the Return To guide. And renamed the file to - Return to</b><br></td></tr>
-<tr><td><i>2021 11 24</td><td><i>Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br></td></tr></table>
+<tr><td><i>2021 11 24</td><td><i>Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br></td></tr>
+<tr><td><i>2021 12 13</td><td><i>Nubmering - pg 179 - Refuse and resist captivity, Go to page 184.</td></tr></table>
 
 <h1>05 The Circle Undone</h1>
 <h2>Original Version</h2>
