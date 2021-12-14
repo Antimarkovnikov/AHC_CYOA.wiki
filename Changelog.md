@@ -1,4 +1,4 @@
-This changelog is to track all the errors and updates I find in my hardcover guides.  If you printed your book before the date listed for the changes you should make sure that you have the corrected versions.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.  Thanks for enjoying my books!
+&emsp;&emsp;&emsp;This changelog is to track all the errors and updates I find or make in my CYOA guides.  If you printed your book before the date listed for the change you should make sure that you have the corrected the error(s) that have been discovered.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.
 
 <h2>Legend</h2>
 <table>
