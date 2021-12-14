@@ -24,7 +24,7 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>02 The Dunwich Legacy</h1>
-<table>
+<h2>Original Version</h2><table>
 <tr><td width=110>2020 08 01</td><td>Started Changelog<br></td></tr>
 <tr><td>2020 08 08</td><td>Incorrect text - pg107 - Dash in Yog‑Sothoth near end of intro not displaying correctly<br></td></tr>
 <tr><td>2020 08 09</td><td>Spelling - pg10 - Extracurricular Activities was misspelled<br></td></tr>
@@ -34,6 +34,9 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td>2020 11 29</td><td>Errata - pg73 - Added change to Blood on the Altar no resolution.<br></td></tr>
 <tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+
+<h2>Optional Variant Version</h2><table>
+<tr><td width=110><b>2021 12 14</td><td><b>Added an optional fanmade variant to the end of the campaign guide.<br></td></tr></table>
 
 <h1>03 The Path to Carcosa</h1>
 <table>
