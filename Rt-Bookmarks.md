@@ -33,5 +33,5 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Return%20to%20books).pdf">Right click this link and select Save as.</a><br>
 <li>To see what has changed since last you looked at these bookmarks,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#return-to-bookmarks">Go to the Changelog on page 44.</a>
-<li>To place the book back on the shelf and look for another one,<br>
+<li>To go back to perusing the books,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
