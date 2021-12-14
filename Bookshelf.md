@@ -29,3 +29,12 @@ Click on a title to pull out and inspect the book.<br>
 The investigators must decide:<br>
 <ul><li>Return to the front of the shop,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">Return to page 39.</a>
+<li>Inquire with the owner as to if the books are for sale,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">Go to How to Print on page 40.</a>
+<li>Wait a minute these books seem slightly different than the ones you already have,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">Go to the Changelog on page 44.</a>
+<li>Ignore the books and see if there are any little trinkets at the front desk you could buy,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 46.</a>
+<li>You look at yourself and feel ridiculous. You just just want to get to the files without all this extra "Fun" clutter,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA">Go to the main file directory.</a>
+</ul>
