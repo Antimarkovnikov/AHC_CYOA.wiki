@@ -1,5 +1,5 @@
 ...from page 43 (Stand-Alones 01).<p>
-&emsp;&emsp;&emsp;A collection of the first six stand-alone adventures released for the game. (189 pages long.)<p>
+&emsp;&emsp;&emsp;A collection of the first six stand-alone adventures for investigators to embark upon.  Either as a one time experience or as a side story during your main campaign. (189 pages long.)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/S1%202016-2020.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1B.jpg"><br>
 <br>
