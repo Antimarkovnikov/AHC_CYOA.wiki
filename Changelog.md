@@ -191,7 +191,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 08 19</td><td>Numbering - pg48,56 - ...from page 184. Return to page 184.<br></td></tr>
 <tr><td>2021 08 19</td><td>Numbering - pg72 - ...from page 116. Return to page 116.<br></td></tr>
 <tr><td>2021 08 19</td><td>Numbering - pg188,190,192 - from page 185.<br>
-<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a><a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
+<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a> <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
 <tr><td>2021 11 24</td><td>Formatting - pg171 - Reordered the Locations placement to make better sense<br></td></tr></table>
 
 <h2>Play Order</h2>
@@ -204,7 +204,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2021 08 19</td><td><b>Numbering - pg94 - Proceed to Scenario IV - Devil Reef on page 96.<br></td></tr>
 <tr><td><b>2021 08 19</td><td><b>Numbering - pg107 - Flashback IX on page 108, X on page 110, XI on page 112<br></td></tr>
 <tr><td><b>2021 08 19</td><td><b>Numbering - pg216 - Continue to the Epilogue on page 240.</b><br></td></tr>
-<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a><a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
+<tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a> <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
 <tr><td>2021 11 24</td><td>Formatting - pg135 - Reordered the Locations placement to make better sense<br></td></tr></table>
 
 <h1>08 Edge of the Earth</h1>
