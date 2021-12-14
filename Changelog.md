@@ -20,7 +20,8 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td>2020 11 15</td><td>Changed the Standalone Mode layout<br></td></tr>
 <tr><td>2021 01 05</td><td>Changed Matthew Newman to MJ Newman - pg46<br></td></tr>
 <tr><td>2021 02 03</td><td>Cover - Added alternative cover with the box art from the core set</td></tr>
-<tr><td>2021 09 03</td><td>Changed Matthew Newman to MJ Newman - pg46 - Story Group</td></tr></table>
+<tr><td><i>2021 09 03</td><td><i>Changed Matthew Newman to MJ Newman - pg46 - Story Group</td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>02 The Dunwich Legacy</h1>
 <table>
@@ -31,7 +32,8 @@ This changelog is to track all the errors and updates I find in my hardcover gui
 <tr><td>2020 10 19</td><td>Updated Artwork<br></td></tr>
 <tr><td>2020 11 15</td><td>Re-exported PDF<br></td></tr>
 <tr><td>2020 11 29</td><td>Errata - pg73 - Added change to Blood on the Altar no resolution.<br></td></tr>
-<tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr></table>
+<tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>03 The Path to Carcosa</h1>
 <table>
@@ -64,7 +66,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2021 03 21</td><td><b>Typo - pg 7 - Standard Chaos bag was missing a -1<br></b></td></tr>
 <tr><td>2021 07 28</td><td>Typo - pg42 - Echoes of the Past<br></td></tr>
 <tr><td><i>2021 08 22</td><td><i>Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i></td></tr>
-<tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr></table>
+<tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>04 The Forgotten Age</h1>
 <h2>Original Version</h2>
@@ -89,7 +92,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2021 02 09</td><td><b>Location - pg 120 - Wrong icon for Zócalo. Should be a Diamond.</b><br></td></tr>
 <tr><td>2021 04 26</td><td>Formatting - pg 275 - What is written in the campaign log should be italicized<br></td></tr>
 <tr><td>2021 06 20</td><td>Typo - pg 203 - For each provisions that was <b>not</b> crossed off.<br></td></tr>
-<tr><td>2021 12 13</td><td>Spelling - pg 111,113 - Any one investigator must cross <b>off</b> Gasoline. (off no of)</td></tr></table>
+<tr><td>2021 12 13</td><td>Spelling - pg 111,113 - Any one investigator must cross <b>off</b> Gasoline. (off no of)</td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h2>Return to Version</h2>
 <table>
@@ -126,6 +130,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><i>2021 11 24</td><td><i>Numbering - pg 153 - If six paths are known to you, Go to page 166.</i><br></td></tr>
 <tr><td><i>2021 12 13</td><td><i>Numbering - pg 179 - Refuse and resist captivity, Go to page 184.</td></tr>
 <tr><td>2021 12 13</td><td>Spelling - pg 115,117 - Any one investigator must cross <b>off</b> Gasoline. (off no of)</td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 </table>
 
 <h1>05 The Circle Undone</h1>
@@ -155,7 +160,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 03 16</td><td>Numbering - pg 200 - ..from page 195… should be 197<br></td></tr>
 <tr><td>2021 03 27</td><td>Cover size updated to match the additional pages added.<br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 125-131, 208, 224<br></td></tr>
-<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b></td></tr></table>
+<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h2>Return to Version</h2>
 <table>
@@ -166,17 +172,20 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 133-139, 230, 248<br></td></tr>
 <tr><td>2021 10 10</td><td>Updated Artwork - pg 185<br></td></tr>
 <tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br></td></tr>
-<tr><td>2021 12 14</td><td>Formatting - pg 191 - cut off the last two words on the page. ...already lit.<br></td></tr></table
+<tr><td>2021 12 14</td><td>Formatting - pg 191 - cut off the last two words on the page. ...already lit.<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>06 The Dream-Eaters</h1>
 <h2>06A The Dream-Quest</h2>
 <table>
-<tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr></table>
+<tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h2>06B The Web of Dreams</h2>
 <table>
 <tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
-<tr><td>2021 12 12</td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr></table>
+<tr><td>2021 12 12</td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
 <h2>Chronological Order</h2>
@@ -193,7 +202,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 08 19</td><td>Numbering - pg72 - ...from page 116. Return to page 116.<br></td></tr>
 <tr><td>2021 08 19</td><td>Numbering - pg188,190,192 - from page 185.<br>
 <tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a> <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
-<tr><td>2021 11 24</td><td>Formatting - pg171 - Reordered the Locations placement to make better sense<br></td></tr></table>
+<tr><td>2021 11 24</td><td>Formatting - pg171 - Reordered the Locations placement to make better sense<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h2>Play Order</h2>
 <table>
@@ -206,7 +216,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2021 08 19</td><td><b>Numbering - pg107 - Flashback IX on page 108, X on page 110, XI on page 112<br></td></tr>
 <tr><td><b>2021 08 19</td><td><b>Numbering - pg216 - Continue to the Epilogue on page 240.</b><br></td></tr>
 <tr><td><a href="">2021 08 19</a></td><td><a href="">CRITICAL ERROR - MISSING SCENARIO INTERLUDE: The Accusation - Interlude has been added to updated file. If you don’t want to reprint there is a S2 Scenario Interlude Bookmark that you can print off to use during S2.</a> <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20S2%20Scenario%20Interlude%20Bookmark.pdf">Avaliable here.</a></td></tr>
-<tr><td>2021 11 24</td><td>Formatting - pg135 - Reordered the Locations placement to make better sense<br></td></tr></table>
+<tr><td>2021 11 24</td><td>Formatting - pg135 - Reordered the Locations placement to make better sense<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>08 Edge of the Earth</h1>
 <table>
@@ -214,7 +225,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
 <tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
-<tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr></table>
+<tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>S2 Stand-Alones 2020-202X</h1>
 <table>
@@ -232,7 +244,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 09 23</td><td>Omission - pg80 - which chaos tokens to add<br>
 <p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p></td></tr>
 <tr><td>2021 09 23</td><td>Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br></td></tr>
-<tr><td>2021 09 27</td><td>Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br></td></tr></table>
+<tr><td>2021 09 27</td><td>Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br></td></tr>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
 
 <h1>C2 Alice in Wonderland</h1>
 <table>
