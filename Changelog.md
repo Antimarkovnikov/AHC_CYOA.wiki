@@ -165,7 +165,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 07 12</td><td>Renamed files to Return to from Modified Return to.<br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 133-139, 230, 248<br></td></tr>
 <tr><td>2021 10 10</td><td>Updated Artwork - pg 185<br></td></tr>
-<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br></td></tr></table
+<tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br></td></tr>
+<tr><td>2021 12 14</td><td>Formatting - pg 191 - cut off the last two words on the page. ...already lit.<br></td></tr></table
 
 <h1>06 The Dream-Eaters</h1>
 <h2>06A The Dream-Quest</h2>
