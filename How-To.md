@@ -7,7 +7,7 @@
 This is a short guide of how to make the CYOA guides and what they are...
 <H2>Printing</H2>
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
-B&N Press is my preferred method of printing however they're US only.
+B&N Press is my preferred method of printing however they're US only.<br>
 <b>Cover Format:</b> Hardcover w/ Printed Case<br>
 <b>Print Color:</b> Full Premium Color<br>
 <b>Page Size:</b> 5.5" x 8.5"<br>
@@ -18,14 +18,14 @@ B&N Press is my preferred method of printing however they're US only.
 Or...<br>
 <br>
 Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading the PDFs<br>
-(Covers located in Lulu Covers Folder)<br>
+(If you are having trouble with the cover image size make sure you have the Lulu version.)<br>
 <b>Product Type:</b> Print Book<br>
 <b>Book size:</b> Digest size (5.5in x 8.5in)<br>
 <b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
 <b>Paper Type:</b> 80# White paper<br>
 <b>Binding Type:</b> Hardcover<br>
 <b>Cover Finish:</b> Glossy (to match the Novellas)<p>
-<H2>Total Cost in USD without shipping or tax</H2>
+<H2>Cost in USD without shipping or tax</H2>
 <table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
 <tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td></tr>
