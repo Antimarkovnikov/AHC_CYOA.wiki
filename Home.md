@@ -5,7 +5,7 @@
 <br>
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>Inquire with the owner as to if the book is for sale,<br>
+<ul><li>Inquire with the owner as to if the books are for sale,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">Go to How to Print on page 40.</a>
 <li>Browse the shelves of the library to see what they have available,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
