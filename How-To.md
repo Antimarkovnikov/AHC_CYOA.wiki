@@ -36,6 +36,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <tr><td>06B The Web of Dreams</td><td>$21.22</td><td>$17.17</td></tr>
 <tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td></tr>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
+<tr><td>S1 Challenge Scenarios 2016-2021</td><td>$12.79</td><td>$12.47</td></tr>
 <tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table></center>
 *Return to the Circle Undone will be slightly more expensive due to its added length.<p>
 <hr width="25%">
