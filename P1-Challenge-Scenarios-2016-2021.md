@@ -1,4 +1,4 @@
-...from page 43 (Challenge Scenarios 2018-2021).<p>
+...from page 43 (Challenge Scenarios 2016-2021).<p>
 &emsp;&emsp;&emsp;This book collects the designer challenges as well as the print and play challenge scenarios for the parallel investigators. (This collection is currently incomplete but will be finished soon!)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/P1%20Challenge%20Scenarios.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P1B.jpg"><br>
