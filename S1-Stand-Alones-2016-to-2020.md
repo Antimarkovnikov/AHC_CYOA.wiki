@@ -12,7 +12,7 @@
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S1%20Stand-Alones%20Cover.pdf">>click this link and select Download.</a><br>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S1%20Stand-Alones%20Cover.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/S1%20Stand-Alones%20Cover%20LULU.pdf">click this link and select Download.</a><br>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S1%20Stand-Alones.pdf">Click this link and select Download.</a><br>
