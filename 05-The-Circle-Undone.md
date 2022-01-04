@@ -16,17 +16,17 @@
 The investigators must decide:<br>
 <ul><li>If the investigators are printing the Return to version,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover%20-%20Return%20to.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20-%20Return%20To%20LULU.pdf">right click this link and select Save as.</a>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover%20-%20Return%20to.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20-%20Return%20To%20LULU.pdf">click this link and select Download.</a><br>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20-%20Return%20to.pdf">Right click this link and select Save as.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20-%20Return%20to.pdf">Click this link and select Download.</a><br></ul>
 
 <li>If the investigators are printing the original version,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover.pdf">right click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20LULU.pdf">right click this link and select Save as.</a>
+&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20LULU.pdf">click this link and select Download.</a><br>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone.pdf">Right click this link and select Save as.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone.pdf">Click this link and select Download.</a><br>
 <li>To download the Return To bookmark for the original version,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#05-the-circle-undone">Go to page 46.</a></ul>
 <li>To see what has changed since last you looked at this book,<br>
