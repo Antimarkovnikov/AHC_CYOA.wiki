@@ -8,7 +8,10 @@
 Alice in Wonderland is a fan made campaign that can be printed or played on TTS.  <a href="https://mysteriouschanting.wordpress.com/2020/10/30/alice-in-wonderland-campaign/">It is available here if you follow this link.</a><br>
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>To download the cover for the book,<br>
+<li>You attempt to grab the book but it doesn't seem to exist yet,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Return to the Bookshelf on page 42.</a>
+
+<!---<ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="">right click this link and select Save as.</a><br>
 &emsp;If you are printing with Lulu, <a href="">right click this link and select Save as.</a>
 <li>To download the interior of the book,<br>
@@ -16,4 +19,4 @@ The investigators must decide:<br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#c2-alice-in-wonderland">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>--->
