@@ -242,7 +242,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h1>P1 Challenge Scenarios 2016-2021</h1>
 <table>
-<tr><td width=110></td><td>Awaiting the release of Parallel Wendy<br></td></tr></table>
+<tr><td width=110><b>2021 12 30</td><td><b>Book Officially Released</b><br></td></tr></table>
 
 <h1>C1 Dark Matter</h1>
 <table>
