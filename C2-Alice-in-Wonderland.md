@@ -9,7 +9,7 @@ Alice in Wonderland is a fan made campaign that can be printed or played on TTS.
 <hr width="25%">
 The investigators must decide:<br>
 <li>You attempt to grab the book but it doesn't seem to exist yet,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Return to the Bookshelf on page 42.</a>
+&emsp;&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Return to the Bookshelf on page 42.</a></ul>
 
 <!---<ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="">right click this link and select Save as.</a><br>
