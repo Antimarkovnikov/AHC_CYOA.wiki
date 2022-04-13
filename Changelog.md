@@ -229,7 +229,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h1>08 Edge of the Earth</h1>
 <table>
-<tr><td width=110></td><td>Not Released<br></td></tr></table>
+<tr><td width=110><b>2021 04 13</td><td><b>Book Officially Released</b><br></td></tr></table>
+
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
 <tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
