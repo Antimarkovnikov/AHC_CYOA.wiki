@@ -1,5 +1,5 @@
 ...from page 43 (Edge of the Earth).<p>
-&emsp;&emsp;&emsp;A sequel to At the Mountains of Madness by H.P. Lovecraft chronicling the return journey to Antarctica and the madness they found there. There are several names written by hand and the front of the book with the ominous phrase, "gone but not forgotten" written below them (342 pages long.)<p>
+&emsp;&emsp;&emsp;A sequel to At the Mountains of Madness by H.P. Lovecraft chronicling the return journey to Antarctica and the madness they found there. There are several names written by hand and the front of the book with the ominous phrase, "gone but not forgotten" written below them. (342 pages long.)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/08%20Edge%20of%20the%20Earth.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/08%20Edge%20of%20the%20Earth.png">&emsp;
 <img height="400" src=""><img height="400" src=""><br>
 <br>
