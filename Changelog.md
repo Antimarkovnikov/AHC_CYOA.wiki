@@ -139,6 +139,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 03 26</td><td>Numbering - pg 46,48 - ...from page 45.</td></tr>
 <tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr>
+<tr><td>2022 04 19</td><td>Intentionality - pg 7,101, 161 - Added text indicating which option was for the Return to version.</td></tr>
 </table>
 
 <h1>05 The Circle Undone</h1>
