@@ -182,7 +182,11 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 10 10</td><td>Updated Artwork - pg 185<br></td></tr>
 <tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b><br></td></tr>
 <tr><td>2021 12 14</td><td>Formatting - pg 191 - cut off the last two words on the page. ...already lit.<br></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2022 04 19</td><td>Intentionality - pg 7,13,33,243 - Added text indicating which option was for the Return to version.</td></tr>
+<tr><td>2022 04 19</td><td>Rearrangement - pg 242-245 - Rearranged the text to separate our the Return to version.</td></tr>
+<tr><td>2022 04 19</td><td>Typo - pg 295 - Return to page 287.</td></tr>
+</table>
 
 <h1>06 The Dream-Eaters</h1>
 <h2>06A The Dream-Quest</h2>
