@@ -267,7 +267,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 
 <h1>C2 Alice in Wonderland</h1>
 <table>
-<tr><td width=110>2020 10 30</td><td>Final version of Campaign Released<br></td></tr></table>
+<tr><td width=110>2022 05 05</td><td>Book Officially Released<br></td></tr></table>
 
 <h1>Return to Bookmarks</h1>
 <table>
