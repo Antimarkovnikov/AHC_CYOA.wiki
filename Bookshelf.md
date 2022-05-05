@@ -15,13 +15,13 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://i.imgur.com/5vLSeBT.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://i.imgur.com/7PUaXoH.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://i.imgur.com/Pexba1a.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://i.imgur.com/h3JHVcr.png"></a>&nbsp;
 </td><td>
 <P align="center"><b>Coming Soon</b></p><P align="right">
 &emsp;
 &emsp;
 &emsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-202X"><img height=800 src="https://i.imgur.com/a8TSv4B.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://i.imgur.com/h3JHVcr.png"></a>&nbsp;
 </td></tr></table>
 <br>
 <br>
