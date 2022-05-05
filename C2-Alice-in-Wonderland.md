@@ -9,7 +9,7 @@ Alice in Wonderland is a fan made campaign that can be printed or played on TTS.
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland%20Cover.pdf">Click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland%20Cover%20LULU.pdf">Click this link and select Save as.</a>
+&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C2%20Alice%20in%20Wonderland%20Cover%20LULU.pdf">Click this link and select Save as.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland.pdf">Click this link and select Save as.</a>
 <li>To see what has changed since last you looked at this book,<br>
