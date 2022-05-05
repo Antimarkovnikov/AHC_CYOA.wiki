@@ -38,7 +38,8 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <tr><td>08 Edge of the Earth</td><td>$32.06</td><td>$23.22</td></tr>
 <tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
 <tr><td>P1 Challenge Scenarios 2016-2021</td><td>$12.79</td><td>$12.47</td></tr>
-<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr></Table></center>
+<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr>
+<tr><td>C2 Alice in Wonderland</td><td>$25.44</td><td>$19.53</td></tr></Table></center>
 *Return to the Circle Undone will be slightly more expensive due to its added length.<p>
 <hr width="25%">
 <ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
