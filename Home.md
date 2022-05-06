@@ -15,4 +15,6 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 46.</a>
 <li>You look at yourself and feel ridiculous. You just just want to get to the files without all this extra "Fun" clutter,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA">Go to the main file directory.</a>
+<li>Leave the store and return to the dark alley you just came from,<br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC/wiki">Return to the Alley.</a>
 </ul>
