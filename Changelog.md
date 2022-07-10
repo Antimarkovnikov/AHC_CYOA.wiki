@@ -170,7 +170,9 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 03 27</td><td>Cover size updated to match the additional pages added.<br></td></tr>
 <tr><td>2021 08 04</td><td>Updated Artwork - pg 125-131, 208, 224<br></td></tr>
 <tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2022 07 10</td><td>Numbering - pg 201 - If..x happened,  go to page 202/204.</td></tr>
+</table>
 
 <h2>Return to Version</h2>
 <table>
@@ -186,6 +188,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 04 19</td><td>Intentionality - pg 7,13,33,243 - Added text indicating which option was for the Return to version.</td></tr>
 <tr><td>2022 04 19</td><td>Rearrangement - pg 242-245 - Rearranged the text to separate our the Return to version.</td></tr>
 <tr><td>2022 04 19</td><td>Typo - pg 295 - Return to page 287.</td></tr>
+<tr><td>2022 07 10</td><td>Numbering - pg 120 - Spectral Encounter Deck. (See Page 122.)</td></tr>
+<tr><td>2022 07 10</td><td><i>Formatting - pg 140 - The following should have been on the same page and not interruped by what cards to set asid. Otherwise, perform the following, instead:</i></td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
