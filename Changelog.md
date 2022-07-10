@@ -224,6 +224,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 11 24</td><td>Formatting - pg171 - Reordered the Locations placement to make better sense<br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 05 02</td><td>Typo - pg237 - Elina instead of Eliana.</td></tr>
+<tr><td>2022 07 10</td><td>Numbering - pg59 - The page number for sucess and failure were flipped.</td></tr>
 </table>
 
 <h2>Play Order</h2>
@@ -240,6 +241,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 11 24</td><td>Formatting - pg135 - Reordered the Locations placement to make better sense<br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 05 02</td><td>Typo - pg231 - Elina instead of Eliana.</td></tr>
+<tr><td>2022 07 10</td><td>Numbering - pg101 - The page number for sucess and failure were flipped.</td></tr>
 </table>
 
 <h1>08 Edge of the Earth</h1>
