@@ -189,7 +189,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 04 19</td><td>Rearrangement - pg 242-245 - Rearranged the text to separate our the Return to version.</td></tr>
 <tr><td>2022 04 19</td><td>Typo - pg 295 - Return to page 287.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 120 - Spectral Encounter Deck. (See Page 122.)</td></tr>
-<tr><td>2022 07 10</td><td><i>Formatting - pg 140 - The following should have been on the same page and not interruped by what cards to set asid. Otherwise, perform the following, instead:</i></td></tr>
+<tr><td><i>2022 07 10</td><td><i>Formatting - pg 140 - The following should have been on the same page and not interruped by what cards to set asid. Otherwise, perform the following, instead:</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
