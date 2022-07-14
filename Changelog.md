@@ -172,6 +172,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2021 11 14</td><td><b>Setup Wrong - pg 46 - Set the seven Spectral locations aside, out of play. (Instead of putting them in play)</b></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 201 - If..x happened,  go to page 202/204.</td></tr>
+<tr><td>2022 07 14</td><td>Typo - pg186 - revenant's instead of remnant's</td></tr></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -189,7 +190,11 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 04 19</td><td>Rearrangement - pg 242-245 - Rearranged the text to separate our the Return to version.</td></tr>
 <tr><td>2022 04 19</td><td>Typo - pg 295 - Return to page 287.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 120 - Spectral Encounter Deck. (See Page 122.)</td></tr>
-<tr><td><i>2022 07 10</td><td><i>Formatting - pg 140 - The following should have been on the same page and not interruped by what cards to set asid. Otherwise, perform the following, instead:</td></tr>
+<tr><td><i>2022 07 10</td><td><i>Formatting - pg 140 - The following should have been on the same page and not interruped by what cards to set asid. Otherwise, perform the following, instead:</td>
+<tr><td>2022 07 14</td><td>Typo - pg11 - Two Card Reading - This reading is <b>ideal</b> if you want to add a <b>touch</b>...<br>
+Typo - pg202,204 - revenant's instead of remnant's<br>
+Typo - pg204 - possesses instead of possess<br>
+Typo - pg205 - familiar instead of familair</td></tr></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
