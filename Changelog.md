@@ -251,7 +251,9 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 
 <h1>08 Edge of the Earth</h1>
 <table>
-<tr><td width=110><b>2021 04 13</td><td><b>Book Officially Released</b><br></td></tr></table>
+<tr><td width=110><b>2022 04 13</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110><b>2022 08 10</td><td><b>Wrong Resolution - pg 58 - Wrong Resolution. It was the R1 from the first scenario of Innsmouth</b><br></td></tr>
+</table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
