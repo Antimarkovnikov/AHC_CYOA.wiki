@@ -253,6 +253,10 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <table>
 <tr><td width=110><b>2022 04 13</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td width=110><b>2022 08 10</td><td><b>Wrong Resolution - pg 58 - Wrong Resolution. It was the R1 from the first scenario of Innsmouth</b><br></td></tr>
+<tr><td width=110>2022 09 03</td><td>Typo - Page 69 - Misgendered Professor Dyer,  he instead of she<br></td></tr>
+<tr><td width=110>2022 09 03</td><td>Formatting - Page 73 - Italicized the encounter set names<br></td></tr>
+<tr><td width=110>2022 09 03</td><td>Formatting - Page 91,93 - Italicized encounter names<br></td></tr>
+<tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Collumn and final option are off by two</b><br></td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
