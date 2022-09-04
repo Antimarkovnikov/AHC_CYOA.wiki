@@ -175,6 +175,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 201 - If..x happened,  go to page 202/204.</td></tr>
 <tr><td>2022 07 14</td><td>Typo - pg186 - revenant's instead of remnant's</td></tr></tr>
+<tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 221 - Expert: -7</td></tr></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -197,6 +198,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 Typo - pg202,204 - revenant's instead of remnant's<br>
 Typo - pg204 - possesses instead of possess<br>
 Typo - pg205 - familiar instead of familair</td></tr></tr>
+<tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 242 - Expert: -7</td></tr></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
