@@ -71,7 +71,9 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 07 28</td><td>Typo - pg42 - Echoes of the Past<br></td></tr>
 <tr><td><i>2021 08 22</td><td><i>Numbering - pg158 - Check the Campaign Log: Otherwise continue to page 162.<br></i></td></tr>
 <tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2022 09 03</td><td>Language - pg 5,28,34 - Changed the name of Interlude 1 to Skeptic's Reward. (As per FAQ 2.0)</td></tr>
+<tr><td>2022 09 03</td><td>Language - pg 29,31,33,68 - Added Possesed trait along with the Lunatic trait to make the guide compatibile with the new Revised Path to Carcosa. (As per FAQ 2.0)</td></tr>
+</table>
 
 <h1>04 The Forgotten Age</h1>
 <h2>Original Version</h2>
