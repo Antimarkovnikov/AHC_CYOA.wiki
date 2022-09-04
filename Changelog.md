@@ -279,7 +279,9 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 
 <h1>P1 Challenge Scenarios 2016-2021</h1>
 <table>
-<tr><td width=110><b>2021 12 30</td><td><b>Book Officially Released</b><br></td></tr></table>
+<tr><td width=110><b>2021 12 30</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td><b>2022 09 04</td><td><b>FAQ 2.0 - pg 81 - If no resolution was reached and at least one investigator resigned,</td></tr>
+</table>
 
 <h1>C1 Dark Matter</h1>
 <table>
