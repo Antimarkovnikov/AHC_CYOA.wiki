@@ -73,6 +73,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr>
 <tr><td>2022 09 03</td><td>Language - pg 5,28,34 - Changed the name of Interlude 1 to Skeptic's Reward. (As per FAQ 2.0)</td></tr>
 <tr><td>2022 09 03</td><td>Language - pg 29,31,33,68 - Added Possesed trait along with the Lunatic trait to make the guide compatibile with the new Revised Path to Carcosa. (As per FAQ 2.0)</td></tr>
+<tr><td>2022 09 03</td><td>FAQ 2.0 - pg 8 - Hidden card rules clarified.</td></tr>
 </table>
 
 <h1>04 The Forgotten Age</h1>
@@ -205,7 +206,9 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <h2>06A The Dream-Quest</h2>
 <table>
 <tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
+</table>
 
 <h2>06B The Web of Dreams</h2>
 <table>
@@ -213,6 +216,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2021 12 12</td><td>Missing word - pg97 - the black <b>cat</b> comes bearing something needed.</td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 07 10</td><td>Artwork - pg78 - Removed line caused by extra layer.</td></tr>
+<tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
