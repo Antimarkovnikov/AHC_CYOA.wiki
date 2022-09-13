@@ -264,7 +264,8 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td width=110>2022 09 03</td><td>Typo - Page 69 - Misgendered Professor Dyer,  he instead of she<br></td></tr>
 <tr><td width=110>2022 09 03</td><td>Formatting - Page 73 - Italicized the encounter set names<br></td></tr>
 <tr><td width=110>2022 09 03</td><td>Formatting - Page 91,93 - Italicized encounter names<br></td></tr>
-<tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Collumn and final option are off by two</b><br></td></tr>
+<tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Column and final option are off by two</b><br></td></tr>
+<tr><td>2022 ?? ??</td><td>Wording - Pg 179 - If Dr. Amy Kensler is alive <b>and<b> has shared her research with you  go to page 183 and flip the book upside down.</td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
