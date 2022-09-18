@@ -4,7 +4,7 @@
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/02A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/02B.jpg"><br>
 
 <b>Optional Variants</b><br>
-&emsp;&emsp;&emsp;This optional variant is a fan-made designed way to play the first two scenarios.  There are no changes made to the original campaign and it can be played without even noticing the optional variant (which is included at the end of the guide.) This book can be printed with the regular cover for The Dunwich Legacy.<br>
+&emsp;&emsp;&emsp;This optional variant is a fan-made designed way to play the first two scenarios.  There are no changes made to the original campaign and it can be played without even noticing the optional variant (which is included at the end of the guide.)<br>
 <details> 
 <summary><b>How specifically this optional variant works.</b></summary>
 &emsp;&emsp;&emsp;This optional variant splits the investigators into two groups to separate and play the first two scenarios of The Dunwich Legacy simultaneously. It can only be played if there are two or more investigators in the group. <br>
