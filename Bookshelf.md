@@ -1,4 +1,4 @@
-...From page 39 (Bookshelf).<br>
+...From page 39 (Bookshelf).<p>
 &emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left>
 Click on a title to pull out and inspect the book.<br>
 <table border=5><tr border=5><td border=5>
