@@ -8,13 +8,15 @@
 Since it may be a while before there are enough Stand-alone Scenarios to fill out a full book the owner has graciously provided a stack of printed guides that he printed out on office printer.<p>
 **Barkham Horror: The Meddling of Meowlathotep** - Play as a precocious pup investigator to foil the plots of the crawling chaos Meowlathotep.<br>
 **War of the Outer Gods** - Caught in the middle of a war between three cults, the investigators must find a way to stop them all.<br>
-**Machinations Through Time** - Travel across time to prevent a meddler from Tindalos from irrevocably changing the future.<p>
+**Machinations Through Time** - Travel across time to prevent a meddler from Tindalos from irrevocably changing the future.<br>
+**Fortune and Folly** - Plan a Heist in a Casino in Monte Carlo.<p>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To take a Dual Page printout from the owner,<br>
 &emsp;If you are printing Barkham Horror, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2007%20Barkham%20Horror.pdf">right click this link and select Save as.</a><br>
 &emsp;If you are printing War of the Outer Gods, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2008%20War%20of%20the%20Outer%20Gods.pdf">right click this link and select Save as.</a><br>
 &emsp;If you are printing Machinations Through Time, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2009%20Machinations%20Through%20Time.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing Fortune and Folly, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2010%20Machinations%20Through%20Time.pdf">right click this link and select Save as.</a><br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#s2-stand-alones-2020-202x">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
