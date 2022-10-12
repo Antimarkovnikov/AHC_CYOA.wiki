@@ -6,8 +6,6 @@
 <b>A Fan Made Reformatting for AH:LCG</b><p>
 &emsp;&emsp;&emsp;These books are a reformatting of the Arkham Horror Living Card Game campaign guides. The campaign guide structure as it's laid out lends itself to  the choose your own adventure format.  Continue to Intro 2 sounds eerily like continue to page 15.  This formatting also allows the separtion of the choices from their consequences.  While normally reading the guide it is far too easy to look forward to see that choosing A will mean that you have to add a token to the bag where choosing B will merely do a damage to all investigators.  This makes forces the players to make that decision without the knowledge that they shouldn't have.  If that's not your cup of tea feel free to continue using the original campaign guides or the Arkham Cards App.  But personally, I have throughly enjoyed making this reformatting and I hope you enjoy it as much as I do.
 
-<br>
-<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>Inquire with the owner as to if the books are for sale,<br>
