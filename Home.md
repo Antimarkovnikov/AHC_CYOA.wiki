@@ -1,5 +1,5 @@
 ...from page 37. <p>
-&emsp;&emsp;&emsp;You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.<br>
+&emsp;&emsp;&emsp;You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.<p>
 <img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Occult.png">
 
 # CYOA Campaign Guides
