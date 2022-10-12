@@ -1,5 +1,8 @@
-...from page 37. <br>
-<table><tr><td width=33%><img src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Occult.png"></td><td><h1>CYOA Campaign Guides</h1>A Fan Made Reformatting for AH:LCG</td></tr></table><br>
+...from page 37. <p>
+<img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Occult.png">
+
+# CYOA Campaign Guides
+<b>A Fan Made Reformatting for AH:LCG</b><p>
 &emsp;&emsp;&emsp;You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.<br>
 <br>
 <br>
