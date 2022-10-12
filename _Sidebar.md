@@ -1,6 +1,7 @@
 <b><a href="https://github.com/Antimarkovnikov/AHC/wiki">RETURN TO THE DARK ALLEY</a></b><br>
 Home Page<p>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">RETURN TO THE FRONT OF THE STORE</a></b><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">STORE FRONT</a></b><br>
+Return to the front of the store<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
 The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Asmodeus-Art-Store">HOW TO PRINT</a></b><br>
