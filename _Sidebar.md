@@ -4,11 +4,8 @@ Home Page<p>
 Return to the front of the store<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Asmodeus-Art-Store">HOW TO PRINT</a></b><br>
 Directions for Printing<p>
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">CHANGELOG</a></b><br>
-List of Changes<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
 The Collection of Books<p>
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">RETURN TO BOOKMARKS</a></b>
 
 ***
 
@@ -25,3 +22,11 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter">C1 Dark Matter</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland">C2 Alice in Wonderland</a>
+
+***
+
+<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">CHANGELOG</a></b><br>
+List of Changes<p>
+
+<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">RETURN TO BOOKMARKS</a></b>
+
