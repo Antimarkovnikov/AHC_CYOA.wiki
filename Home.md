@@ -1,9 +1,11 @@
 ...from page 37. <p>
+&emsp;&emsp;&emsp;You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.<br>
 <img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Occult.png">
 
 # CYOA Campaign Guides
 <b>A Fan Made Reformatting for AH:LCG</b><p>
-&emsp;&emsp;&emsp;You enter a strange bookstore. Archaic tomes and dust covered grimoires cover the bookcase lined walls.  You turn and walk to the nearest bookcase and glancing through the books you happen across one that looks oddly familiar.  Flipping through the pages it seems to be the same book you've seen before just laid out differently.<br>
+These books are a reformatting of the Arkham Horror Living Card Game campaign guides. The campaign guide structure as it's laid out lends itself to  the choose your own adventure format.  Continue to Intro 2 sounds eerily like continue to page 15.  This formatting also allows the separtion of the choices from their consequences.  While normally reading the guide it is far too easy to look forward to see that choosing A will mean that you have to add a token to the bag where choosing B will merely do a damage to all investigators.  This makes forces the players to make that decision without the knowledge that they shouldn't have.  If that's not your cup of tea feel free to continue using the original campaign guides or the Arkham Cards App.  But personally, I have throughly enjoyed making this reformatting and I hope you enjoy it as much as I do.
+
 <br>
 <br>
 <hr width="25%">
