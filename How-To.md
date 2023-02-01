@@ -5,7 +5,7 @@
 
 <center><H2>How to Print</h2>
 This is a short guide of how to make the CYOA guides and what they are...
-<H2>Printing</H2>
+<H2>Hardcover Printing</H2>
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
 B&N Press is my preferred method of printing however they're US only.<br>
 <b>Cover Format:</b> Hardcover w/ Printed Case<br>
@@ -25,21 +25,32 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Paper Type:</b> 80# White paper<br>
 <b>Binding Type:</b> Hardcover<br>
 <b>Cover Finish:</b> Glossy (to match the Novellas)<p>
+
+<H2>Paperback Printing</H2>
+Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading the PDFs<br>
+This product is spiral bound and allows you to lay the book flat on the table.<br>
+<b>Product Type:</b> Print Book<br>
+<b>Book size:</b> Digest size (5.5in x 8.5in)<br>
+<b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
+<b>Paper Type:</b> 80# White paper<br>
+<b>Binding Type:</b> Coil Binding<br>
+<b>Cover Finish:</b> Glossy (to match the Novellas)<p>
+
 <H2>Cost in USD without shipping or tax</H2>
-<table><tr><td>Book</td><td>B&N Press</td><td>Lulu</td></tr>
-<tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td></tr>
-<tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td></tr>
-<tr><td>03 The Path to Carcosa</td><td>$20.16</td><td>$16.94</td></tr>
-<tr><td>04 The Forgotten Age</td><td>$27.83</td><td>$20.78</td></tr>
-<tr><td>05 The Circle Undone*</td><td>$25.13</td><td>$19.26</td></tr>
-<tr><td>06A The Dream-Quest</td><td>$21.37</td><td>$17.26</td></tr>
-<tr><td>06B The Web of Dreams</td><td>$21.22</td><td>$17.17</td></tr>
-<tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td></tr>
-<tr><td>08 Edge of the Earth</td><td>$32.06</td><td>$23.22</td></tr>
-<tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td></tr>
-<tr><td>P1 Challenge Scenarios 2016-2021</td><td>$12.79</td><td>$12.47</td></tr>
-<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td></tr>
-<tr><td>C2 Alice in Wonderland</td><td>$25.44</td><td>$19.53</td></tr></Table></center>
+<table><tr><td>Book</td><td>HC B&N Press</td><td>HC Lulu</td><td>CB Lulu</td></tr>
+<tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td><td>CB Lulu</td></tr>
+<tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td><td>CB Lulu</td></tr>
+<tr><td>03 The Path to Carcosa</td><td>$20.16</td><td>$16.94</td><td>CB Lulu</td></tr>
+<tr><td>04 The Forgotten Age</td><td>$27.83</td><td>$20.78</td><td>CB Lulu</td></tr>
+<tr><td>05 The Circle Undone*</td><td>$25.13</td><td>$19.26</td><td>CB Lulu</td></tr>
+<tr><td>06A The Dream-Quest</td><td>$21.37</td><td>$17.26</td><td>CB Lulu</td></tr>
+<tr><td>06B The Web of Dreams</td><td>$21.22</td><td>$17.17</td><td>CB Lulu</td></tr>
+<tr><td>07 The Innsmouth Conspiracy</td><td>$23.71</td><td>$18.46</td><td>CB Lulu</td></tr>
+<tr><td>08 Edge of the Earth</td><td>$32.06</td><td>$23.22</td><td>CB Lulu</td></tr>
+<tr><td>S1 Stand-Alones 2016-2020</td><td>$19.45</td><td>$16.06</td><td>CB Lulu</td></tr>
+<tr><td>P1 Challenge Scenarios 2016-2021</td><td>$12.79</td><td>$12.47</td><td>CB Lulu</td></tr>
+<tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td><td>CB Lulu</td></tr>
+<tr><td>C2 Alice in Wonderland</td><td>$25.44</td><td>$19.53</td><td>CB Lulu</td></tr></Table></center>
 *Return to the Circle Undone will be slightly more expensive due to its added length.<p>
 <hr width="25%">
 <ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
