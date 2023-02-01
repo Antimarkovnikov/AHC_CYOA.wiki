@@ -38,7 +38,7 @@ This product is spiral bound and allows you to lay the book flat on the table.<b
 
 <H2>Cost in USD without shipping or tax</H2>
 <table><tr><td>Book</td><td>HC B&N Press</td><td>HC Lulu</td><td>CB Lulu</td></tr>
-<tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$10.38</td><td>CB Lulu</td></tr>
+<tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$11.94</td><td>$7.98</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td><td>CB Lulu</td></tr>
 <tr><td>03 The Path to Carcosa</td><td>$20.16</td><td>$16.94</td><td>CB Lulu</td></tr>
 <tr><td>04 The Forgotten Age</td><td>$27.83</td><td>$20.78</td><td>CB Lulu</td></tr>
