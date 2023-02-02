@@ -9,8 +9,9 @@ Dark Matter is a fan made campaign that can be printed or played on TTS.  <a hre
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C1%20Dark%20Matter%20Cover.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C1%20Dark%20Matter%20Cover%20LULU.pdf">click this link and select Download.</a>
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C1%20Dark%20Matter%20Cover.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C1%20Dark%20Matter%20Cover%20LULU.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/1%20Dark%20Matter%20Cover%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C1%20Dark%20Matter.pdf">Click this link and select Download.</a>
 <li>To see what has changed since last you looked at this book,<br>
