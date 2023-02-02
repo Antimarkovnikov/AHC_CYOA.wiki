@@ -11,8 +11,8 @@ The investigators must decide:<br>
 <br>
 &emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/01%20Night%20of%20the%20Zealot%20Paperback.pdf">click this link and select Download.</a>
 <li>To download an alternate cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Night%20of%20the%20Zealot%20Cover_alt.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/01%20Night%20of%20the%20Zealot%20Cover%20LULU_alt.pdf">click this link and select Download.</a>
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Night%20of%20the%20Zealot%20Cover_alt.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/01%20Night%20of%20the%20Zealot%20Cover%20LULU_alt.pdf">click this link and select Download.</a>
 <br>
 &emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/01%20Night%20of%20the%20Zealot%20Paperback_alt.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
