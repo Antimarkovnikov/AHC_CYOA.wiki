@@ -8,10 +8,13 @@ Alice in Wonderland is a fan made campaign that can be printed or played on TTS.
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland%20Cover.pdf">Click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C2%20Alice%20in%20Wonderland%20Cover%20LULU.pdf">Click this link and select Save as.</a>
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland%20Cover.pdf">Click this link and select Save as.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C2%20Alice%20in%20Wonderland%20Cover%20LULU.pdf">Click this link and select Save as.</a>
+<br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/C2%20Alice%20in%20Wonderland%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland.pdf">Click this link and select Save as.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland.pdf">Click this link and select Save as.</a></ul>
+<br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#c2-alice-in-wonderland">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
