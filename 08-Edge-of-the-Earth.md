@@ -8,8 +8,11 @@ The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/08%20Edge%20of%20the%20Earth%20Cover.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/08%20Edge%20of%20the%20Earth%20Cover%20LULU.pdf">click this link and select Download.</a>
+<br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/08%20Edge%20of%20the%20Earth%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/08%20Edge%20of%20the%20Earth.pdf">Click this link and select Download.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/08%20Edge%20of%20the%20Earth.pdf">Click this link and select Download.</a></ul>
+<br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#08-edge-of-the-earth">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
