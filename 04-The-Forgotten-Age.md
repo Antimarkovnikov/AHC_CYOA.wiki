@@ -18,19 +18,22 @@
 The investigators must decide:<br>
 <ul><li>If the investigators are printing the Return to version,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age%20Cover%20-%20Return%20to.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/04%20The%20Forgotten%20Age%20Cover%20-%20Return%20to%20LULU.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age%20Cover%20-%20Return%20to.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/04%20The%20Forgotten%20Age%20Cover%20-%20Return%20to%20LULU.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/04%20The%20Forgotten%20Age%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age%20-%20Return%20to.pdf">Click this link and select Download.</a><br></ul>
-
+<br>
 <li>If the investigators are printing the original version,
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age%20Cover.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/04%20The%20Forgotten%20Age%20Cover%20LULU.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/04%20The%20Forgotten%20Age%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age.pdf">Click this link and select Download.</a><br>
 <li>To download the Return To bookmark for the original version,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#04-the-forgotten-age">Go to page 46.</a></ul>
+<br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#04-the-forgotten-age">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
