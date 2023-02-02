@@ -2,10 +2,10 @@
 Home Page<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">STORE FRONT</a></b><br>
 Return to the Front of the Store<p>
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Asmodeus-Art-Store">HOW TO PRINT</a></b><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">HOW TO PRINT</a></b><br>
 Directions for Printing<p>
 
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">CHANGELOG</a></b><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">CHANGELOG</a></b><br>
 List of Found Errors and Changes<p>
 ***
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
@@ -26,5 +26,5 @@ The Collection of Books<p>
 
 ***
 
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki/Reference-Cards">RETURN TO BOOKMARKS</a></b><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
 Bookmarks to Add Return To Functionality to Older Books
