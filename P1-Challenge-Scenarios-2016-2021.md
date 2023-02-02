@@ -16,8 +16,9 @@ The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/P1%20Challenge%20Scenarios%20Cover.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/P1%20Challenge%20Scenarios%20Cover%20LULU.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/P1%20Challenge%20Scenarios%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/P1%20Challenge%20Scenarios.pdf">Click this link and select Download.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/P1%20Challenge%20Scenarios.pdf">Click this link and select Download.</a></ul><br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#p1-challenge-scenarios-2016-2021">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
