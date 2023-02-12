@@ -102,7 +102,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 13</td><td>Spelling - pg 111,113 - Any one investigator must cross <b>off</b> Gasoline. (off no of)</td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 03 26</td><td>Numbering - pg 46,48 - ...from page 45.</td></tr>
-<tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr></table>
+<tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr>
+</table>
 
 <h2>Return to Version</h2>
 <table>
@@ -177,6 +178,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 201 - If..x happened,  go to page 202/204.</td></tr>
 <tr><td>2022 07 14</td><td>Typo - pg186 - revenant's instead of remnant's</td></tr></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 221 - Expert: -7</td></tr></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 49 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -200,6 +202,7 @@ Typo - pg202,204 - revenant's instead of remnant's<br>
 Typo - pg204 - possesses instead of possess<br>
 Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 242 - Expert: -7</td></tr></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 55 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
@@ -208,6 +211,8 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td width=110><b>2021 11 30</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
+<tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 37,50,110 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h2>06B The Web of Dreams</h2>
@@ -217,6 +222,8 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 07 10</td><td>Artwork - pg78 - Removed line caused by extra layer.</td></tr>
 <tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
+<tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 109 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
@@ -238,6 +245,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 05 02</td><td>Typo - pg237 - Elina instead of Eliana.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg59 - The page number for sucess and failure were flipped.</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 29,211 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h2>Play Order</h2>
@@ -255,6 +263,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 05 02</td><td>Typo - pg231 - Elina instead of Eliana.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg101 - The page number for sucess and failure were flipped.</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 55,201 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h1>08 Edge of the Earth</h1>
@@ -266,13 +275,16 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td width=110>2022 09 03</td><td>Formatting - Page 91,93 - Italicized encounter names<br></td></tr>
 <tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Column and final option are off by two</b><br></td></tr>
 <tr><td>2022 ?? ??</td><td>Wording - Pg 179 - If Dr. Amy Kensler is alive <b>and<b> has shared her research with you  go to page 183 and flip the book upside down.</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
 <tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 41-61,111 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+</table>
 
 <h1>S2 Stand-Alones 2020-202X</h1>
 <table>
