@@ -4,7 +4,9 @@
 &emsp;&emsp;&emsp;"Buy?", he asks. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.
 
 <center><H2>How to Print</h2>
-This is a short guide of how to make the CYOA guides and what they are...
+This is a short guide of how to make the CYOA guides and what they are...<br>
+<img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Books_small.png"><br>
+<b>Hardcover B&N</b> (Left),  <b>Hardcover Lulu</b> (Middle),  <b>Paperback Lulu</b> (Right)
 <H2>Hardcover Printing</H2>
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
 B&N Press is my preferred method of printing however they're US only.<br>
