@@ -11,7 +11,6 @@ This is a short guide of how to make the CYOA guides and what they are...<br>
 This type of printing is designed to mimic the official novellas and are the same dimensions as them.<p>
 
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
-B&N Press is my preferred method of printing however they're US only.<br>
 <b>Cover Format:</b> Hardcover w/ Printed Case<br>
 <b>Print Color:</b> Full Premium Color<br>
 <b>Page Size:</b> 5.5" x 8.5"<br>
@@ -34,7 +33,6 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 The big advantage of this type of printing is it tends to be cheaper and it can be laid flat on the table.<p>
 
 Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading the PDFs<br>
-This product is spiral bound and allows you to lay the book flat on the table.<br>
 <b>Product Type:</b> Print Book<br>
 <b>Book size:</b> Digest size (5.5in x 8.5in)<br>
 <b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
