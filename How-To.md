@@ -8,6 +8,8 @@ This is a short guide of how to make the CYOA guides and what they are...<br>
 <img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Books_small.png"><br>
 <b>Hardcover B&N</b> (Left),  <b>Hardcover Lulu</b> (Middle),  <b>Paperback Lulu</b> (Right)
 <H2>Hardcover Printing</H2>
+This type of printing is designed to mimic the official novellas and are the same dimensions as them.<p>
+
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
 B&N Press is my preferred method of printing however they're US only.<br>
 <b>Cover Format:</b> Hardcover w/ Printed Case<br>
