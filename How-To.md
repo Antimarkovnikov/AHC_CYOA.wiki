@@ -29,6 +29,8 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Cover Finish:</b> Glossy (to match the Novellas)<p>
 
 <H2>Paperback Printing</H2>
+The big advantage of this type of printing is it tends to be cheaper and it can be laid flat on the table.<p>
+
 Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading the PDFs<br>
 This product is spiral bound and allows you to lay the book flat on the table.<br>
 <b>Product Type:</b> Print Book<br>
