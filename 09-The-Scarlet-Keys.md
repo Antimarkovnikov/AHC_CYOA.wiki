@@ -15,7 +15,9 @@
 &emsp;To download The Scarlet Keys: Scenarios and Case Files to look at for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%2009%20The%20Scarlet%20Keys%202%20Scenarios%20and%20Case%20Files.pdf">click this link and select Download.</a>
 <br><br>
 <b>Stand-Alone Rules</b><br>
-&emsp;&emsp;&emsp;Since these rules were not included in the official campaign I have crafted, with some feedback from the mythosbusters discord, a set of stand-alone rules for the campaign.  These can be used <b>entirely on their own you do not need the CYOA campaign guides.</b> There are rules for purchasing Keys with XP<br><br>
+&emsp;&emsp;&emsp;Since these rules were not included in the official campaign I have crafted, with some feedback from the mythosbusters discord, a set of stand-alone rules for the campaign.  These can be used <b>entirely on their own you do not need the CYOA campaign guides.</b> There are rules for acquiring Keys depending on how upgraded your decks are and <br><br>
+&emsp;To download The Scarlet Keys Standalone Rules to look at for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Standalone%2009%20The%20Scarlet%20Keys.pdf">click this link and select Download.</a>
+<br><br>
 <b>Map Printout</b><br>
 &emsp;&emsp;&emsp;Included with the campiagn expansion was a beautifully deisgned and laid out map.  This version is more compact and can be printed out on a regular home printer. It includes the rules for embarkation, time, and the time passing tracker. It is compatable with the campaign expansion without needing the CYOA version of the guide. To fold it into a tri-fold, take the side of the page with the rules text and fold it to where it's touching the closest edge of the diamond for Buenos Aires. The fold the cover side over to match the crease made with the first fold.<br><br>
 &emsp;To download the Map to print for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Map%20Printout.pdf">click this link and select Download.</a>
