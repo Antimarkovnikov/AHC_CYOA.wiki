@@ -14,7 +14,7 @@
 &emsp;To download The Scarlet Keys: Setup and Dossiers to look at for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%2009%20The%20Scarlet%20Keys%201%20Setup%20and%20Dossiers.pdf">click this link and select Download.</a><br>
 &emsp;To download The Scarlet Keys: Scenarios and Case Files to look at for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%2009%20The%20Scarlet%20Keys%202%20Scenarios%20and%20Case%20Files.pdf">click this link and select Download.</a>
 <br><br>
-<b>Stand-Alone Rules</b><br>
+<b>Standalone Mode</b><br>
 &emsp;&emsp;&emsp;Since these rules were not included in the official campaign I have crafted, with some feedback from the mythosbusters discord, a set of stand-alone rules for the campaign.  These can be used <b>entirely on their own you do not need the CYOA campaign guides.</b> There are rules for acquiring Keys depending on how upgraded your decks are and rules for randomizing which coterie members are out for your blood, specifically.<br><br>
 &emsp;To download The Scarlet Keys Standalone Rules to look at for yourself, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Standalone%2009%20The%20Scarlet%20Keys.pdf">click this link and select Download.</a>
 <br><br>
