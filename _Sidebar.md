@@ -19,6 +19,7 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/06B-The-Web-of-Dreams">06B The Web of Dreams</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/07-The-Innsmouth-Conspiracy">07 The Innsmouth Conspiracy</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth">08 Edge of the Earth</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys">09 The Scarlet Keys</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter">C1 Dark Matter</a><br>
