@@ -278,6 +278,11 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 </table>
 
+<h1>09 The Scarlet Keys</h1>
+<table>
+<tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
+</table>
+
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
 <tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
