@@ -1,5 +1,5 @@
-...from page 43 (Scarlet Keys).<p>
-&emsp;&emsp;&emsp;The librarian scuttles over and tells you that this book isn't quite ready yet.  He informs you the book was so large that it had to be split into two and that both are required to fully understand the story. He offers you a printout version of the books that still needs proofreading but should be mostly correct.<p>
+...from page 43 (The Scarlet Keys).<p>
+&emsp;&emsp;&emsp;The librarian scuttles over and tells you that this book the book you are looking for is slighty different than the others. He informs you the book was so large that it had to be split into two and that <b>both</b> are required to fully understand the story. He offers you his condolences once more and returns to his work behind the counter.<p>
 
 &emsp;&emsp;&emsp;A sprawling non-linear story revolving around a mysterious organization and their quest to obtain keys.  The first volume, Setup and Dossiers, contains the setup for the campaign and information on the conspirators you will be tracking down. (219 pages long.)<br>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/09%20Scarlet%20Keys%201.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/09%20Scarlet%20Keys%201.png">&emsp;
@@ -25,13 +25,14 @@ The investigators must decide:<br>
 &emsp;If you are printing with Lulu, <a href="XXXX">click this link and select Download.</a> (In Progress)
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%201%20Setup%20and%20Dossiers.pdf">Click this link and select Download.</a>
-
+</ul></ul>
 <ul><li>If the investigators are printing Volume 2 Scenarios and Case Files,
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%202.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu, <a href="XXXX">click this link and select Download.</a> (In Progress)
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%202%20Scenarios%20and%20Case%20Files.pdf">Click this link and select Download.</a>
+</ul></ul>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#09-The-Scarlet-Keys">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
