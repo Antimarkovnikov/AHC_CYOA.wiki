@@ -24,7 +24,6 @@ Click on a title to pull out and inspect the book.<br>
 &emsp;
 &nbsp;
 &emsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/09%20Scarlet%20Keys.png"></a>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-202X"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-202X.png"></a>&nbsp;
 </td></tr></table>
 <br>
