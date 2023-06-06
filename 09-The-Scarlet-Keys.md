@@ -21,15 +21,15 @@
 The investigators must decide:<br>
 <ul><li>If the investigators are printing Volume 1 Setup and Dossiers,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%201.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu, <a href="XXXX">click this link and select Download.</a> (In Progress)
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%201.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/09%20The%20Scarlet%20Keys%20Cover%201%20LULU.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%201%20Setup%20and%20Dossiers.pdf">Click this link and select Download.</a>
 </ul></ul>
 <ul><li>If the investigators are printing Volume 2 Scenarios and Case Files,
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%202.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu, <a href="XXXX">click this link and select Download.</a> (In Progress)
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%202.pdf">click this link and select Download.</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/09%20The%20Scarlet%20Keys%20Cover%202%20LULU.pdf">click this link and select Download.</a> (In Progress)
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%202%20Scenarios%20and%20Case%20Files.pdf">Click this link and select Download.</a>
 </ul></ul>
