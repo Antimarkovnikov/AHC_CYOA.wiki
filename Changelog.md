@@ -22,7 +22,8 @@
 <tr><td>2021 01 05</td><td>Changed Matthew Newman to MJ Newman - pg46<br></td></tr>
 <tr><td>2021 02 03</td><td>Cover - Added alternative cover with the box art from the core set</td></tr>
 <tr><td><i>2021 09 03</td><td><i>Changed Matthew Newman to MJ Newman - pg46 - Story Group</td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
 
 <h1>02 The Dunwich Legacy</h1>
 <h2>Original Version</h2><table>
@@ -34,10 +35,12 @@
 <tr><td>2020 11 15</td><td>Re-exported PDF<br></td></tr>
 <tr><td>2020 11 29</td><td>Errata - pg73 - Added change to Blood on the Altar no resolution.<br></td></tr>
 <tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
 
 <h2>Optional Variant Version</h2><table>
-<tr><td width=110><b>2021 12 14</td><td><b>Added an optional fanmade variant to the end of the campaign guide.<br></td></tr></table>
+<tr><td width=110><b>2021 12 14</td><td><b>Added an optional fanmade variant to the end of the campaign guide.<br></td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
 
 <h1>03 The Path to Carcosa</h1>
 <table>
@@ -73,7 +76,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 06</td><td>Cover Formatting - Cover - Properly centered the Cycle Icon<br></td></tr>
 <tr><td>2022 09 03</td><td>Language - pg 5,28,34 - Changed the name of Interlude 1 to Skeptic's Reward. (As per FAQ 2.0)</td></tr>
 <tr><td>2022 09 03</td><td>Language - pg 29,31,33,68 - Added Possesed trait along with the Lunatic trait to make the guide compatibile with the new Revised Path to Carcosa. (As per FAQ 2.0)</td></tr>
-<tr><td>2022 09 03</td><td>FAQ 2.0 - pg 8 - Hidden card rules clarified.</td></tr>
+<tr><td>2022 09 03</td><td>FAQ 2.0 - pg 8 - Hidden card rules clarified.</td>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
 </table>
 
 <h1>04 The Forgotten Age</h1>
@@ -103,6 +107,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td>2022 03 26</td><td>Numbering - pg 46,48 - ...from page 45.</td></tr>
 <tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -144,6 +149,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 03 26</td><td>Numbering - pg 46,48 - ...from page 45.</td></tr>
 <tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr>
 <tr><td>2022 04 19</td><td>Intentionality - pg 7,101, 161 - Added text indicating which option was for the Return to version.</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h1>05 The Circle Undone</h1>
@@ -178,7 +184,8 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg 201 - If..x happened,  go to page 202/204.</td></tr>
 <tr><td>2022 07 14</td><td>Typo - pg186 - revenant's instead of remnant's</td></tr></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 221 - Expert: -7</td></tr></tr>
-<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 49 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 49 - Added links to get to the resolutions if you don't reach the scenario interlude.</td>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -203,6 +210,8 @@ Typo - pg204 - possesses instead of possess<br>
 Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 242 - Expert: -7</td></tr></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 55 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 06 06</td><td>Numbering - pg 94 - Adjust the contents of the act deck as noted on page <b>96</b>.</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
