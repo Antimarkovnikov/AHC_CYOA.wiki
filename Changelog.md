@@ -222,6 +222,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
 <tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 37,50,110 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h2>06B The Web of Dreams</h2>
@@ -233,6 +234,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2022 09 04</td><td>FAQ 2.0 - pg 9 - Hidden card rules clarified.</td></tr>
 <tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 109 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
