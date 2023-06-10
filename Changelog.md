@@ -310,6 +310,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2021 08 04</td><td>Numbering - pg 104,106 - should be from page 103 instead of 99<br></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 41-61,111 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h1>S2 Stand-Alones 2020-202X</h1>
@@ -320,6 +321,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <table>
 <tr><td width=110><b>2021 12 30</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ 2.0 - pg 81 - If no resolution was reached and at least one investigator resigned,</td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h1>C1 Dark Matter</h1>
