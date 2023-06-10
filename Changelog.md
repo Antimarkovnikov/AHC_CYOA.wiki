@@ -257,6 +257,10 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2022 05 02</td><td>Typo - pg237 - Elina instead of Eliana.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg59 - The page number for sucess and failure were flipped.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 29,211 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 06 10</td><td>Typo - pg189 - Purple: A deceased larva of a malformed fish.<br></td></tr>
+<tr><td><b>2023 06 10</td><td><b>Typo - pg96 - Forgot Bless and Curse symobols. <4 add 5 Bless, 5-7 add 2 Curse, >8 add 5 curse.<br></td></tr>
+<tr><td>2023 06 10</td><td>Typo - pg149 - New Church Green, Desolate Coastline.<br></td></tr>
 </table>
 
 <h2>Play Order</h2>
@@ -275,6 +279,11 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2022 05 02</td><td>Typo - pg231 - Elina instead of Eliana.</td></tr>
 <tr><td>2022 07 10</td><td>Numbering - pg101 - The page number for sucess and failure were flipped.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 55,201 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 06 10</td><td>Typo - pg153 - Purple: A deceased larva of a malformed fish.<br></td></tr>
+<tr><td><b>2023 06 10</td><td><b>Typo - pg176 - Forgot Bless and Curse symobols. <4 add 5 Bless, 5-7 add 2 Curse, >8 add 5 curse.<br></td></tr>
+<tr><td>2023 06 10</td><td>Typo - pg85 - New Church Green, Desolate Coastline.<br></td></tr>
+<tr><td>2023 06 10</td><td>Typo - pg155 - Missing Bullet on which token to remove.<br></td></tr>
 </table>
 
 <h1>08 Edge of the Earth</h1>
