@@ -296,7 +296,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Column and final option are off by two</b><br></td></tr>
 <tr><td>2022 ?? ??</td><td>Wording - Pg 179 - If Dr. Amy Kensler is alive <b>and<b> has shared her research with you  go to page 183 and flip the book upside down.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
-<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
@@ -331,11 +331,18 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <p align=center>Easy: –3.     Standard: –5.     Hard: –6 and an Elder Thing.     Expert: –7 and an Elder Thing.</p></td></tr>
 <tr><td>2021 09 23</td><td>Numbering - pg15 - the ' go to' page number on page 15 should be 16 and 18.<br></td></tr>
 <tr><td>2021 09 27</td><td>Omission - pg11 - first paragraph was missing the final word.  “delusions.”<br></td></tr>
-<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr></table>
+<tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td><b>2023 06 10</td><td><b>Missing Bullet - Pg18 - Forgot Cybervirus resolution from No resolution.<br></td></tr>
+<tr><td><b>2023 06 10</td><td><b>Numbering - Pg31,33 - Proceed to Interlude Page Numbers were backwards.<br></td></tr>
+<tr><td><b>2023 06 10</td><td><b>Numbering - Pg87 - Numbering was off by two. No R - 88, R1 - 88, R2 - 90<br></td></tr>
+</table>
 
 <h1>C2 Alice in Wonderland</h1>
 <table>
-<tr><td width=110>2022 05 05</td><td>Book Officially Released<br></td></tr></table>
+<tr><td width=110>2022 05 05</td><td>Book Officially Released<br></td></tr>
+<tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+</table>
 
 <h1>Return to Bookmarks</h1>
 <table>
