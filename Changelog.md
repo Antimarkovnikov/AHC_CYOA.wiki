@@ -296,6 +296,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td width=110><b>2022 09 03</b></td><td><b>Numbering - Page 103 - Numbers in Right Column and final option are off by two</b><br></td></tr>
 <tr><td>2022 ?? ??</td><td>Wording - Pg 179 - If Dr. Amy Kensler is alive <b>and<b> has shared her research with you  go to page 183 and flip the book upside down.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
