@@ -109,7 +109,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><i>2022 03 26</td><td><i>Numbering - pg 57,59 - Added... Go to page 66 for Resolution 3 (R3).</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 249 - Otherwise, go to page 254.<br></td></tr>
-<tr><td><b>2023 06 17</td><td><b>Proper Linking - pg 253 - Check the campaign log: If the Brasiers are lit go to 254, otherwise go to 256.<br></td></tr>
+<tr><td><b>2023 06 17</td><td><b>Numbering - pg 253 - Go to 254.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 231 - If the depths are 4 or more go to page 240.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 233 - Go to page 238.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 235 - If there were survivors go to page 240.<br></td></tr>
@@ -156,7 +156,7 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 04 19</td><td>Intentionality - pg 7,101, 161 - Added text indicating which option was for the Return to version.</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 255 - Otherwise, go to page 260.<br></td></tr>
-<tr><td><b>2023 06 17</td><td><b>Proper Linking - pg 259 - Check the campaign log: If the Brasiers are lit go to 260, otherwise go to 262.<br></td></tr>
+<tr><td><b>2023 06 17</td><td><b>Numbering - pg 259 - Go to 260.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 237 - If the depths are 4 or more go to page 246.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 239 - Go to page 244.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 241 - If there were survivors go to page 246.<br></td></tr>
