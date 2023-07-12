@@ -354,6 +354,19 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <table>
 <tr><td width=110>2022 05 05</td><td>Book Officially Released<br></td></tr>
 <tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td><b>2023 07 12</b></td><td><b>Sibling Rivalry - p156 (setup): The wrong icon is used for the Chessmen and Scenario Icon here.<br>
+Sibling Rivalry - p161 (Hand over the rattle...): Should instead point to page 162.<br>
+Sibling Rivalry - p161 (Alright, you win...): Should instead point to page 164.<br>
+Sibling Rivalry - p166 (...from page 161...): Should instead be "...from page 157...".<br></td></tr>
+<tr><td><b>2023 07 12</b></td><td><b>Interlude - The Lion and the Unicorn - p169/174 (The Investigators must decide...): Both options show "If we don't settle...". The second option in both cases should be "We're not about to risk our necks for these blundering idiots."</b></td></tr>
+<tr><td><b>2023 07 12</b></td><td><b>Lucid Nightmare (Alice's Assistance) - p219 (Check the Campaign Log): The paragraph beginning with "If the Hare couldn't cope..." should be part of the above one ("The Hare and Hatter..."). As written, this could cause decks containing cards for each instance.<br>
+Lucid Nightmare (Alice's Assistance) - p219 (Check the Campaign Log): The paragraph beginning with "If one of the Tweedles..." should be part of the above one ("The Tweedles learned..."). As written, this could cause decks containing cards for each instance.</b></td></tr>
+<tr><td><b>2023 07 12</b></td><td><b>Lucid Nightmare - p221 (When the game is complete): "If one investigator resigned" should instead read "If at least one investigator resigned".<br>
+Lucid Nightmare - p221 (Otherwise,): Should instead point to page 228.<br>
+Lucid Nightmare - p221 (If Resolution 2...): Should instead point to page 224.<br>
+Lucid Nightmare - p221 (If Resolution 5...): Should instead point to page 230.<br>
+Lucid Nightmare - p223 (We have to...): Should instead point to page 224.<br>
+Lucid Nightmare - p223 (We can't...): Should instead point to page 226.</b></td></tr>
 </table>
 
 <h1>Return to Bookmarks</h1>
