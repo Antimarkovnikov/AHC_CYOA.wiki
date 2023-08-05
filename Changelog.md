@@ -23,7 +23,9 @@
 <tr><td>2021 02 03</td><td>Cover - Added alternative cover with the box art from the core set</td></tr>
 <tr><td><i>2021 09 03</td><td><i>Changed Matthew Newman to MJ Newman - pg46 - Story Group</td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
-<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 08 05</td><td>Formatting - pg30 - The last sentence has the background tentacle image blocking out the word "the".</td></tr>
+</table>
 
 <h1>02 The Dunwich Legacy</h1>
 <h2>Original Version</h2><table>
@@ -36,11 +38,48 @@
 <tr><td>2020 11 29</td><td>Errata - pg73 - Added change to Blood on the Altar no resolution.<br></td></tr>
 <tr><td><i>2020 01</td><td><i>05 Changed Matthew Newman to MJ Newman - pg142</i></td></tr>
 <tr><td>2021 12 14</td><td>Changed Suggested Location Placement from Black and White to Colored.</td></tr>
-<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 08 05</td><td>Formatting - pg11 - Both iterations of "The Night is Still Young" and "The Hour is Late" should be italicized.<br>
+Typo - pg39 - Under Check the Campaign Log, "If this the investigators were unconscious for several hours." should instead read "If _the investigators were unconscious for several hours_,"<br>
+Formatting - pg43 - "Armitage's Fate" should be italicized.<br>
+Formatting - pg48 - Both iterations of "Restricted Hall" and "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg55 - Both iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg61 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg61 - "If an investigator with The Necronomicon..." should have the passage "the Necronomicon was stolen" italicized. <br>
+Typo - pg61 - There is an extra period at the end of the sentence "The associated card...".<br>
+Formatting - pg73 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg75 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg79 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg133 - In Scenario II, the "K" in "Dr. Henry..." should not be capitalized.<br>
+Typo - pg134 - In Scenario V, "Powder of Ibn-Ghazi" is incorrectly spelled as "...Ibin...".<br>
+Typo - pg134 - In Scenario V, "Broods" should instead be "Brood".<br>
+Typo - pg135 - In Scenario VI, "Broods" should instead be "Brood".<br>
+</table>
 
 <h2>Optional Variant Version</h2><table>
 <tr><td width=110><b>2021 12 14</td><td><b>Added an optional fanmade variant to the end of the campaign guide.<br></td></tr>
-<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></table>
+<tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 08 05</td><td>Added Text - pg 7 - Added description and link to the Optional Variant.<br></td></tr>
+<tr><td>2023 08 05</td><td>Formatting - pg11 - Both iterations of "The Night is Still Young" and "The Hour is Late" should be italicized.<br>
+Typo - pg39 - Under Check the Campaign Log, "If this the investigators were unconscious for several hours." should instead read "If _the investigators were unconscious for several hours_,"<br>
+Formatting - pg43 - "Armitage's Fate" should be italicized.<br>
+Formatting - pg48 - Both iterations of "Restricted Hall" and "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg55 - Both iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg61 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg61 - "If an investigator with The Necronomicon..." should have the passage "the Necronomicon was stolen" italicized. <br>
+Typo - pg61 - There is an extra period at the end of the sentence "The associated card...".<br>
+Formatting - pg73 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg75 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg79 - All iterations of "Olaus Wormius Translation" should be italicized.<br>
+Formatting - pg133 - In Scenario II, the "K" in "Dr. Henry..." should not be capitalized.<br>
+Typo - pg134 - In Scenario V, "Powder of Ibn-Ghazi" is incorrectly spelled as "...Ibin...".<br>
+Typo - pg134 - In Scenario V, "Broods" should instead be "Brood".<br>
+Typo - pg135 - In Scenario VI, "Broods" should instead be "Brood".<br>
+<tr><td><i>2023 08 05</i></td><td><i>
+Numbering - pg123 - Both options under "Check the Campaign Log:" are incorrect. They should instead point to pages 154 for the calmed option, and 156 for the warned option.<br>
+Numbering - pg125 - Both options under "Check the Campaign Log:" are incorrect. They should instead point to pages 154 for the calmed option, and 156 for the warned option.<br>
+Numbering - pg127 - Both options under "Check the Campaign Log:" are incorrect. They should instead point to pages 154 for the calmed option, and 156 for the warned option.<br></i></td></tr>
+</table>
 
 <h1>03 The Path to Carcosa</h1>
 <table>
