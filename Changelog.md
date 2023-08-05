@@ -151,7 +151,9 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 253 - Go to 254.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 231 - If the depths are 4 or more go to page 240.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 233 - Go to page 238.<br></td></tr>
-<tr><td><b>2023 06 17</td><td><b>Numbering - pg 235 - If there were survivors go to page 240.<br></td></tr>
+<tr><td><b>2023 06 17</td><td><b>Numbering - pg 235 - If there were survivors go to page 240.</td></tr>
+<tr><td><b>2023 08 05</td><td><b>Resolution - pg 53 - Need Go to Resolution 3 beacuse you COULD resign without the relic</b></td></tr>
+<tr><td><b>2023 08 05</td><td><b>Ommision - pg241 - Fell into the depths needs the Darkness 2 as well.</td></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -199,6 +201,10 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 237 - If the depths are 4 or more go to page 246.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 239 - Go to page 244.<br></td></tr>
 <tr><td><b>2023 06 17</td><td><b>Numbering - pg 241 - If there were survivors go to page 246.<br></td></tr>
+<tr><td><b>2023 08 05</td><td><b>Resolution - pg 53 - Need Go to Resolution 3 beacuse you COULD resign without the relic</b></td></tr>
+<tr><td>2023 08 05</td><td>Return to Clarification - Remove Trauma as many times as you'd like (Return Only), Spend XP for Supply points (Return Only)</td></tr>
+<tr><td><b>2023 08 05</td><td><b>Numbering - pg 151 - I wish I knew more Page Wrong! Go to setup.</td></tr>
+<tr><td><b>2023 08 05</td><td><b>Ommision - pg247 - Fell into the depths needs the Darkness 2 as well.</td></tr>
 </table>
 
 <h1>05 The Circle Undone</h1>
