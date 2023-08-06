@@ -358,6 +358,11 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
+<h2>1 Setup and Dossiers</h2>
+<table>
+<tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
+</table>
+<h2>2 Scenarios and Casefiles</h2>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
@@ -380,6 +385,11 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td width=110><b>2021 12 30</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td><b>2022 09 04</td><td><b>FAQ 2.0 - pg 81 - If no resolution was reached and at least one investigator resigned,</td></tr>
 <tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 08 05</td><td>Omission - pg31 - The last line should read "The investigators successfully completed the challenge! Congrats!"<br>
+Omission - pg33 - The last line should read "The investigators successfully completed the challenge! Congrats!"<br>
+Typo - pg58 - "Agnes can collect memories..." references the Bless icon, rather than the correct one, which should be the Free Action icon.<br>
+Typo - pg68 - In the first text block, "Dark Cult" should be italicized.<br>
+Typo - pg81 - "If no resolution was reached and at least one investigator resigned," should instead read "If no resolution was reached because each investigator resigned,".</td></tr>
 </table>
 
 <h1>C1 Dark Matter</h1>
@@ -424,4 +434,6 @@ Lucid Nightmare - p223 (We can't...): Should instead point to page 226.</b></td>
 <tr><td><b>2021 07 18</td><td><b>Added Return to the Circle Undone</b><br></td></tr>
 <tr><td>2021 10 23</td><td>Typo - Circle Undone Bookmarks - Apparently I can’t spell Cirlce<br></td></tr>
 <tr><td>2021 10 23</td><td>Added Return to bookmark for The Forgotten Age that matches the updated book<br>
-The Bookmark for the previous book has been moved to it’s own folder.<br></td></tr></table>
+The Bookmark for the previous book has been moved to it’s own folder.<br></td></tr>
+<tr><td>2023 08 05</td><td>Mispelled Extracurricular.</td></tr>
+</table>
