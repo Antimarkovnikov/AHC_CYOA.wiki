@@ -358,11 +358,11 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
-<h2>1 Setup and Dossiers</h2>
+<h2>The Scarlet Keys 1 Setup and Dossiers</h2>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
-<h2>2 Scenarios and Casefiles</h2>
+<h2>The Scarlet Keys 2 Scenarios and Casefiles</h2>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
