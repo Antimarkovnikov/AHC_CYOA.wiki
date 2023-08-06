@@ -267,6 +267,8 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 55 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td>2023 06 06</td><td>Numbering - pg 94 - Adjust the contents of the act deck as noted on page <b>96</b>.</td></tr>
+<tr><td>2023 08 05</td><td>Formatting - pg 11 - Campaign Reading is the wrong font size<br>
+Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
@@ -290,6 +292,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 109 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td>2023 08 05</td><td>Text Error - pg 15 - Hadn't updated the text for The Web of Dreams Text in the choice at the end of the page.</td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
