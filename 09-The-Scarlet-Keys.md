@@ -1,7 +1,8 @@
 ...from page 43 (The Scarlet Keys).<p>
 &emsp;&emsp;&emsp;The librarian scuttles over and tells you that this book the book you are looking for is slighty different than the others. He informs you the book was so large that it had to be split into two and that <b>both</b> are required to fully understand the story. He offers you his condolences once more and returns to his work behind the counter.<p>
 
-&emsp;&emsp;&emsp;A sprawling non-linear story revolving around a mysterious organization and their quest to obtain powerful relics called Keys.  The first volume, Setup and Dossiers, contains the setup for the campaign and information on the conspirators you will be tracking down. (219 pages long.)<br>
+&emsp;&emsp;&emsp;A sprawling non-linear story revolving around a mysterious organization and their quest to obtain powerful relics called Keys.<p>
+  &emsp;&emsp;&emsp;The first volume, Setup and Dossiers, contains the setup for the campaign and information on the conspirators you will be tracking down. (219 pages long.)<br>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/09%20Scarlet%20Keys%201.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/09%20Scarlet%20Keys%201.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/091A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/091B.jpg"><br>
 <br>
