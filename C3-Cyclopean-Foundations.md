@@ -11,7 +11,7 @@ The investigators must decide:<br>
 &emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C3%20Cyclopean%20Foundations%20Cover.pdf">Click this link and select Download</a><br>
 &emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C3%20Cyclopean%20Foundations%20Cover%20LULU.pdf">Click this link and select Download.</a>
 <br>
-&emsp;If you are printing with Lulu PB, click this link and select Download.
+&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/C3%20Cyclopean%20Foundations%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C3%20Cyclopean%20Foundations.pdf">Click this link and select Download.</a></ul>
 <br>
