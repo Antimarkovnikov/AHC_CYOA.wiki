@@ -38,7 +38,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Interior Color:</b> Standard color (Premium doesn’t add enough to to be worth the cost)<br>
 <b>Paper Type:</b> 80# White paper<br>
 <b>Binding Type:</b> Coil Binding<br>
-<b>Cover Finish:</b> Glossy (to match the Novellas)<p>
+<b>Cover Finish:</b> Glossy<p>
 
 <H2>Cost in USD without shipping or tax</H2>
 <table><tr><td>Book</td><td>B&N Press HC</td><td>Lulu HC</td><td>Lulu PG</td></tr>
