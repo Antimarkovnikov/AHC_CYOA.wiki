@@ -1,5 +1,5 @@
 ...from page 43 (Cyclopean Foundations).<p>
-&emsp;&emsp;&emsp;Starting with the annoucement of an archaeological find of strange non-euclydian stone. Several members of a secrative cult and local gansters from arkham conspire to raise a long lost land from the dead (187 pages long.)<p>
+&emsp;&emsp;&emsp;Starting with the annoucement of an archaeological find of strange non-euclydian stone. Several members of a secrative cult and local gansters from arkham conspire to raise a long lost land from the dead. (187 pages long)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C3%20Cyclopean%20Foundations.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C3%20Cyclopean%20Foundations.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C3A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C3B.jpg"><br>
 <br>
