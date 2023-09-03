@@ -26,6 +26,7 @@ Click on a title to pull out and inspect the book.<br>
 &nbsp;
 &emsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-202X"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-202X.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/10%20The%20Feast%20of%20Hemlock%20Vale.png"></a>&nbsp;
 </td></tr></table>
 <br>
 <br>
