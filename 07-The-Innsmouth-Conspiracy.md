@@ -18,7 +18,7 @@ The investigators must decide:<br>
 <br>
 &emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/07%20The%20Innsmouth%20Conspiracy%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;If you are printing the Chronological Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Chronolognical.pdf">right click this link and select Save as.</a><br>
+&emsp;If you are printing the Chronological Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Chronolognical.pdf">right click this link and select Download.</a><br>
 &emsp;If you are printing the Play Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Play%20Order.pdf">right click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
