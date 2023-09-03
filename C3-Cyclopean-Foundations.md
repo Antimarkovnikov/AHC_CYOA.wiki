@@ -1,5 +1,5 @@
 ...from page 43 (Cyclopean Foundations).<p>
-&emsp;&emsp;&emsp;A collection of stories from the arkham advertiser starting with the annoucement of an archaeological find of strange non-euclydian stone. Continuing into the exploits of several members of a secrative cult and several local gansters from arkham (187 pages long.)<p>
+&emsp;&emsp;&emsp;Starting with the annoucement of an archaeological find of strange non-euclydian stone. Several members of a secrative cult and local gansters from arkham conspire to raise a long lost land from the dead (187 pages long.)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C3%20Cyclopean%20Foundations.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C3%20Cyclopean%20Foundations.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C3A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/C3B.jpg"><br>
 <br>
@@ -8,12 +8,12 @@ Cyclopean Foundations is a fan made campaign that can be printed or played on TT
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
-&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland%20Cover.pdf">Click this link and select Save as.</a><br>
-&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C2%20Alice%20in%20Wonderland%20Cover%20LULU.pdf">Click this link and select Save as.</a>
+&emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C3%20Cyclopean%20Foundations%20Cover.pdf">Click this link and select Download</a><br>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C3%20Cyclopean%20Foundations%20Cover%20LULU.pdf">Click this link and select Download.</a>
 <br>
-&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/C2%20Alice%20in%20Wonderland%20Paperback.pdf">click this link and select Download.</a>
+&emsp;If you are printing with Lulu PB, click this link and select Download.
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C2%20Alice%20in%20Wonderland.pdf">Click this link and select Save as.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C3%20Cyclopean%20Foundations.pdf">Click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#c2-alice-in-wonderland">Go to the Changelog on page 44.</a>
