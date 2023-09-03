@@ -7,7 +7,7 @@
 
 <hr width="25%">
 The investigators must decide:<br>
-<ul><li>If the investigators are printing Volume 1 Setup and Dossiers,
+<!---<ul><li>If the investigators are printing Volume 1 Setup and Dossiers,
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%20Cover%201.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/09%20The%20Scarlet%20Keys%20Cover%201%20LULU.pdf">click this link and select Download.</a><br>
@@ -24,6 +24,6 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/09%20The%20Scarlet%20Keys%202%20Scenarios%20and%20Case%20Files.pdf">Click this link and select Download.</a>
 </ul></ul>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#09-The-Scarlet-Keys">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#09-The-Scarlet-Keys">Go to the Changelog on page 44.</a>---!>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
