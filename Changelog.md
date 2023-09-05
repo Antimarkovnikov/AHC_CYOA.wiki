@@ -361,10 +361,14 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <h2>The Scarlet Keys 1 Setup and Dossiers</h2>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110><i>2023 09 04</td><td><i>Official Errata - pg164/166,pg168/172,pg170/172 - Moved the bullet point that starts "Gather each decoy mini-card" on page 166/172 to before "Find each Coterie enemy" on page 164/168/170.</i><br></td></tr>
 </table>
 <h2>The Scarlet Keys 2 Scenarios and Casefiles</h2>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110><b>2023 09 04</td><td><b>Offcial Errata - pg56 - Find this text and add the bolded part.<br></b>Find the double-sided La Chica Roja card, flip her to her enemy side,and resolve her concealed keyword<b>, distributing each of those concealed
+mini-cards as evenly as possible among each location with a target.</b><br></td></tr>
+<tr><td width=110><b>2023 09 04</td><td><b>Offcial Errata - pg237 - Add to the resolution... In your Campaign Log, record you haven’t seen the last of the Claret Knight.</b></td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
