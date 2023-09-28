@@ -355,6 +355,7 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td>2022 ?? ??</td><td>Wording - Pg 179 - If Dr. Amy Kensler is alive <b>and<b> has shared her research with you  go to page 183 and flip the book upside down.</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td><b>2023 06 25</td><td><b>Resolutions - pg 270 - Added resolutions if there are no surviving team members.<br></td></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
