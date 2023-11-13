@@ -33,11 +33,11 @@ Useful if you have the regular version of the Stand-Alone 2016-2020 CYOA book, o
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>If the investigators are printing the Original Book versions,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Original%20Books).pdf">Right click this link and select Save as.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Original%20Books).pdf">Click this link and select Download.</a><br>
 <li>If the investigators are printing the Return to Books version,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Return%20to%20books).pdf">Right click this link and select Save as.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Return%20to%20books).pdf">Click this link and select Download.</a><br>
 <li>If the investigators are printing The Blob That Ate Everything ELSE!'s Reality Acid Bookmarks,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Blob).pdf">Right click this link and select Save as.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Return%20To%20Bookmarks/Return%20To%20Bookmarks%20-%20Print%20(Blob).pdf">Click this link and select Download.</a><br>
 
 <li>To see what has changed since last you looked at these bookmarks,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#return-to-bookmarks">Go to the Changelog on page 44.</a>
