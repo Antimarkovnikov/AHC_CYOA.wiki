@@ -1,5 +1,5 @@
 ...from page 43 (Stand-Alones 01).<p>
-&emsp;&emsp;&emsp;A collection of the first six stand-alone adventures for investigators to embark upon.  Either as a one time experience or as a side story during your main campaign. (189 pages long.)<p>
+&emsp;&emsp;&emsp;A collection of the first six stand-alone adventures for investigators to embark upon.  Either as a one time experience or as a side story during your main campaign. (217 pages long.)<p>
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/S1%202016-2020.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1B.jpg"><br>
 <br>
@@ -8,7 +8,8 @@
 **The Labyrinths of Lunacy** - Kidnapped investigators must escape a madman's dungeon<br>
 **Guardians of the Abyss** - A sleeping sickness has overrun Cairo.  People fall asleep and are not waking up.<br>
 **Murder at the Excelsior Hotel** - I have answers. Room 225. Tonight. Come Alone. They're watching!<br>
-**The Blob that Ate Everything** - A meteor lands outside of Blackwater, MA and that was fine... Until it HATCHED.<br>
+**The Blob That Ate Everything** - A meteor lands outside of Blackwater, MA and that was fine... Until it HATCHED.<br>
+**The Blob That Ate Everything ELSE!** - An expansion to the Epic Multiplayer aspect of The Blob.<br>
 <hr width="25%">
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
