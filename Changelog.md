@@ -446,4 +446,6 @@ Lucid Nightmare - p223 (We can't...): Should instead point to page 226.</b></td>
 <tr><td>2021 10 23</td><td>Added Return to bookmark for The Forgotten Age that matches the updated book<br>
 The Bookmark for the previous book has been moved to it’s own folder.<br></td></tr>
 <tr><td>2023 08 05</td><td>Mispelled Extracurricular.</td></tr>
+<tr><td>2023 11 12</td><td>Added The Blob That Ate Everything ELSE!'s bookmark</td></tr>
+<tr><td><b>2023 11 27</td><td><b>Adjusted The Blob That Ate Everything ELSE!'s reality acid table sizes to fit on the printed page</td></tr>
 </table>
