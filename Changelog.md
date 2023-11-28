@@ -117,6 +117,78 @@ Daniel Did Not Survive - Go to page 84.</b><br></td></tr>
 <tr><td>2022 09 03</td><td>Language - pg 29,31,33,68 - Added Possesed trait along with the Lunatic trait to make the guide compatibile with the new Revised Path to Carcosa. (As per FAQ 2.0)</td></tr>
 <tr><td>2022 09 03</td><td>FAQ 2.0 - pg 8 - Hidden card rules clarified.</td>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
+<tr><td>2023 11 27</td>
+<td>Typo - pg5 - "Interlude I..." misspelled the word "Sketpic's". It should instead be "Skeptic's".<br>
+Typo - pg5 - "Scenario V - A Phantom Truth" should instead be "Scenario V - A Phantom of Truth". This error is made throughout, and I'll reference it where I see it.<br>
+<br>
+Prologue:<br>
+    Formatting - pg12 - "...Continued from..." at the top of the page should likely be italicized to match overall formatting. Also, maybe make a note to ensure she reads this aloud? I've had a few instances of uncertainty if this was a Hidden thing, but the campaign guide stresses it be read aloud. <br>
+<br>
+Scenario III - Echoes of the Past:<br>
+    Typo - pg43 - There should be no period at the end of the sentence ending with "...Interviewed.".<br>
+    Typo/Numbering - pg43 - Under "Otherwise" at the bottom, there is no guide text. Recommend the addition of "Go to page 46.".<br>
+    Formatting - pg45 - "Continue to..." should have the word "Setup" capitalized.<br>
+    Formatting - pg46 - Replace the section starting with "Check your campaign log..." with "Check Campaign Log. If Sebastien Moreau is **not** listed under "VIPs Slain", search _The Last King_ encounter set for Sebastien Moreau (_Savage Hysteria_) and set them aside, out of play. This set is indicated by the icon to the right."<br>
+    Formatting - pg53 - In the first line, "...you took the onyx clasp." should be italicized.<br>
+<br>
+Scenario IV - The Unspeakable Oath:<br>
+    Formatting - pg67 - "Continue to..." should have the word "Setup" capitalized.<br>
+    Formatting - pg68 - Replace the section starting with "Check your campaign log..." with "Check Campaign Log. If Constance Dumaine is **not** listed under "VIPs Slain", search _The Last King_ encounter set for Constance Dumaine (_A Little Too Sociable_) and set them aside, out of play. This set is indicated by the icon to the right."<br>
+    Formatting - pg69 - In "Otherwise, use Act 2...", "Otherwise" should not be italicized.<br>
+    Formatting - pg71 - The section starting with "Before resolving any..." should instead read <br>
+    "_Before resolving any other resolution, if at least 1 investigator was defeated_<br>
+        Go to Page 72."<br>
+    Typo - pg77 - "A Phantom Truth" should instead read "A Phantom of Truth".<br>
+<br>
+Interlude II - Lost Soul:<br>
+    Typo (accounting for errata) - pg83 - The below should replace the entire resolution/guide text section.<br>
+    "_If an investigator resigned with the asset version of Daniel Chesterfield under their control_<br>
+        Go to Page 84.<br>
+    _If the enemy version of Daniel Chesterfield was in play when the scenario ended_<br>
+        Go to Page 86.<br>
+    _If neither of the above are true_<br>
+        Go to Page 88."<br>
+<br>
+    Numbering - pg84 - "...from page 82..." should instead point to page 83.      <br>
+    Numbering - pg86 - "...from page 802..." should instead point to page 83.         <br>
+    Numbering - pg88 - "...from page 802..." should instead point to page 83.      <br>
+    Typo - pg91 - "A Phantom Truth" should instead read "A Phantom of Truth".<br>
+    Typo - pg93 - "A Phantom Truth" should instead read "A Phantom of Truth".<br>
+<br>
+Scenario V - The Phantom of Truth:<br>
+    Typo - pg94 - "A Phantom Truth" should instead read "A Phantom of Truth".0<br>
+    Formatting - pg95 - "Continue to Dream 1... Don't Get Lost." should instead read "Continue to Dream 1... don't get lost.".<br>
+    Typo? - pg127 - The bottom line should instead read "Continue to Setup on page 130.".<br>
+    Formatting - pg129 - "Continue to..." should have the word "Setup" capitalized.<br>
+    Formatting - pg131 - Replace the section starting with "Check your campaign log..." with "Check Campaign Log. If Jordan Perry is **not** listed under "VIPs Slain", search _The Last King_ encounter set for Jordan Perry (_An Imposing Presence_) and set them aside, out of play. This set is indicated by the icon to the right."<br>
+    Formatting - pg139 - The passage "you found Nigel Engram." should be italicized.<br>
+<br>
+Scenario VI - The Pallid Mask:<br>
+    Typo - pg143 - The bottom line should instead read "Continue to Setup on page 148.".<br>
+    Typo - pg145 - The bottom line should instead read "Continue to Setup on page 148.".<br>
+    Formatting - pg147 - The passage "you opened a secret passageway." doesn't need to be italicized, as it's not being noted in the Campaign Log.<br>
+    Typo - pg147 - The bottom line should instead read "Continue to Setup on page 148.".<br>
+    Formatting - pg148 - Replace the section starting with "Check your campaign log..." with "Check Campaign Log. If Ishimaru Haruko is **not** listed under "VIPs Slain", search _The Last King_ encounter set for Ishimaru Haruko (_Just Skin and Bones_) and set them aside, out of play. This set is indicated by the icon to the right."<br>
+    Formatting - pg149 - The passage "you opened a secret passageway," doesn't need to be italicized.<br>
+    Formatting - pg151 - The "Each" in "Each investigator..." doesn't need to be capitalized.  <br>
+<br>
+Scenario VII - Black Stars Rise:<br>
+    Typo - pg159 - The bottom line should instead read "Continue to Setup on page 162.".  <br>
+    Formatting - pg161 - "Continue to..." should have the word "Setup" capitalized.      <br>
+    Formatting - pg162 - Replace the section starting with "Check your campaign log..." with "Check Campaign Log. If Ashleigh Clarke is **not** listed under "VIPs Slain", search _The Last King_ encounter set for Ashleigh Clarke (_Songs Die Unheard_) and set them aside, out of play. This set is indicated by the icon to the right."        <br>
+    Formatting - pg167 - The "Each" in "Each investigator..." doesn't need to be capitalized.  <br>
+<br>
+Scenario VIII - Dim Carcosa:<br>
+    Formatting - pg174 - The title, "Dim Carcosa", should be all capital letters in order to match the style for the rest of the book.<br>
+    Formatting - pg176 - The title, "Dim Carcosa", should be all capital letters in order to match the style for the rest of the book.<br>
+    Formatting - pg179 - All instances of That One Name That Starts With "H" , as well as "Beast of Aldebaran" don't need to be italicized. His title (the section in parentheses) can be italicized. <br>
+    Formatting - pg181 - The section starting with "If no resolution..." should instead read "_If no resolution was reached (each investigator was defeated): Check Campaign Log._"<br>
+<br>
+Standalone Mode:<br>
+    Numbering - pg195 - The section for Curtain Call should direct to pg14. Pg10 is the Prologue, which isn't really helpful for a non-campaign game?<br>
+    Typo - pg198 - The section starting "During setup..." probably doesn't need to be there. It will already be accounted for in the standard Setup rules, and the players will choose their difficulty at that point. <br>
+    Typo - pg198 - The section starting "Do not take..." should instead read "Do not take any additional weaknesses as instructed in this Setup."<br>
+</td></tr></tr>
 </table>
 
 <h1>04 The Forgotten Age</h1>
