@@ -3,8 +3,8 @@
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P2%20Challenge%20Scenarios%202022-202X.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/P2%20Challenge%20Scenarios.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P2A.jpg"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/P2B.jpg"><br>
 <br>
-**Laid to Rest** - Jim Culver Challenge Scenario. To download a printable version <a href"https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20P2%2001%20Laid%20to%20Rest.pdf"click this link and select download.</a><br>
-**Relics of the Past** - Monterey Jack Challenge Scenario. To download a printable version <a href"https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20P2%2002%20Relics%20of%20the%20Past.pdf"click this link and select download.</a><br><br>
+**Laid to Rest** - Jim Culver Challenge Scenario. To download a printable version <a href="https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20P2%2001%20Laid%20to%20Rest.pdf"click this link and select download.</a><br>
+**Relics of the Past** - Monterey Jack Challenge Scenario. To download a printable version <a href="https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20P2%2002%20Relics%20of%20the%20Past.pdf"click this link and select download.</a><br><br>
 
 <hr width="25%">
 The investigators must decide:<br>
