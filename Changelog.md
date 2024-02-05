@@ -341,6 +341,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2023 06 06</td><td>Numbering - pg 94 - Adjust the contents of the act deck as noted on page <b>96</b>.</td></tr>
 <tr><td>2023 08 05</td><td>Formatting - pg 11 - Campaign Reading is the wrong font size<br>
 Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
+<tr><td><b>2024 01 31</td><td><b>Typo - 28 - For the tarot reading outcome, The options should be (III-VI) and (VII-IX), rather than (III-XI) and (XII-IX).</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
@@ -352,6 +353,8 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td>2023 02 11</td><td>Formatting - pg10,11 - Swarm Rules Cut off</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 37,50,110 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
+<tr><td><b>2024 01 24</td><td>Typo - 58 - Proceed to Interlude III-B<br>
+Numbering - 134 - Proceed to Interlude I-B: The Black Cat on page 42 of The Web of Dreams Campaign Guide.</td></tr>
 </table>
 
 <h2>06B The Web of Dreams</h2>
@@ -365,6 +368,7 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 109 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td>2023 08 05</td><td>Text Error - pg 15 - Hadn't updated the text for The Web of Dreams Text in the choice at the end of the page.</td></tr>
+<tr><td><b>2024 01 24</td><td><b> Font Issue - 86 - Bless Icon instead of a Fast Action</td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
@@ -428,6 +432,14 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td><b>2023 06 25</td><td><b>Resolutions - pg 270 - Added resolutions if there are no surviving team members.<br></td></tr>
+<tr><td><b>2024 01 24<td><td><b>
+Font Issue - p09 - Missing a Frost Token
+Typo - p22 - Missing a " at the end of the first paragraph
+Typo - p30 - but but it's no match
+Typo - p50 - Eliyah looks AT the sky
+Missing instructions - p57/59 - Record damage and horror on Partners
+Typo - p314 - You are nowt ready to begin
+Extra Word - p318/320/322 - Use it to look _it_ for you (Remove it)
 </table>
 
 <h1>09 The Scarlet Keys</h1>
@@ -435,6 +447,14 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <table>
 <tr><td width=110><b>2023 05 31</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td width=110><i>2023 09 04</td><td><i>Official Errata - pg164/166,pg168/172,pg170/172 - Moved the bullet point that starts "Gather each decoy mini-card" on page 166/172 to before "Find each Coterie enemy" on page 164/168/170.</i><br></td></tr>
+<tr><td><i>2024 01 31</td><td><i>
+Formatting - p26 - Redacting behind text<br>
+Formatting - p24 - Ticket stub is clipping the paperclip<br>
+Rearanged Text - p175 - Removed "Below" text links as it was rearranged.<br>
+Formatting - p179 - Campaign Log Addition Italicized<br>
+Adjusted Stand-Alone Rules - p185 - Reworded Setup 3 and made it for every 7 xp spent you get one key.<br>
+Formatting - p207 - Campaign Log Addition Italicized<br>
+Incomplete Formatting - p209 - Completed the List that has half finished<br></td></tr>
 </table>
 <h2>The Scarlet Keys 2 Scenarios and Casefiles</h2>
 <table>
@@ -442,6 +462,9 @@ Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td width=110><b>2023 09 04</td><td><b>Offcial Errata - pg56 - Find this text and add the bolded part.<br></b>Find the double-sided La Chica Roja card, flip her to her enemy side,and resolve her concealed keyword<b>, distributing each of those concealed
 mini-cards as evenly as possible among each location with a target.</b><br></td></tr>
 <tr><td width=110><b>2023 09 04</td><td><b>Offcial Errata - pg237 - Add to the resolution... In your Campaign Log, record you haven’t seen the last of the Claret Knight.</b></td></tr>
+<tr><td><i>2024 01 31</td><td><i>
+Word Split - 199 - in- dicated<br>
+Rearranged text - 325 - Removed "Below" text links as it was rearranged.<br></td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
@@ -483,6 +506,7 @@ Typo - pg81 - "If no resolution was reached and at least one investigator resign
 <tr><td><b>2023 06 10</td><td><b>Missing Bullet - Pg18 - Forgot Cybervirus resolution from No resolution.<br></td></tr>
 <tr><td><b>2023 06 10</td><td><b>Numbering - Pg31,33 - Proceed to Interlude Page Numbers were backwards.<br></td></tr>
 <tr><td><b>2023 06 10</td><td><b>Numbering - Pg87 - Numbering was off by two. No R - 88, R1 - 88, R2 - 90<br></td></tr>
+<tr><td><b>2024 01 24</td><td><b>Missing Text - p94 - Then, add clues on that location up to it’s clue value.</td></tr>
 </table>
 
 <h1>C2 Alice in Wonderland</h1>
