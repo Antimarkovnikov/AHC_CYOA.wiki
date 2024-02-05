@@ -502,6 +502,8 @@ Lucid Nightmare - p221 (If Resolution 2...): Should instead point to page 224.<b
 Lucid Nightmare - p221 (If Resolution 5...): Should instead point to page 230.<br>
 Lucid Nightmare - p223 (We have to...): Should instead point to page 224.<br>
 Lucid Nightmare - p223 (We can't...): Should instead point to page 226.</b></td></tr>
+<tr><td>2024 01 24</td><td>Formatting - p58 missing indent<br>
+Formatting - p113 second option italicized</td></tr>
 </table>
 
 <h1>C3 Cyclopean Foundations</h1>
