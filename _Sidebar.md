@@ -1,4 +1,4 @@
-<b><a href="https://github.com/Antimarkovnikov/AHC/wiki">RETURN TO THE DARK ALLEY</a></b><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_Alley/wiki">RETURN TO THE DARK ALLEY</a></b><br>
 Home Page<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki">STORE FRONT</a></b><br>
 Return to the Front of the Store<p>
