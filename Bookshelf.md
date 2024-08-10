@@ -14,14 +14,16 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/08%20Edge%20of%20the%20Earth.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://raw.githubusercontent.com/Antimarkovnikov/AHC_CYOA/main/Website%20Assets/Spines/09%20Scarlet%20Keys%201.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://raw.githubusercontent.com/Antimarkovnikov/AHC_CYOA/main/Website%20Assets/Spines/09%20Scarlet%20Keys%202.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/10%20The%20Feast%20of%20Hemlock%20Vale.png"></a>&nbsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-2024.png"></a>&nbsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/10%20The%20Feast%20of%20Hemlock%20Vale.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-2024.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a><br><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2%20Alice%20in%20Wonderland.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C3-Cyclopean-Foundations"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C3%20Cyclopean%20Foundations%20Tilted.png"></a>&nbsp;
-</td><td>
+</td>
+<td valign="top">
 <P align="center"><b>Coming Soon</b></p><P align="right">
-<href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P2-Challenge-Scenarios-2022-to-202X"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P2%20Challenge%20Scenarios%202022-202X.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P2-Challenge-Scenarios-2022-to-202X"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P2%20Challenge%20Scenarios%202022-202X.png"></a>&nbsp;
 </td></tr></table>
 <br>
 <br>
