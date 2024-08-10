@@ -18,7 +18,7 @@ The investigators must decide:<br>
 <br>
 &emsp;If you are printing with Lulu PB, <!---<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/S2%20Stand-Alones%20Paperback.pdf">---!>click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S2%20Stand-Alones.pdf">Click this link and select Download.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S2%20Stand-Alones.pdf">Click this link and select Download.</a>
 <br>
 <li>To take a Dual Page printout from the owner,<br>
 &emsp;If you are printing Barkham Horror, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2007%20Barkham%20Horror.pdf">click this link and select Save as.</a><br>
@@ -29,4 +29,4 @@ The investigators must decide:<br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#s2-stand-alones-2020-202x">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a></ul>
