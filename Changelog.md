@@ -455,6 +455,9 @@ Formatting - p179 - Campaign Log Addition Italicized<br>
 Adjusted Stand-Alone Rules - p185 - Reworded Setup 3 and made it for every 7 xp spent you get one key.<br>
 Formatting - p207 - Campaign Log Addition Italicized<br>
 Incomplete Formatting - p209 - Completed the List that has half finished<br></td></tr>
+<tr><td>2024-08-10</td><td>Removed Duplicate Text - pg48<br>
+Added separators on pages with flipped text - File #14-C, and in a few other spaces<br>
+Removed Table of contents page for the other book</td></tr>
 </table>
 <h2>The Scarlet Keys 2 Scenarios and Casefiles</h2>
 <table>
@@ -465,6 +468,8 @@ mini-cards as evenly as possible among each location with a target.</b><br></td>
 <tr><td><i>2024 01 31</td><td><i>
 Word Split - 199 - in- dicated<br>
 Rearranged text - 325 - Removed "Below" text links as it was rearranged.<br></td></tr>
+<tr><td width=110>2024-08-10</td><td>Added separators on pages with flipped text - File #59-Z, Status Reports<br>
+Removed Table of contents page for the other book.</td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
@@ -478,7 +483,7 @@ Rearranged text - 325 - Removed "Below" text links as it was rearranged.<br></td
 
 <h1>S2 Stand-Alones 2020-202X</h1>
 <table>
-<tr><td width=110></td><td>Not Released<br></td></tr></table>
+<tr><td width=110>2024-08-10</td><td>Complete<br></td></tr></table>
 
 <h1>P1 Challenge Scenarios 2016-2021</h1>
 <table>
@@ -490,6 +495,8 @@ Omission - pg33 - The last line should read "The investigators successfully comp
 Typo - pg58 - "Agnes can collect memories..." references the Bless icon, rather than the correct one, which should be the Free Action icon.<br>
 Typo - pg68 - In the first text block, "Dark Cult" should be italicized.<br>
 Typo - pg81 - "If no resolution was reached and at least one investigator resigned," should instead read "If no resolution was reached because each investigator resigned,".</td></tr>
+<tr><td width=110>2024-08-10</td><td>Pictures in front of text - pg22,27,39<br>
+Updated font messed up the sybol tokens on almost all of the bag building directions
 </table>
 
 <h1>C1 Dark Matter</h1>
