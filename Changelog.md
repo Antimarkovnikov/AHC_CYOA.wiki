@@ -369,6 +369,7 @@ Numbering - 134 - Proceed to Interlude I-B: The Black Cat on page 42 of The Web 
 <tr><td>2023 06 07</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td>2023 08 05</td><td>Text Error - pg 15 - Hadn't updated the text for The Web of Dreams Text in the choice at the end of the page.</td></tr>
 <tr><td><b>2024 01 24</td><td><b> Font Issue - 86 - Bless Icon instead of a Fast Action</td></tr>
+<tr><td><i>2024 12 21</td><td><i> Numbering - pg167, 169, 171, 173, 175, 177, 179, 181, 183, 185, 187, 189, 191, 193, 195, 197 - Continue to page 198 instead of 194.</td></tr>
 </table>
 
 <h1>07 The Innsmouth Conspiracy</h1>
