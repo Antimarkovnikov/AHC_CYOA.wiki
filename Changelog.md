@@ -543,6 +543,11 @@ Formatting - p113 second option italicized</td></tr>
 <tr><td width=110>2023 09 03</td><td>Book Officially Released<br></td></tr>
 </table>
 
+<h1>C4 Circus Ex Mortis</h1>
+<table>
+<tr><td width=110>2025 01 26</td><td>Book Officially Released<br></td></tr>
+</table>
+
 <h1>Return to Bookmarks</h1>
 <table>
 <tr><td width=110><b>2021 02 08</td><td><b>Released Modified Return to Bookmarks</b><br></td></tr>
