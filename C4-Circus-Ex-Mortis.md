@@ -9,9 +9,9 @@ Circus Ex Mortis is a fan made campaign that can be printed or played on TTS.  <
 The investigators must decide:<br>
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C4%20Circus%20Ex%20Mortis%20Cover.pdf">Click this link and select Download</a><br>
-<!---&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C3%20Cyclopean%20Foundations%20Cover%20LULU.pdf">Click this link and select Download.</a>
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/C4%20Circus%20Ex%20Mortis%20Cover%20LULU.pdf">Click this link and select Download.</a>
 <br>
-&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/C3%20Cyclopean%20Foundations%20Paperback.pdf">click this link and select Download.</a>---!>
+<!---&emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/C3%20Cyclopean%20Foundations%20Paperback.pdf">click this link and select Download.</a>---!>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/C4%20Circus%20Ex%20Mortis.pdf">Click this link and select Download.</a></ul>
 <br>
