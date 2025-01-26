@@ -28,6 +28,7 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter">C1 Dark Matter</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland">C2 Alice in Wonderland</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C3-Cyclopean-Foundations">C3 Cyclopean Foundations</a>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C4-Circus-Ex-Mortis">C4 Circus Ex Mortis</a>
 
 ***
 
