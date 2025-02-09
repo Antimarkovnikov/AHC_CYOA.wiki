@@ -396,6 +396,7 @@ Numbering - 134 - Proceed to Interlude I-B: The Black Cat on page 42 of The Web 
 <tr><td>2023 06 10</td><td>Typo - pg189 - Purple: A deceased larva of a malformed fish.<br></td></tr>
 <tr><td><b>2023 06 10</td><td><b>Typo - pg96 - Forgot Bless and Curse symobols. <4 add 5 Bless, 5-7 add 2 Curse, >8 add 5 curse.<br></td></tr>
 <tr><td>2023 06 10</td><td>Typo - pg149 - New Church Green, Desolate Coastline.<br></td></tr>
+<tr><td><b>2025 02 09</td><td><b>Formatting - pg250 - The Otherwise option got cut off.  Otherwise, Go to page 252.<br></td></tr>
 </table>
 
 <h2>Play Order</h2>
@@ -419,6 +420,7 @@ Numbering - 134 - Proceed to Interlude I-B: The Black Cat on page 42 of The Web 
 <tr><td><b>2023 06 10</td><td><b>Typo - pg176 - Forgot Bless and Curse symobols. <4 add 5 Bless, 5-7 add 2 Curse, >8 add 5 curse.<br></td></tr>
 <tr><td>2023 06 10</td><td>Typo - pg85 - New Church Green, Desolate Coastline.<br></td></tr>
 <tr><td>2023 06 10</td><td>Typo - pg155 - Missing Bullet on which token to remove.<br></td></tr>
+<tr><td><b>2025 02 09</td><td><b>Formatting - pg244 - The Otherwise option got cut off.  Otherwise, Go to page 248.<br></td></tr>
 </table>
 
 <h1>08 Edge of the Earth</h1>
