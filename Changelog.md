@@ -342,6 +342,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 <tr><td>2023 08 05</td><td>Formatting - pg 11 - Campaign Reading is the wrong font size<br>
 Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td><b>2024 01 31</td><td><b>Typo - 28 - For the tarot reading outcome, The options should be (III-VI) and (VII-IX), rather than (III-XI) and (XII-IX).</td></tr>
+<tr><td><b>2025 08 12</td><td><b>Numbering - 39 - No Res in Act 1,2,3 shoudl be page 44.  And No rest in Act 4 shoudl be 46.</td></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
