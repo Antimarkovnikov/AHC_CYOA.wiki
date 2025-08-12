@@ -549,6 +549,31 @@ Formatting - p113 second option italicized</td></tr>
 <h1>C4 Circus Ex Mortis</h1>
 <table>
 <tr><td width=110>2025 01 26</td><td>Book Officially Released<br></td></tr>
+<tr><td width=110>2025 08 12</td><td><b>Rearrangement 27 - Connections reconfigured to show connectins between the side locations and the moonlight forest locations<br></b>
+Typo 31 - Go to the INTERLUDE - not scenario<br>
+Numbering 65 - Go to setup on wrong page<br></td></tr>
+<tr><td width=110>2025 08 12</td><td>Typo Pg. 8: “some card effects may reference whet her or not” - remove space in “whether”<br>
+Typo Pg. 15: “Each investigator being play” - replace “being” with “begins”<br> 
+Typo Pg. 17: See above entry for Pg. 15 - replace “being” with “begins”<br> 
+Typo Pg. 25: Under “The Investigator’s must decide (choose one):” - add missing “to” to “We’ll stick the shadows as much as possible” option.<br> 
+Typo Pg. 29,30: Change comma before list to semicolon for clarity - “…towering oak at the far side; ancient, twisted, and all but barren.”<br> 
+Typo Pg. 29,31: “baited breath” to “bated breath”<br> 
+Wording Pg. 34,36: Idiom replacement for the more common - “out for your blood”? This is still correct as well, just wanted to point it out to ensure your intended mood was expressed.<br> 
+Typo Pg. 44: Change “Put remaining copies” to “Put the remaining copies” on Ringmaster’s Trailer entry for consistency with the entries below on Towering Dark Young and Kidnapped Citizen.<br> 
+Mispelling Pg. 44: replace “The abreviation DY denotes…” to “The abbreviation DY denotes…”<br> 
+Typo Pg. 53: Replace “wouldn’t stop killing a three” with “wouldn’t stop killing at three”<br> 
+Typo Pg. 54: Replace “Sort each of the location” with “Sort each of the locations”<br> 
+Typo Pg. 54: Replace “Each investigator beings play...” with “Each investigator begins play...”<br> 
+Typo Pg. 54: Replace “Changes card into plya” with “Changes card into play”<br> 
+Typo Pg. 58: Add comma after “young” for consistency with Pg. 60<br> 
+Typo Pg. 59: Replace “Removed the Curse of” to “Remove the Curse of”<br> 
+Typo Pg. 60: Replace “Control the curses” with “Control the curse”<br> 
+Typo Pg. 64: Replace period after “it” with comma in “…caboose if you need it.” Ralph states, though…”<br> 
+Typo Pg. 68: For clarity, remove (s) from add chaos token(s)<br> 
+Formatting Pg. 69: Skeletons in the Closet, Fool’s Errand, and Humane Treatment are not italicized and should be.<br> 
+Typo Pg. 69: Add comma - “…read an interlude, go to the page number listed below:”<br> 
+Typo Pg. 112: Add “and” after “each Restricted location,” and before “Goatspawn Corruptor”<br> 
+Typo Pg. 116: Remove extra space after “In” and before “…your Campaign Log”</td></tr>
 </table>
 
 <h1>Return to Bookmarks</h1>
