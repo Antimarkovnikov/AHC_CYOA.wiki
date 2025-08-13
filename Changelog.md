@@ -313,6 +313,7 @@ Standalone Mode:<br>
 <tr><td><b>2022 09 04</td><td><b>FAQ Update 2.0 - pg 221 - Expert: -7</td></tr></tr>
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 49 - Added links to get to the resolutions if you don't reach the scenario interlude.</td>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr></tr>
+<tr><td>2025 08 13</td><td>Formatting - p110 - Moved floating quotation mark<br></td></tr></tr>
 </table>
 
 <h2>Return to Version</h2>
@@ -343,6 +344,7 @@ Typo - pg205 - familiar instead of familair</td></tr></tr>
 Formatting - pg 28 - XIII - Shouldn't be on two lines</td></tr>
 <tr><td><b>2024 01 31</td><td><b>Typo - 28 - For the tarot reading outcome, The options should be (III-VI) and (VII-IX), rather than (III-XI) and (XII-IX).</td></tr>
 <tr><td><b>2025 08 12</td><td><b>Numbering - 39 - No Res in Act 1,2,3 shoudl be page 44.  And No rest in Act 4 shoudl be 46.</td></tr>
+<tr><td>2025 08 13</td><td>Formatting - p116 - Moved floating quotation mark<br></td></tr></tr>
 </table>
 
 <h1>06 The Dream-Eaters</h1>
@@ -443,7 +445,9 @@ Typo - p30 - but but it's no match
 Typo - p50 - Eliyah looks AT the sky
 Missing instructions - p57/59 - Record damage and horror on Partners
 Typo - p314 - You are nowt ready to begin
-Extra Word - p318/320/322 - Use it to look _it_ for you (Remove it)
+Extra Word - p318/320/322 - Use it to look _it_ for you (Remove it)</td></tr>
+<tr><td><b>2025 08 13<td><td>Formatting - p145 - Cut off killed in the plane CRASH:<br>
+Typo - p195 - You will not another CHANGE</td></tr>
 </table>
 
 <h1>09 The Scarlet Keys</h1>
@@ -462,6 +466,8 @@ Incomplete Formatting - p209 - Completed the List that has half finished<br></td
 <tr><td>2024-08-10</td><td>Removed Duplicate Text - pg48<br>
 Added separators on pages with flipped text - File #14-C, and in a few other spaces<br>
 Removed Table of contents page for the other book</td></tr>
+<tr><td width=110>2025 08 13</td><td>Rewording page 9 - "Continue to read the story"</td></tr>
+</b><br></td></tr>
 </table>
 <h2>The Scarlet Keys 2 Scenarios and Casefiles</h2>
 <table>
@@ -474,6 +480,10 @@ Word Split - 199 - in- dicated<br>
 Rearranged text - 325 - Removed "Below" text links as it was rearranged.<br></td></tr>
 <tr><td width=110>2024-08-10</td><td>Added separators on pages with flipped text - File #59-Z, Status Reports<br>
 Removed Table of contents page for the other book.</td></tr>
+<tr><td width=110>2025 08 13</td><td>Reword pg7 - "Continue to read the story" , "Use the setup book to setup"<br>
+<b>15 - Wrong page rederect.  Should go to page 30<br>
+30 - From page 15</b><br>
+135 - Ropedoff is two words</td></tr>
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
