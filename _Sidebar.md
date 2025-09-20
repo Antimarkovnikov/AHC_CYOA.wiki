@@ -20,7 +20,7 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/07-The-Innsmouth-Conspiracy">07 The Innsmouth Conspiracy</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/08-Edge-of-the-Earth">08 Edge of the Earth</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys">09 The Scarlet Keys</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale">10 The Feast of Hemlock Vale</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale">10 The Feast of Hemlock Vale</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City">11 The Drowned City</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024">S2 Stand-Alones 2021-2024</a><br>
