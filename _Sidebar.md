@@ -7,9 +7,11 @@ Directions for Printing<p>
 
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">CHANGELOG</a></b><br>
 List of Found Errors and Changes<p>
-***
+
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
 The Collection of Books<p>
+***
+## Chapter One<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot">01 Night of the Zealot</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy">02 The Dunwich Legacy</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Path-to-Carcosa">03 The Path to Carcosa</a><br>
@@ -22,6 +24,8 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys">09 The Scarlet Keys</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale">10 The Feast of Hemlock Vale</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City">11 The Drowned City</a><p>
+## Chapter Two<br>
+## Stand-Alones & Fan Campaigns<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024">S2 Stand-Alones 2021-2024</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><br>
