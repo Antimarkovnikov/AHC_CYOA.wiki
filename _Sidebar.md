@@ -24,6 +24,8 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys">09 The Scarlet Keys</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale">10 The Feast of Hemlock Vale</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City">11 The Drowned City</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
+Bookmarks to Add Return To Functionality to Older Books
 ## Chapter Two<br>
 ## Stand-Alones & Fan Campaigns<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
@@ -34,8 +36,3 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland">C2 Alice in Wonderland</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C3-Cyclopean-Foundations">C3 Cyclopean Foundations</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C4-Circus-Ex-Mortis">C4 Circus Ex Mortis</a>
-
-***
-
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
-Bookmarks to Add Return To Functionality to Older Books
