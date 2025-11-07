@@ -1,8 +1,8 @@
 ...From page 39 (Bookshelf).<p>
 &emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left>
 Click on a title to pull out and inspect the book.<br>
-<table border=5><tr border=5><td border=5>
-<P align="center"><b>Available Books</b></p><P>
+<table border=1><tr border=1><td border=1 colspan=2>
+<P align="center"><b>Chapter One</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/01%20Night%20of%20the%20Zealot.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/02%20Dunwich.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Path-to-Carcosa"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/03%20Carcosa.png"></a>&nbsp;
@@ -15,16 +15,23 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://raw.githubusercontent.com/Antimarkovnikov/AHC_CYOA/main/Website%20Assets/Spines/09%20Scarlet%20Keys%201.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://raw.githubusercontent.com/Antimarkovnikov/AHC_CYOA/main/Website%20Assets/Spines/09%20Scarlet%20Keys%202.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/10%20The%20Feast%20of%20Hemlock%20Vale.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/11%20The%20Drowned%20City.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/11%20The%20Drowned%20City.png"></a>
+</td></tr>
+<tr><td>
+<P align="center"><b>Chapter Two</b></p><P>
+</td><td><P align="center"><b>Coming Soon</b></p><P></td></tr>
+<tr><td>
+<P align="center"><b>Stand-Alones & Fan Campaigns</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-2024.png"></a>&nbsp;
-<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a><br><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a>&nbsp;
+<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2%20Alice%20in%20Wonderland.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C3-Cyclopean-Foundations"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C3%20Cyclopean%20Foundations%20Tilted.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C4-Circus-Ex-Mortis"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C4%20Circus%20Ex%20Mortis.png"></a>&nbsp;
 </td>
 <td valign="top">
-<P align="center"><b>Coming Soon</b></p><P align="right">
+<P align="center"><b>Coming Soon</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P2-Challenge-Scenarios-2022-to-202X"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P2%20Challenge%20Scenarios%202022-202X.png"></a>&nbsp;
 </td></tr></table>
 <br>
