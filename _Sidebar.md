@@ -10,7 +10,6 @@ List of Found Errors and Changes<p>
 
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
 The Collection of Books<p>
-***
 ## Chapter One<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot">01 Night of the Zealot</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy">02 The Dunwich Legacy</a><br>
