@@ -2,8 +2,8 @@
 <!---&emsp;&emsp;&emsp;Yet another collection of stand-alone adventures for investigators to embark upon. Either as a one time experience or as a side story during your main campaign. (205 pages long.)<p>---!>
 
 &emsp;&emsp;&emsp;As you motion to grab the second volume of the Stand-Alones book off the shelf, the owner mutters loudly, not looking up from his book, "It's not quite finished." "What do you mean it's not quite finished?," you ask. "I can see it here on the shelf. There are clearly pages in it. What about it remains undone?" The owner lets out a loud "Harumph". "If you must know parts of it are completed and if you REALLY want it I can print them out for you on the office printer here.  But full book form is still taking shape."  You look back at the book confused, only to see it suddenly grow about about 20-30 extra pages. "Ah, that would be the new scenario becoming available," the owner offhandedly states.  You decided you'd best leave this book alone for now.<p>
-<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S3%2025-20XX.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/S3%2020-20XX.png">&emsp;
-<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S3.jpg"><br>
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S3%202025-20XX.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/S3%202025-20XX.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S3.png"><br>
 <br>
 <b>Film Fatale</b> - A haunted film studio brings one of three silent films to life!<br>
 <hr width="25%">
