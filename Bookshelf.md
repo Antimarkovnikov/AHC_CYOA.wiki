@@ -1,10 +1,13 @@
 ...From page 39 (Bookshelf).<p>
 <i>&emsp;&emsp;&emsp;You look closely as the dusty tomes on the shelf...<p alight=left></i>
 Click on a title to pull out and inspect the book.<br>
-<table border=1><tr border=1><td border=1 Colspan=2>
+<table border=1><tr border=1><td border=1>
 <P align="center"><b>Chapter Two</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Brethren-of-Ash"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/01%20Brethren%20of%20Ash.png"></a>&nbsp;
-</td><td><P align="center"><b>Coming Soon</b></p><P>
+</td><td style="vertical-align: top;">
+<P align="center"><b>Ch. 2 Standalones</b></p><P>
+</td><td>
+<P align="center"><b>Coming Soon</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/02%20Children%20of%20Blood.png"></a>&nbsp;
 </td></tr>
 <tr><td colspan=3>
@@ -24,7 +27,7 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/11%20The%20Drowned%20City.png"></a>
 </td></tr>
 <tr><td>
-<P align="center"><b>Chapter 1 Stand-Alones</b></p><P>
+<P align="center"><b>Ch. 1 Stand-Alones</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-2024.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a>&nbsp;
