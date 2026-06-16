@@ -1,7 +1,7 @@
 ...from page 39. (How to Buy the Books)
 
-&emsp;&emsp;&emsp;The owner looks at you quizzically when you ask him, "how do I buy one of these books?"<p>
-&emsp;&emsp;&emsp;"Buy?", he asks. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.
+<i>&emsp;&emsp;&emsp;The owner looks at you quizzically when you ask him, "how do I buy one of these books?"<p></i>
+<i>&emsp;&emsp;&emsp;"Buy?", he asks. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.</i>
 
 <center><H2>How to Print</h2>
 This is a short guide of how to make the CYOA guides and what they are...<br>
