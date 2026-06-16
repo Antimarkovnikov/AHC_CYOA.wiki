@@ -1,5 +1,5 @@
 ...from page 8. <p>
-&emsp;&emsp;&emsp;You enter The Little Bookshop.  You've seen a store with a similar name before in Innsmouth, perhaps they opened a branch in Arkham you think idly to yourself while browsing the shelves. The bookcase lined walls are filled with books from all over the world. But, your eyes are drawn to a stack of books that looks oddly familiar.  Flipping through the pages the books seems to be the same a series that you keep at your own home just laid out differently.<p>
+&emsp;&emsp;&emsp;<i>You enter The Little Bookshop.  You've seen a store with a similar name before in Innsmouth, perhaps they opened a branch in Arkham you think idly to yourself while browsing the shelves. The bookcase lined walls are filled with books from all over the world. But, your eyes are drawn to a stack of books that looks oddly familiar.  Flipping through the pages the books seems to be the same a series that you keep at your own home just laid out differently.</i><p>
 <img src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Little.png">
 
 # CYOA Campaign Guides
