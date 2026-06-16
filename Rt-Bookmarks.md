@@ -1,5 +1,5 @@
 ...Return to Bookmarks.<p>
-&emsp;&emsp;&emsp;You peruse the trinkets that are available at the front desk.  The owner keeps a wary eye on you but doesn't interfere as you pick up and examine the bookmarks more closely.  They seem to contain most of what came in the Return to Expansions but in a handy format you can use to keep track of what page you're on. Neat.<p>
+<i>&emsp;&emsp;&emsp;You peruse the trinkets that are available at the front desk.  The owner keeps a wary eye on you but doesn't interfere as you pick up and examine the bookmarks more closely.  They seem to contain most of what came in the Return to Expansions but in a handy format you can use to keep track of what page you're on. Neat.<p></i>
 &emsp;&emsp;&emsp;These files are to be printed front and back flipped along the short edge.<br>
 <h1>01 Night of the Zealot</h1>
 Useful if you have the regular version of the Night of the Zealot CYOA book<br>
