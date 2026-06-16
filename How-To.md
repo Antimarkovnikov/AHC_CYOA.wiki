@@ -4,7 +4,7 @@
 <i>&emsp;&emsp;&emsp;"Buy?", he asks. "One does not buy these books. Not from me at least.  You can however print them yourself."  He hands you a document and scuttles away back behind his desk.</i>
 
 <center><H2>How to Print</h2>
-This is a short guide of how to make the CYOA guides and what they are...<br>
+This is a short guide of how to make the CYOA guides and what they are. Generally I prefer Barnes and Noble Press for printing.  However, they don't ship internationally.  Lulu, on the other hand, ships internationally and has a larger variety of printing types.<br>
 <img width=50% src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Books_small.png"><br>
 <b>Hardcover B&N</b> (Left),  <b>Hardcover Lulu</b> (Middle),  <b>Paperback Lulu</b> (Right)
 <H2>Hardcover Printing</H2>
@@ -12,7 +12,7 @@ This type of printing is designed to mimic the official novellas and are the sam
 
 Print at <a href="https://press.barnesandnoble.com/">Barnes & Noble Press</a> uploading the PDFs as a personal book<br>
 <b>Cover Format:</b> Hardcover w/ Printed Case<br>
-<b>Print Color:</b> Full Premium Color<br>
+<b>Print Color:</b> Standard Color (Premium doesn’t add enough to to be worth the cost)<br>
 <b>Page Size:</b> 5.5" x 8.5"<br>
 <b>Paper Color:</b> White (70 lb)<br>
 <b>Cover Finish:</b> Gloss<br>
@@ -40,7 +40,8 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <b>Binding Type:</b> Coil Binding<br>
 <b>Cover Finish:</b> Glossy<p>
 
-<H2>Cost in USD without shipping or tax</H2>
+<!---<H2>Cost in USD without shipping or tax</H2>
+These prices were take a few years back and have been known to change.
 <table><tr><td>Book</td><td>B&N Press HC</td><td>Lulu HC</td><td>Lulu PB</td></tr>
 <tr><td>01 Night of the Zealot</td><td>$9.37</td><td>$11.94</td><td>$7.98</td></tr>
 <tr><td>02 The Dunwich Legacy</td><td>$16.61</td><td>$14.46</td><td>CB Lulu</td></tr>
@@ -57,7 +58,7 @@ Print at <a href="https://www.lulu.com/create/print-books">Lulu</a> uploading th
 <tr><td>P1 Challenge Scenarios 2016-2021</td><td>$12.79</td><td>$12.47</td><td>CB Lulu</td></tr>
 <tr><td>C1 Dark Matter</td><td>$15.90</td><td>$14.74</td><td>CB Lulu</td></tr>
 <tr><td>C2 Alice in Wonderland</td><td>$25.44</td><td>$19.53</td><td>CB Lulu</td></tr></Table></center>
-*Return to the Circle Undone will be slightly more expensive due to its added length.<p>
+*Return to the Circle Undone will be slightly more expensive due to its added length.<p>---!>
 <hr width="25%">
 <ul><li>You finish reading the brochure and convince yourself you now know enough to browse the shelves of the library to see what they have available,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
