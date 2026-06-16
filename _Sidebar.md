@@ -29,10 +29,8 @@ The Collection of Books<p>
 <b>Stand-Alone and Challenge Scenarios<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024">S2 Stand-Alones 2021-2024</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S3-Stand-Alones-2025-to-20XX">S3 Stand-Alones 2025-20XX</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P2-Challenge-Scenarios-2022-to-202X">P2 Challenge Scenarios 2022-202X</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-2025">SP Stand-Alone and Challenge Scenarios 2023-2025</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-2025">SP Stand-Alone & Challenge Scenarios 2023-2025</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
 Bookmarks to Add Return To Functionality to Older Books
 ## Fan Campaigns<br>
