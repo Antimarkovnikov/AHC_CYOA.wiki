@@ -25,7 +25,7 @@ The investigators must decide:<br>
 <li>If the investigators are printing the original version,
 <ul><li>To download the cover for the book,<br>
 &emsp;If you are printing with B&N HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone%20Cover.pdf">click this link and select Download.</a><br>
-&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20LULU.pdf">click this link and select Download.</a><br
+&emsp;If you are printing with Lulu HC, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Lulu%20Covers/05%20The%20Circle%20Undone%20Cover%20LULU.pdf">click this link and select Download.</a><br>
 &emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/05%20The%20Circle%20Undone%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone.pdf">Click this link and select Download.</a><br>
