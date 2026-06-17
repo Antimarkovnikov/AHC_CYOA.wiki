@@ -32,7 +32,7 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025">SP Stand-Alone & Challenge Scenarios 2023-25</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
-Bookmarks to Add Return To Functionality to Older Books
+Add Return To options to older books
 ## Fan Campaigns<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter">C1 Dark Matter</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland">C2 Alice in Wonderland</a><br>
