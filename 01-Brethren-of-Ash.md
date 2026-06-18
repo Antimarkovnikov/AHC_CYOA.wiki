@@ -11,7 +11,7 @@ The investigators must decide:<br>
 <br>
 &emsp;If you are printing with Lulu PB, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Paperback%20Covers/01%20Brethren%20of%20Ash%20Cover%20Paperback.pdf">click this link and select Download.</a>
 <li>To download the interior of the book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Brethren%20of%20Ash%20.pdf">Click this link and select Download.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Brethren%20of%20Ash.pdf">Click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#01-brethren-of-ash">Go to the Changelog on page 44.</a>
