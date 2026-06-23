@@ -12,7 +12,7 @@
 <h1>Chapter 2</h1>
 <h1>01 Brethren of Ash</h1>
 <table>
-<tr><td width=110><b>2026 06 15</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110><b>2026 06 23</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
 
 <h1>Chapter 1</h1>
