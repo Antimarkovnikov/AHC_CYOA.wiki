@@ -486,6 +486,15 @@ Removed Table of contents page for the other book.</td></tr>
 135 - Ropedoff is two words</td></tr>
 </table>
 
+<h1>11 The Drowned City</h1>
+<table>
+<tr><td width=110><b>2025 09 23</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td><i>2026 06 23</i></td><td><i>Formatting - pg 141, 151 - Italicized what was to be recorded in the campaign log.</i></td></tr>
+<tr><td><i>2026 06 23</i></td><td><i>Wording - pg 123, 246 - Changed the first decision from Remember to Record since the check at the end of the scenario asks you to check your campaign log.</i></td></tr>
+<tr><td><b>2026 06 23</b></td><td><b>Accidental Insertion - pg 166 - Remove the extra Build the act deck section from this page.</b></td></tr>
+
+</table>
+
 <h1>S1 Stand-Alones 2016-2020</h1>
 <table>
 <tr><td width=110><b>2021 02 03</td><td><b>Book Officially Released</b><br></td></tr>
