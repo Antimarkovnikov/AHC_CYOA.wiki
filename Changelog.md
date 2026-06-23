@@ -486,13 +486,17 @@ Removed Table of contents page for the other book.</td></tr>
 135 - Ropedoff is two words</td></tr>
 </table>
 
+<h1>10 The Feast of Hemlock Vale</h1>
+<table>
+<tr><td width=110><b>2024 08 28</td><td><b>Book Officially Released</b><br></td></tr>
+</table>
+
 <h1>11 The Drowned City</h1>
 <table>
 <tr><td width=110><b>2025 09 23</td><td><b>Book Officially Released</b><br></td></tr>
 <tr><td><i>2026 06 23</i></td><td><i>Formatting - pg 141, 151 - Italicized what was to be recorded in the campaign log.</i></td></tr>
 <tr><td><i>2026 06 23</i></td><td><i>Wording - pg 123, 246 - Changed the first decision from Remember to Record since the check at the end of the scenario asks you to check your campaign log.</i></td></tr>
 <tr><td><b>2026 06 23</b></td><td><b>Accidental Insertion - pg 166 - Remove the extra Build the act deck section from this page.</b></td></tr>
-
 </table>
 
 <h1>S1 Stand-Alones 2016-2020</h1>
@@ -504,9 +508,9 @@ Removed Table of contents page for the other book.</td></tr>
 <tr><td>2023 06 10</td><td>Updated the font to Arno Pro.<br></td></tr>
 </table>
 
-<h1>S2 Stand-Alones 2020-202X</h1>
+<h1>S2 Stand-Alones 2020-2024</h1>
 <table>
-<tr><td width=110>2024-08-10</td><td>Complete<br></td></tr></table>
+<tr><td width=110>2024 08 28</td><td>Complete<br></td></tr></table>
 
 <h1>P1 Challenge Scenarios 2016-2021</h1>
 <table>
@@ -520,6 +524,11 @@ Typo - pg68 - In the first text block, "Dark Cult" should be italicized.<br>
 Typo - pg81 - "If no resolution was reached and at least one investigator resigned," should instead read "If no resolution was reached because each investigator resigned,".</td></tr>
 <tr><td width=110>2024-08-10</td><td>Pictures in front of text - pg22,27,39<br>
 Updated font messed up the sybol tokens on almost all of the bag building directions
+</table>
+
+<h1>SP Stand-Alones and Challenge Scenarios 2023-2025</h1>
+<table>
+<tr><td width=110><b>2026 03 03</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
 
 <h1>C1 Dark Matter</h1>
