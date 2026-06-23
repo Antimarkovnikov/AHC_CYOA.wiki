@@ -438,7 +438,7 @@ Numbering - 134 - Proceed to Interlude I-B: The Black Cat on page 42 of The Web 
 <tr><td><i>2023 02 11</td><td><i>Scenario Interlude - pg 169,223,227,231,269 - Added links to get to the resolutions if you don't reach the scenario interlude.</td></tr>
 <tr><td>2023 06 06</td><td>Updated the font to Arno Pro.<br></td></tr>
 <tr><td><b>2023 06 25</td><td><b>Resolutions - pg 270 - Added resolutions if there are no surviving team members.<br></td></tr>
-<tr><td><b>2024 01 24<td><td><b>
+<tr><td><b>2024 01 24</td><td><b>
 Font Issue - p09 - Missing a Frost Token
 Typo - p22 - Missing a " at the end of the first paragraph
 Typo - p30 - but but it's no match
@@ -446,7 +446,7 @@ Typo - p50 - Eliyah looks AT the sky
 Missing instructions - p57/59 - Record damage and horror on Partners
 Typo - p314 - You are nowt ready to begin
 Extra Word - p318/320/322 - Use it to look _it_ for you (Remove it)</td></tr>
-<tr><td><b>2025 08 13<td><td>Formatting - p145 - Cut off killed in the plane CRASH:<br>
+<tr><td><b>2025 08 13</td><td>Formatting - p145 - Cut off killed in the plane CRASH:<br>
 Typo - p195 - You will not another CHANGE</td></tr>
 </table>
 
