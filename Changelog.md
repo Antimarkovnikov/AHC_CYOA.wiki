@@ -9,6 +9,14 @@
 <tr><td>Low Priority</td><td>Formatting and spelling errors with no real impact on the game.</td></tr>
 <tr><td>To Be Fixed</td><td>Error found.  Still need to fix it. Regular text with no date.</td></tr></table>
 
+<h1>Chapter 2</h1>
+<h1>01 Brethren of Ash</h1>
+<table>
+<tr><td width=110><b>2026 06 15</td><td><b>Book Officially Released</b><br></td></tr>
+</table>
+
+<h1>Chapter 1</h1>
+
 <h1>01 Night of the Zealot</h1>
 <table>
 <tr><td width=110>2020 08 01</td><td>Started Changelog</td></tr>
