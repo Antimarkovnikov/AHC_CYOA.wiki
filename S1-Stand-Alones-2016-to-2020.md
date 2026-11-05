@@ -21,6 +21,6 @@ The investigators must decide:<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S1%20Stand-Alones.pdf">Click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#s1-stand-alones-2016-2020">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#s1-stand-alones-2016-2020">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
