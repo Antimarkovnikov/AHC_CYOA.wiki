@@ -27,6 +27,6 @@ The investigators must decide:<br>
 &emsp;If you are printing Fortune and Folly, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2010%20Fortune%20and%20Folly.pdf">click this link and select Save as.</a><br>
 &emsp;If you are printing The Midwinter Gala, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2011%20Midwinter%20Gala.pdf">click this link and select Save as.</a><br>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#s2-stand-alones-2020-202x">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#s2-stand-alones-2020-2024">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a></ul>
