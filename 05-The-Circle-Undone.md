@@ -30,9 +30,9 @@ The investigators must decide:<br>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/05%20The%20Circle%20Undone.pdf">Click this link and select Download.</a><br>
 <li>To download the Return To bookmark for the original version,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#05-the-circle-undone">Go to page 46.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#05-the-circle-undone">Go to page 50.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#05-the-circle-undone">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#05-the-circle-undone">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
