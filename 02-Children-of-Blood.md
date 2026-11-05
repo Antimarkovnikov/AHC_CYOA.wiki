@@ -14,6 +14,6 @@
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/01%20Brethren%20of%20Ash%20.pdf">Click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#01-brethren-of-ash">Go to the Changelog on page 44.</a>---!>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2#02-children-of-blood">Go to the Changelog on page 46.</a>---!>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
