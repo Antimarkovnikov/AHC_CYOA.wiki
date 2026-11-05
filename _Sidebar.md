@@ -33,7 +33,7 @@ List of Found Errors and Changes<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025">SP Stand-Alone & Challenge Scenarios 2023-25</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
 Add Return To options to older books<p>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">CHANGELOG - CHAPTER 1</a></b><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1">CHANGELOG - CHAPTER 1</a></b><br>
 List of Found Errors and Changes<p>
 
 ## Fan Content<br>
