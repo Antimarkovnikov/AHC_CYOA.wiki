@@ -1,4 +1,4 @@
-...a list of errrors and improvements.<p>
+...a list of errors and improvements.<p>
 &emsp;&emsp;&emsp;This changelog is to track all the errors and updates I find or make in my CYOA guides.  If you printed your book before the date listed for the change you should make sure that you have the corrected the error(s) that have been discovered.  Since I’m creating this changelog well after I started making changes, anything I changed before I started the changelog is simply listed under start.
 
 <h2>Legend</h2>
