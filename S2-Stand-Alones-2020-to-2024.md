@@ -20,12 +20,6 @@ The investigators must decide:<br>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/S2%20Stand-Alones.pdf">Click this link and select Download.</a>
 <br>
-<li>To take a Dual Page printout from the owner,<br>
-&emsp;If you are printing Barkham Horror, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2007%20Barkham%20Horror.pdf">click this link and select Save as.</a><br>
-&emsp;If you are printing War of the Outer Gods, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2008%20War%20of%20the%20Outer%20Gods.pdf">click this link and select Save as.</a><br>
-&emsp;If you are printing Machinations Through Time, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2009%20Machinations%20Through%20Time.pdf">click this link and select Save as.</a><br>
-&emsp;If you are printing Fortune and Folly, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2010%20Fortune%20and%20Folly.pdf">click this link and select Save as.</a><br>
-&emsp;If you are printing The Midwinter Gala, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Dual%20Page%20Standalones/Dual%20Pages%20S2%2011%20Midwinter%20Gala.pdf">click this link and select Save as.</a><br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#s2-stand-alones-2020-2024">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
