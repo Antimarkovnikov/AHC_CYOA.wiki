@@ -15,9 +15,9 @@ The investigators must decide:<br>
 <li>Browse the shelves of the library to see what they have available,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1">Go to the Changelog for Chapter One on page 44.</a>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">Go to the Changelog for Chapter Two on page 46.</a>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Fan---Content">Go to the Changelog for Fan Content on page 48.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1">Go to the Changelog for Chapter One on page 44.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">Go to the Changelog for Chapter Two on page 46.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Fan-Content">Go to the Changelog for Fan Content on page 48.</a>
 <li>Ignore the books and see if there are any little trinkets at the front desk you could buy,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 50.</a>
 <li>You look at yourself and feel ridiculous. You just just want to get to the files without all this extra "Fun" clutter,<br>
