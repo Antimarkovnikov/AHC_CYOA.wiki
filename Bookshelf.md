@@ -11,7 +11,7 @@ Click on a title to pull out and inspect the book.<br>
 <P align="center"><b>Coming Soon</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/02%20Children%20of%20Blood.png"></a>&nbsp;
 </td></tr>
-<tr><td colspan=3>
+<tr><td colspan=2>
 <P align="center"><b>Chapter One</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/01%20Night%20of%20the%20Zealot.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/02%20Dunwich.png"></a>&nbsp;
@@ -26,14 +26,14 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/09-The-Scarlet-Keys"><img height=800 src="https://raw.githubusercontent.com/Antimarkovnikov/AHC_CYOA/main/Website%20Assets/Spines/09%20Scarlet%20Keys%202.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/10-The-Feast-of-Hemlock-Vale"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/10%20The%20Feast%20of%20Hemlock%20Vale.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/11-The-Drowned-City"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/11%20The%20Drowned%20City.png"></a>
-</td></tr>
-<tr><td>
+</td><td>
 <P align="center"><b>Ch. 1 Stand-Alones</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S1%202016-2020.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/S2%202020-2024.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/P1%20Challenge%20Scenarios%202016-2021.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/raw/main/Website%20Assets/Spines/SP%202023-2025.png"></a>&nbsp;
-</td><td>
+</td></tr>
+<tr><td colspan="2">
 <P align="center"><b>Fan Campaigns</b></p><P>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C1%20Dark%20Matter.png"></a>&nbsp;
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2%20Alice%20in%20Wonderland.png"></a>&nbsp;
@@ -52,7 +52,9 @@ The investigators must decide:<br>
 <li>Inquire with the owner as to if the books are for sale,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">Go to How to Print on page 40.</a>
 <li>Wait a minute these books seem slightly different than the ones you already have,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1">Go to the Changelog for Chapter One on page 44.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">Go to the Changelog for Chapter Two on page 46.</a><br>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Fan-Content">Go to the Changelog for Fan Content on page 48.</a>
 <li>Ignore the books and see if there are any little trinkets at the front desk you could buy,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">Go to the Return To Bookmarks on page 46.</a>
 <li>You look at yourself and feel ridiculous. You just just want to get to the files without all this extra "Fun" clutter,<br>
