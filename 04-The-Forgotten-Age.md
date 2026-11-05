@@ -32,7 +32,7 @@ The investigators must decide:<br>
 <li>To download the interior of the book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/04%20The%20Forgotten%20Age.pdf">Click this link and select Download.</a><br>
 <li>To download the Return To bookmark for the original version,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#04-the-forgotten-age">Go to page 46.</a></ul>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Rt-Bookmarks#04-the-forgotten-age">Go to page 50.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#04-the-forgotten-age">Go to the Changelog on page 44.</a>
