@@ -22,6 +22,6 @@ The investigators must decide:<br>
 &emsp;If you are printing the Play Order, <a href="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/07%20The%20Innsmouth%20Conspiracy%20-%20Play%20Order.pdf">right click this link and select Download.</a></ul>
 <br>
 <li>To see what has changed since last you looked at this book,<br>
-&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog#07-the-innsmouth-conspiracy">Go to the Changelog on page 44.</a>
+&emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1#07-the-innsmouth-conspiracy">Go to the Changelog on page 44.</a>
 <li>To place the book back on the shelf and look for another one,<br>
 &emsp;<a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">Go to the Bookshelf on page 42.</a>
