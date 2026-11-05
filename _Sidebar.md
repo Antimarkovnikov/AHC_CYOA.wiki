@@ -5,14 +5,14 @@ Return to the Front of the Store<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/How-To">HOW TO PRINT</a></b><br>
 Directions for Printing<p>
 
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">CHANGELOG</a></b><br>
-List of Found Errors and Changes<p>
-
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Bookshelf">BOOKSHELF</a></b><br>
 The Collection of Books<p>
 ## Chapter Two<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Brethren-of-Ash">01 Brethren of Ash</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood">02 Children of Blood</a><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood">02 Children of Blood</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">CHANGELOG - CHAPTER 2</a></b><br>
+List of Found Errors and Changes<p>
+
 ## Chapter One<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Night-of-the-Zealot">01 Night of the Zealot</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-The-Dunwich-Legacy">02 The Dunwich Legacy</a><br>
@@ -32,9 +32,14 @@ The Collection of Books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025">SP Stand-Alone & Challenge Scenarios 2023-25</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
-Add Return To options to older books
-## Fan Campaigns<br>
+Add Return To options to older books<p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog">CHANGELOG - CHAPTER 1</a></b><br>
+List of Found Errors and Changes<p>
+
+## Fan Content<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C1-Dark-Matter">C1 Dark Matter</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C2-Alice-in-Wonderland">C2 Alice in Wonderland</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C3-Cyclopean-Foundations">C3 Cyclopean Foundations</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C4-Circus-Ex-Mortis">C4 Circus Ex Mortis</a>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/C4-Circus-Ex-Mortis">C4 Circus Ex Mortis</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Fan-Content">CHANGELOG - FAN CONTENT</a></b><br>
+List of Found Errors and Changes<p>
