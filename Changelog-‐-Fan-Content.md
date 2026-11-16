@@ -4,7 +4,7 @@
 <h2>Legend</h2>
 <table>
 <tr><td><a href="">Critical Error</a></td><td><a href="">You might want to reprint the book.</a></td></tr>
-<tr><td><b>High Priority</td><td><b>Game breaking error but it can be easily fixed.</td></tr>
+<tr><td><b>High Priority</td><td><b>Game Changing error but it can be easily fixed.</td></tr>
 <tr><td><i>Medium Priority</td><td><i>Relatively easy to figure out error solutions can be figured out without needing fixing.</i></td></tr>
 <tr><td>Low Priority</td><td>Formatting and spelling errors with no real impact on the game.</td></tr>
 <tr><td>To Be Fixed</td><td>Error found.  Still need to fix it. Regular text with no date.</td></tr></table>
@@ -50,6 +50,8 @@ Formatting - p113 second option italicized</td></tr>
 <h1>C3 Cyclopean Foundations</h1>
 <table>
 <tr><td width=110>2023 09 03</td><td>Book Officially Released<br></td></tr>
+<tr><td width=110>2026 11 16</td><td>Typo - p43,54 - On pages 43 and 45, in the footer it reads "Proceed to Scenario II - Private Lives on page 46.", but it should read "Proceed to Scenario III - Private Lives on page 46." (it's Scenario III, not Scenario II).</td>
+<tr><td width=110><b>2026 11 16</td><td><b>Accidental Addition - p43,45 - For resolutions "No Resolution" (page 37), "you left without the proof you needed" (page 43), and "you left with proof" (page 45), it states "In your Campaign Log, record that the Investigators interviewed the broker." — this is incorrect. Only Resolution 2 should record that the Investigators interviewed the broker.</td></tr>
 </table>
 
 <h1>C4 Circus Ex Mortis</h1>
