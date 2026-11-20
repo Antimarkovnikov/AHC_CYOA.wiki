@@ -14,3 +14,7 @@
 <table>
 <tr><td width=110><b>2026 06 23</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
+<h1>02 Children of Blood</h1>
+<table>
+<tr><td width=110><b>2026 11 20</td><td><b>Book Officially Released</b><br></td></tr>
+</table>
