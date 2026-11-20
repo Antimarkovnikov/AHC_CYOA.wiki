@@ -7,10 +7,10 @@ Click on a title to pull out and inspect the book.<br>
 <a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood"><img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/02%20Children%20of%20Blood.png"></a>&nbsp;
 </td><td>
 <P align="center"><b>Ch. 2 Standalones</b></p><P>
-<img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2S1%202026-202X.png"></a>&nbsp;
+<img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/Blank.png"></a>&nbsp;
 </td><td>
 <P align="center"><b>Coming Soon</b></p><P>
-<img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/Blank.png"></a>&nbsp;
+<img height=800 src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2S1%202026-202X.png"></a>&nbsp;
 </td></tr>
 <tr><td colspan=2>
 <P align="center"><b>Chapter One</b></p><P>
