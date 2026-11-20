@@ -32,7 +32,7 @@ List of Found Errors and Changes<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Stand-Alones-2016-to-2020">S1 Stand-Alones 2016-2020</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S2-Stand-Alones-2020-to-2024">S2 Stand-Alones 2021-2024</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/P1-Challenge-Scenarios-2016-2021">P1 Challenge Scenarios 2016-2021</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025">SP Stand-Alone & Challenge Scenarios 2023-2025</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/SP-Stand-Alone-and-Challenge-Scenarios-2023-to-2025">SP Stand-Alone & Challenge Scenarios 2023-25</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/RT-Bookmarks">RETURN TO BOOKMARKS</a></b><br>
 Add Return To options to older books<p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-1">CHANGELOG - CHAPTER 1</a></b><br>
