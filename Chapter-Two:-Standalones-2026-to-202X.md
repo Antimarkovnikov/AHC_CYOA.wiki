@@ -1,7 +1,7 @@
 ...from page 43 (Chapter 2 Standalones 2026 to 202X).<p>
 &emsp;&emsp;&emsp;<i>The owner seems quite proud of the book he's working on.  You try to ask when the book will be completed and he completely ignores you and keeps tinkering.  After a few seconds he taps a sign on the desk that reads. "All books will be finished when they're finished.  If you are impatient take a paper copy of the currently finished chapters and be gone with you."  That seems pretty straight forward to you so, you grab a printout and leave the owner to their work.</i><p>
 &emsp;&emsp;&emsp;A brand new collection of adventures for investigators to embark upon.  Either as a one time experience or as a side story during your main campaign. (??? pages long.)<p>
-<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/C2S1%202026-202X.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/C2S1%202026-202X.png">&emsp;
+<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/Ch2.S%202026-202X.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/Ch2.S%202026-202X.png">&emsp;
 <!---<img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/S1A.jpg">---!>
 <br>
 **Traces to Nowhere** - Investigate a string of kidnappings and disappearances.<br>
