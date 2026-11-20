@@ -10,6 +10,8 @@ The Collection of Books<p>
 ## Chapter Two<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Brethren-of-Ash">01 Brethren of Ash</a><br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood">02 Children of Blood</a><p>
+<b>Standalone and Challenge Scenarios<br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/S1-Standalones-2026-to-202X">S1 Standalones 2026-202X</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">CHANGELOG - CHAPTER 2</a></b><br>
 List of Found Errors and Changes<p>
 
