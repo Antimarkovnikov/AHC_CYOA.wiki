@@ -13,8 +13,15 @@
 <h1>01 Brethren of Ash</h1>
 <table>
 <tr><td width=110><b>2026 06 23</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110>2026 12 05</td><td>pg 68,79 - Updated Artwork to a better version<br></td></tr>
 </table>
 <h1>02 Children of Blood</h1>
+<table>
+<tr><td width=110><b>2026 11 20</td><td><b>Book Officially Released</b><br></td></tr>
+<tr><td width=110>2026 12 05</td><td>Released Dual Pages version of Traces to Nowhere<br></td></tr>
+
+</table>
+<h1>Chapter-Two:-Standalones-2026-to-202X</h1>
 <table>
 <tr><td width=110><b>2026 11 20</td><td><b>Book Officially Released</b><br></td></tr>
 </table>
