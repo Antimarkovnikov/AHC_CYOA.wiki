@@ -9,7 +9,9 @@ Directions for Printing<p>
 The Collection of Books<p>
 ## Chapter Two<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/01-Brethren-of-Ash">01 Brethren of Ash</a><br>
-<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood">02 Children of Blood</a><p>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/02-Children-of-Blood">02 Children of Blood</a><br>
+<b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/03-The-Menagerie-of-Terror">03 The Menagerie of Terror</a><p>
+
 <b>Standalone and Challenge Scenarios<br>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Chapter-Two:-Standalones-2026-to-202X">Ch.2 Standalones 2026-202X</a><p>
 <b><a href="https://github.com/Antimarkovnikov/AHC_CYOA/wiki/Changelog-%E2%80%90-Chapter-2">CHANGELOG - CHAPTER 2</a></b><br>
