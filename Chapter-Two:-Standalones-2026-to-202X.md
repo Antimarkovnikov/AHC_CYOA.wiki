@@ -4,9 +4,9 @@
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Spines/Ch2.S%202026-202X.png"><img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Cover/Ch2.S%202026-202X.png">&emsp;
 <img height="400" src="https://github.com/Antimarkovnikov/AHC_CYOA/blob/main/Website%20Assets/Interior/Ch.2%202026.png">
 <p>
-**<a href="https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20Ch2S1.1%20Traces%20to%20Nowhere.pdf">Traces to Nowhere</a>** - Investigate a string of kidnappings and disappearances.<br>
-**Where There's Smoke There's Fire** - Relive Smoke and Mirrors as imagined by Axolotl.<br>
-**The Haunting of the Winchester Mystery House** - Coming 2027.<br>
+<b><a href="https://github.com/Antimarkovnikov/TTS_AHC_CYOA/blob/master/Dual%20Pages%20Ch2S1.1%20Traces%20to%20Nowhere.pdf">Traces to Nowhere</a></b> - Investigate a string of kidnappings and disappearances.<br>
+<b>Where There's Smoke There's Fire</b> - Relive Smoke and Mirrors as imagined by Axolotl.<br>
+<b>The Haunting of the Winchester Mystery House</b> - Coming 2027.<br>
 
 
 <hr width="25%">
